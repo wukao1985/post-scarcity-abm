@@ -185,6 +185,19 @@ routes themselves are closing, not just whether current jobs are exposed. **Cave
 backward-looking transitions (can't see roles AI *creates*), no augmentation-vs-replacement distinction,
 single think-tank release, scenario-sensitive headline — a way to *ask* the precondition empirically, not
 a settled answer. Watch for the companion "Who AI Leaves Behind" brief and independent replication.
+**The escapability question answered constructively 2026-W48 (Burning Glass × RAISE US, "Fewer Rungs, New Bridges").** The
+BPC "Trapped Workers" lens (W30) asked whether displaced workers' realistic *next* steps are *also* exposed — are the
+escape routes closing? This report supplies the **design-optimistic counterpart**: it *maps* **2,741 established career
+transitions** ("bridges") and argues **AI could help newcomers close ~31% of the skills gap** into a more advanced role
+(worked example: bank teller → accounting, ~40% pay increase). So the precondition this concept names — *escape routes must
+exist* — gets an instrument claiming the routes are **mappable and AI-bridgeable**, not necessarily closing. The honest
+form is **two-sided**: the exits exist (BPC's question answered in the constructive direction) *and* access is unequal —
+**>4 in 5 pathways out of no-degree jobs require a degree**, and the non-degree cohort holds **80%** of the
+automation-leaning jobs, so the bridges are steepest for exactly the workers least able to climb them. A concrete 🔴 design
+lever (reskilling bridges) sits inside it. **Caveats (kept explicit):** think-tank + *advocacy* partner (RAISE US), and the
+optimistic "bridges" numbers are the advocacy partner's least-scrutinised claim; descriptive, industry-level adoption,
+read-from-secondary, full PDF unparsed; a secondary-figure discrepancy (2,741 vs 98 transitions; 31%/40% vs 35%) pending.
+Held 🟡 below the anchor bar — a constructive way to *ask and partly answer* the precondition, not a settled one.
 
 ## 🌰 The augmentation/automation axis as a *dual* breakpoint
 The augmentation-vs-automation distinction is doing double duty. *Economically* it predicts where
@@ -227,6 +240,16 @@ applicability" and **task-based** "computerizability" point in *opposite* direct
 → the entry-rung employment signal" is only as firm as the exposure construct behind it; name which
 construct is doing the work. (Does not touch the psychological prediction — passive use still erodes
 ownership/meaning regardless of how exposure is scored.)
+**Economic limb gains a headcount-scale instance 2026-W48 (Burning Glass × RAISE US).** The *economic* limb of this axis
+predicts jobs flow *toward* augmentation-type roles and *away* from automation-type ones; "Fewer Rungs, New Bridges" (Nov
+23) shows that prediction at the scale of a million jobs — among the **most AI-exposed third of occupations, employment
+grew +1.4M in roles where AI mainly *augments* work and fell −820K in roles where AI is more likely to *automate* tasks**
+(2023→2025). This is the base's clearest **employment-level** instance of the axis's economic prediction (prior legs were
+occupational-exposure or firm-level, not an explicit aug-vs-auto *headcount* split). Not a new mechanism — the economic
+limb showing up at headcount scale — held 🟡 as texture given the source (think-tank + advocacy partner, descriptive,
+industry-level adoption, read-from-secondary, full PDF unparsed). Does not touch the psychological limb (Lee et al./Chi et
+al.), which still awaits a matched employment-level counterpart. Watch for a peer-reviewed/agency replication of the
+employment-level aug/auto split before citing the magnitudes.
 
 ## 🌰 Experience creep / the raised rung
 AI's first labour effect arrives not as mass dismissal but as a *raised threshold*: routine junior
@@ -361,6 +384,22 @@ conflicted source hedging its own causation, cf. the BOK and StatCan hedges. **L
 provider-authored (OpenAI on its own tool), descriptive/correlational (no causal claim), online-freelance segment only,
 read-from-secondary — a labour-*composition* datum, not a measured meaning outcome. No rewrite — a demand-side
 commoditization *complication* on the freelance channel, held 🟡.
+**Fifth national-scale leg + an employment-level aug/auto split + a constructive "bridges" half, 2026-W48 (Burning Glass ×
+RAISE US).** The concept gains a **fifth national-scale source** (after Stanford/ADP + US Census for the US, BOK, StatCan):
+"Fewer Rungs, New Bridges" (Burning Glass Institute × RAISE US, Nov 23) finds ~**1.5M** fewer white-collar jobs than the
+pre-pandemic trend, beginner-open postings **−3–8%** where AI adoption is highest, and — crucially for the thread's honest
+shape — the weakness is an **inflow** story ("laying off at roughly normal rates but hiring significantly fewer"), which
+**replicates StatCan's W44 Canadian flows finding in US industry data**: the entry problem is a *hiring* problem,
+cross-nationally. It adds a **non-degree distributional** cut (workers without a bachelor's hold **80%** of
+automation-leaning jobs; >4 in 5 pathways out of no-degree jobs require a degree — cohering with the Manning & Aguirre
+double-jeopardy cohort) and, new to the base, an **employment-level augmentation/automation split** (+1.4M in
+augmentation-leaning roles, −820K in automation-leaning roles among the most-exposed third, 2023→2025 — see the
+dual-breakpoint concept below). **Load-bearing caveat (kept explicit):** this is a **think-tank + advocacy-partner report**
+(Burning Glass credible; RAISE US an AI-workforce *advocacy* nonprofit), **descriptive/correlational, attribution-hedged**
+(the body concedes AI is "not the only factor" and the trend predates ChatGPT, even as the headline leans AI),
+**industry-level adoption not deployment, read-from-secondary/news-page with the full PDF unparsed** — held 🟡 **below the
+anchor bar**, texture not an anchor. No rewrite — a strengthening of the *phenomenon* (US industry leg, inflow framing) and
+a distributional sharpening, with the AI *attribution* held open as before.
 
 ## 🌰 Meaning-targeted automation
 Automation is not meaning-neutral within a job: the micro-tasks workers find most agentic and

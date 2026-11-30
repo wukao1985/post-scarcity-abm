@@ -362,6 +362,45 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   jobs print (due **Dec 4, 2026**). Follow-up: parse the primary / NBER PDF for flow-decline magnitudes, the
   hirability/separability construction, the natural-rate CI, and the adoption-measure first stage before any citation.
   VERIFIED 2026-W47 (Fed research landing page; primary PDF pending). https://www.frbsf.org/?p=456937
+- **Burning Glass Institute × RAISE US, "Fewer Rungs, New Bridges" — a US industry-level experience-creep datum with an
+  employment-level augmentation/automation split and a constructive escapability "bridges" map; 🟡, BELOW the anchor bar
+  (added 2026-W48).** The Burning Glass Institute (labour-analytics research org; President Matt Sigelman quoted) with
+  **RAISE US** (an AI-workforce *advocacy* nonprofit — conflict flag); report PDF labelled **November 2026**, released
+  **Nov 23, 2026** (NPR coverage same day: "AI is making it hard for young people to find work, report says"). 🟡 **with
+  caveats — a think-tank + advocacy-partner, descriptive/correlational, non-peer-reviewed labour-analytics report, NOT a
+  measured meaning outcome and NOT a causal result; explicitly NOT a 🟢 anchor** (industry/occupation job-postings +
+  employment data; AI "adoption" inferred at the *industry* level, not measured individual deployment; the primary page's
+  only causal qualifier is "While AI is not the only factor," and secondary coverage notes the trend predates ChatGPT with
+  interest rates + pandemic-hiring unwinding as co-contributors; **read from the RAISE US primary news page + four
+  secondaries (NPR, Community College Daily, Kandiq, Quasa) — full report PDF unparsed, on the backlog**). *Shows:*
+  **~1.5 million fewer white-collar jobs** than the pre-pandemic employment trend implies (white-collar industries ~31.9M
+  jobs as of Aug 2026 per secondary); in the **highest-AI-adoption industries the share of job postings open to beginners
+  has fallen 3–8% below its long-term average**; finance, insurance, information and professional-&-business services are
+  **"laying off workers at roughly normal rates but hiring significantly fewer"** (an *inflow* story — the weakness is in
+  hiring, not separations, **replicating StatCan's W44 Canadian flows finding in US industry data**); among the **most
+  AI-exposed third of occupations, employment grew +1.4M in roles where AI mainly *augments* work and fell −820K in roles
+  where AI is more likely to *automate* tasks** (2023→2025) — the base's clearest **employment-level augmentation/
+  automation split**; **workers without a bachelor's degree hold 80% of jobs in automation-leaning occupations**, and
+  **>4 in 5 career pathways out of no-degree jobs lead into occupations that typically require a degree** (the non-degree
+  cohort "at greatest risk," cohering with the Manning & Aguirre double-jeopardy cohort). *Constructive half ("bridges"):*
+  the report analyses **2,741 established career transitions** and argues **AI could help newcomers close ~31% of the
+  skills gap** to a more advanced role (worked example: bank teller → accounting, ~40% pay increase) — the
+  **design-optimistic mirror of the BPC "Trapped Workers" escapability lens**: the escape routes are mappable and
+  AI-bridgeable, not necessarily closing. *(Secondary-figure discrepancy, logged honestly: an early Community College
+  Daily / Quasa summary reported "98 established moves" and a "35% raise"; the RAISE primary page gives "2,741 …
+  transitions," "~31% of the skills gap," and the "~40%" bank-teller example — primary figures used here; the full PDF is
+  the arbiter.)* *Use:* a **fifth national-scale leg** on the entry-rung weakness (after Stanford/ADP + US Census, BOK,
+  StatCan), useful mainly for **two new angles** — the employment-level aug/auto split (the economic limb of the
+  dual-breakpoint concept at headcount scale) and the constructive escapability map (the new-jobs-precondition made
+  two-sided) — but held 🟡 **below the anchor bar**: a think-tank + advocacy report, descriptive, attribution-hedged,
+  read-from-secondary, full PDF unparsed. Pairs with the StatCan inflow reading and the PwC/Ramp firm-level texture, not
+  with the agency/Fed anchors. *Limits:* descriptive, not causal; industry-level adoption, not deployment; advocacy
+  partner's interest points toward the optimistic "bridges" numbers (the least-scrutinised claim); figure discrepancy
+  pending. Follow-up: parse the full PDF for the aug/auto-split methodology, the 1.5M-gap and bridges constructions, and
+  the exact skills-gap/pay figures before any citation. VERIFIED 2026-W48 (RAISE US primary news page + four secondaries,
+  consistent cores; full report PDF pending).
+  https://www.raiseus.ai/news/new-report-white-collar-industries-are-1-5-million-jobs-short-of-trend ·
+  https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says
 - **NY Fed — "Remote work, not AI, sidelined recent college graduates"** (Natalia Emanuel [NY
   Fed], Emma Harrington [UVA], Amanda Pallais [Harvard]; *Liberty Street Economics*, 1 Jun 2026).
   Federal employment data + an occupational remotability index, plus a single Fortune-500 tech-

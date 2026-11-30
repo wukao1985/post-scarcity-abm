@@ -616,6 +616,31 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   this week: the RAISE/Burning Glass entry-level report (Nov 23, W48), Challenger's AI-cited-layoffs tally, ZipRecruiter,
   Korn Ferry "Meaning Advantage," Robert Walters, Imperial College Gen-Z usage.)*
 
+## W48 note (2026-W48 — the pre-flagged entry-rung report landed; no new standalone idea, two existing ideas sharpened)
+- W48 (Nov 23–29) was **not quiet on the experience-creep thread** — the one item W47 pre-flagged landed — but stayed quiet
+  on the measured-meaning core (no new UBI/purpose, companion, Economic Index, or macro print; November jobs due Dec 4). No
+  new standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47). The one in-window item —
+  **Burning Glass Institute × RAISE US, "Fewer Rungs, New Bridges"** (Nov 23: ~**1.5M** fewer white-collar jobs vs
+  pre-pandemic trend; beginner-open postings **−3–8%** where AI adoption is highest; an *inflow* weakness (normal layoffs,
+  depressed hiring, replicating StatCan); an **employment-level augmentation/automation split +1.4M aug / −820K auto**;
+  non-degree workers holding **80%** of automation-leaning jobs; a constructive **"bridges"** map of **2,741** transitions
+  where AI closes **~31%** of the skills gap) — **sharpens two existing ideas** rather than seeding one. (1) **"The edges
+  fray first"** (W29) gains a **fifth national-scale leg** (US industry data; the inflow framing replicating StatCan W44;
+  the non-degree distributional cut cohering with the double-jeopardy cohort). (2) **"Are the exits closing too?"** (W30,
+  the BPC Trapped-Workers lens feeding the new-jobs-precondition piece) gains its **constructive mirror**: a report that
+  *maps* 2,741 escape bridges and argues AI can help close ~31% of the skills gap, i.e. the design-optimistic answer to
+  BPC's "are the routes closing?" — which makes that piece two-sided (trapped *vs* bridgeable) and supplies a concrete 🔴
+  design lever (reskilling bridges), held with the honest note that **>4 in 5 pathways out of no-degree jobs require a
+  degree**, so the bridges are steepest for exactly the cohort least able to climb them. Both updated above / in
+  evidence_base and concepts; an example, not an argument, so neither is promoted. *(Honesty notes: "Fewer Rungs, New
+  Bridges" is **a think-tank + advocacy-partner report** (Burning Glass credible, RAISE US an AI-workforce *advocacy*
+  nonprofit), **descriptive/correlational, attribution-hedged** (body: AI "not the only factor," trend predates ChatGPT),
+  **read-from-secondary/news-page with the full PDF unparsed** — a labour-composition datum, held 🟡 **below the anchor
+  bar**, not a measured meaning outcome; the optimistic "bridges" numbers are the advocacy partner's least-scrutinised
+  claim, and a secondary-figure discrepancy (2,741 vs 98 transitions; 31%/40% vs 35%) awaits the full PDF. Below-bar/
+  off-axis this week: an OECD AI-workforce supply/demand working paper (~Nov 16/25, off the meaning axis) and the standing
+  Korn Ferry/ZipRecruiter vendor material.)*
+
 ## Parking lot (raw sparks)
 - "AI in the paycheck, not the headcount" (2026-W35 watch): a recurring reading that AI's near-term bite
   falls on *wages and hours* more than *employment counts* — Apollo/Slok (AI-exposed wage growth ~6.7pp
