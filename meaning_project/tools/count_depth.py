@@ -33,6 +33,15 @@ Rules, stated so they can be argued with:
     "读完正文前半" is not promoted to FULL; whether it counts at all still
     depends on the PART list.
 
+  * Added 12-07 (third change that day): the scanner's trigger was 摘要|全文|逐字,
+    so a citation reading 读完了正文 opened no window at all and went uncounted --
+    three of them, in the youth guide. 正文 and 原文 are now triggers too. The change
+    moved no other file's numbers, with one instructive exception: midlife briefly
+    gained a FULL from the guide's own prose (读完正文看，这句只对...), which is the
+    false positive checklist item 27 forbids. That sentence was rewritten rather than
+    the trigger narrowed, because the instrument should see citation wordings it was
+    never told about, and prose should stay out of its vocabulary. Audit entry 44.
+
 Run:  python3 meaning_project/tools/count_depth.py
 """
 import glob
@@ -158,7 +167,7 @@ def main():
         tags = sum(body.count(c) for c in (u'\U0001F7E2', u'\U0001F7E1', u'\U0001F534'))
         counts = {'abstract': 0, 'part': 0, 'full': 0}
         seen = []
-        for m in re.finditer(u'摘要|全文|逐字', body):
+        for m in re.finditer(u'摘要|全文|正文|原文|逐字', body):
             lo, hi = max(0, m.start() - 40), m.end() + 40
             if seen and lo < seen[-1]:
                 continue
