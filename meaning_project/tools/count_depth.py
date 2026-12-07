@@ -17,6 +17,13 @@ Rules, stated so they can be argued with:
   * Three buckets, because two never fitted: abstract only, part of the body,
     and the whole body. An annotation matching more than one bucket counts as
     PART, since "abstract plus half the body" is neither of the extremes.
+  * Before matching, both the text and the patterns are normalised: the four
+    interchangeable verbs for "checked/read as far as" -- 核到, 核了, 读到, 读了
+    -- collapse to 读. Added 12-07 because I wrote "只读了 arXiv 摘要页" in one
+    guide while the list held "只读到 arXiv 摘要页", and the annotation went
+    uncounted (audit entry 32). The alternative was to keep adding one variant
+    per wording forever, which is how the instrument drifted the first two
+    times. 读完 is deliberately NOT normalised: it means the whole body.
 
 Run:  python3 meaning_project/tools/count_depth.py
 """
@@ -25,44 +32,90 @@ import io
 import os
 import re
 
+# Patterns are written in the normalised form produced by norm() below.
 ABSTRACT = [
     u'PubMed 摘要逐字核对',
     u'摘要逐字核对',
-    u'只核了摘要',
-    u'只核了 PubMed 摘要',
-    u'只读了摘要',
-    u'只读到摘要',
-    u'只读到 arXiv 摘要页',
-    u'只核到摘要',
+    u'只读摘要',
+    u'只读 PubMed 摘要',
+    u'只读 arXiv 摘要页',
+    u'深度只到摘要',
     u'摘要页核对',
-    u'读了摘要和引言',
-    u'读了摘要和方法前半',
+    u'读摘要和引言',
+    u'读摘要和方法前半',
 ]
 PART = [
-    u'读了部分正文',
-    u'正文读了前半',
-    u'读了原文前半',
+    u'读部分正文',
+    u'正文读前半',
+    u'读原文前半',
     u'方法和结果两节逐字',
     u'全文的方法和结果两节',
-    u'逐字读到',
-    u'分三段读了 PDF 正文逐字',
+    u'逐字读',
+    u'分三段读 PDF 正文逐字',
     u'那一条取自全文',
 ]
 FULL = [
-    u'读了 PMC 全文',
+    u'读 PMC 全文',
     u'PDF 全文逐字读完',
     u'整份读完了逐字正文',
     u'整份逐字读完',
     u'PMC 全文核对',
     u'读的是作者网站上的全文',
-    u'全读了逐字',
+    u'全读逐字',
 ]
 
 
-def classify(window):
-    hit_a = any(p in window for p in ABSTRACT)
-    hit_p = any(p in window for p in PART)
-    hit_f = any(p in window for p in FULL)
+NORM = (u'核到', u'核了', u'读到', u'读了')
+KEEP = u'\u0001'  # stands in for 读完 while the verbs are collapsed
+
+
+def norm(text):
+    """Collapse the interchangeable verbs so one wording per bucket suffices.
+
+    读完 is replaced by a sentinel FIRST and left as the sentinel, so the
+    comparison happens in the collapsed space. Both the window and the patterns
+    go through this, which is the only way the shield works: if 读完 were
+    restored afterwards, PART's 逐字读 (from 逐字读到) would still match FULL's
+    逐字读完 and demote every full read to a partial one -- which is exactly
+    what the first two attempts at this change did, 12-07.
+    """
+    text = text.replace(u'读完', KEEP)
+    for v in NORM:
+        text = text.replace(v, u'读')
+    return text
+
+
+_ABSTRACT = [norm(p) for p in ABSTRACT]
+_PART = [norm(p) for p in PART]
+_FULL = [norm(p) for p in FULL]
+
+NEGATORS = (u'没', u'未', u'不')
+
+
+def has(window, patterns):
+    """True if any pattern occurs un-negated.
+
+    A guide sentence can also say how far it did NOT get ("没逐字核到"), and the
+    collapsed patterns are short enough to match inside that. Added 12-07: one
+    such sentence in the youth guide was being counted as a partial read.
+    """
+    for pat in patterns:
+        start = 0
+        while True:
+            i = window.find(pat, start)
+            if i < 0:
+                break
+            if i == 0 or window[i - 1] not in NEGATORS:
+                return True
+            start = i + 1
+    return False
+
+
+def classify(raw_window):
+    window = norm(raw_window)
+    hit_a = has(window, _ABSTRACT)
+    hit_p = has(window, _PART)
+    hit_f = has(window, _FULL)
     if hit_p or (hit_a and hit_f):
         return 'part'
     if hit_f:
