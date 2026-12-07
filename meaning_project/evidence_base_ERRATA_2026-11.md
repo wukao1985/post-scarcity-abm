@@ -1,4 +1,4 @@
-# evidence_base.md 勘误（2026-11-21 起，出处核对；12-07 补充了 Kouchekinia 那一行，新增 Folk & Dunn、OpenResearch、Jacobs 三行）
+# evidence_base.md 勘误（2026-11-21 起，出处核对；12-07 补充了 Kouchekinia 那一行，新增 Folk & Dunn、OpenResearch、Jacobs、Zhang 面板四行）
 
 只列核对后发现与原始来源不符的地方。main 上的 evidence_base.md 未改动；是否合并由 Kao 决定。
 
@@ -14,6 +14,8 @@
 | OpenResearch／Altman 美国保障收入试验（$1k/mo、3 年）| “stress & mental distress improved in **year 1** but **faded by year 2**”；消退的归因写的是“第一年与疫情救助重叠、通胀磨掉了固定的 1,000 美元”；劳动供给写的是 “slight drop in work hours”；标注 VERIFIED 2026-05（多个二手来源）| 第一年改善、第二年消退，对得上。但**消退的归因不是作者的说法**：健康那篇正文里作者列的候选解释是消费／负债／储蓄的动态、把钱分给别人的压力、以及对转移支付即将结束的预期，没有疫情救助和通胀这两条。另外 “slight drop in work hours” 偏轻：就业那篇的主结果是**劳动参与降 4.2 个百分点**（SE 1.7，FDR q=0.030），每周工时降 1.3（SE 0.6），本人加伴侣降 2.1（SE 0.8）。还有一处可以补：就业那篇已于 2026 年发表在 *QJE* 141(4):2675–2734（doi:10.1093/qje/qjag042），条目里只写到工作论文阶段| 就业篇作者站点 PDF（封面逐字读到结论连表 I 至 VI）；健康篇 NBER w32711 PDF（封面逐字读到 7.1 节开头）|
 
 | Jacobs, “What is Work For?”（evidence_base 与 concepts.md 两处）| “the **intrinsically-motivated disproportionately refuse a basic income at *any* substitution level**”；版本写的是 v1、submitted 29 Oct 2026；标注 VERIFIED 2026-W44（arXiv 摘要与元数据，full PDF pending）| “disproportionately refuse” 站得住（120% 还不走：内在型 23% vs 交易型 14%，差 9.14 个百分点，SE 1.27，z=7.00，p<0.01），但 “at any substitution level” 只对那 23% 成立，对内在型整体不成立——内在型里接受报价的人，保留工资中位数是现薪的 80%（交易型 70%），多数人在某个价位会走。另外现在是 v2（2026-11-10）| arXiv PDF，约 12 万字符里逐字读了前 7.98 万（摘要、第 1 至 4 节连表 1 至 3、第 5 节到 holdout 分析）；附录未读 |
+
+| Zhang, Zhao, Wang, Anselmetti, Hancock, Kraut & Yang, arXiv:2609.07243（evidence_base 两处，另见 concepts.md、idea_pool.md）| "mainly explained by lower in-person social interaction — the social-displacement / crowd-out pathway, **measured prospectively** with the ..."；标注 VERIFIED 2026-W39（arXiv 摘要；正文待读），并留了一条 follow-up："read the full text for the panel model, attrition-weighting, and the well-being instrument" | 这条 follow-up 已做（12-07，读了 arXiv HTML 版约八成正文）。三点要改：（1）**"measured prospectively" 不成立**——中介（和人在一起的时间）和结局（幸福感）都在第二波测，只有预测变量跨了波；间接效应 −0.02（p=0.001），而第二波互动强度 → 在一起的时间是 −0.17（CI −0.27 至 −0.08，p<0.001），直接路径 −0.06（p=0.074）不显著。作者的限度一节没提同波测量。（2）**well-being instrument 是六道题的平均**（取自 Comprehensive Inventory of Thriving，1 至 7 分，α 两波 0.88／0.89），其中一道就是"我感到孤独"（反向），而全文没有任何单独的孤独、心理健康或社会支持结局——所以把这篇当成"幸福感"一条腿、把孤独归给别的研究，在条目层面站不住。（3）**attrition-weighting 做了，但偏向要写明**：留存 37.1%，预测"没来第二波"的因素里基线互动强度 −0.46（p<0.001）、基线幸福感 −0.32（p<0.001）都显著；作者用 Heckman 校正并写明消不掉未观测偏倚；439 人里 108 人当时已停用、被编为零。另：从基线直接预测第二波幸福感的三条路径全不显著；"把陪伴当主要用法"只有自由作答编码版显著（p=0.040），自报量法不显著（p=0.101）| arXiv:2609.07243 v3（2026-10-21）HTML 版，约 10.1 万字符里逐字读了前 7.98 万（含表 7、表 8 与第 2.4、4.4 节），余下只拿到摘录，间接效应的置信区间落在摘录部分，故未采用 |
 
 guidance 五份文件里的对应条目已在 claude/research-2026-11 分支改正。
 最后三行（Folk & Dunn、OpenResearch、Jacobs）只写在这份勘误里，**两个勘误分支都没有动**，
