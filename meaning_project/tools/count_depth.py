@@ -162,6 +162,21 @@ FULL = [
 # guides actually use: 83 doi:, 62 PMID, 36 PMC<digits>, 18 arXiv:, 6 RESULTS.md,
 # 4 SSRN, 4 NBER. An entry whose only identifier is a bare journal name is not
 # matched, which is a known hole -- see audit entry 50.
+# What makes a parenthetical an EXTERNAL CITATION ENTRY. Up to 12-07 this was a
+# list of identifiers only, and six entries across three guides carried no
+# identifier at all -- a DIW discussion paper, a Boston Fed policy brief, a
+# Department of Labor report, two copies of a Stanford lab working paper and a
+# Gallup report -- so no instrument could see them and the headers built on the
+# count understated every one of those files. Added (SEVENTH change of 12-07,
+# audit entry 53): a PDF under the publisher's own domain, the three report
+# numbering schemes actually used, and the project's fixed wording for a
+# citation that reached only news coverage. Each alternative was added because a
+# real entry needed it, and the entry list was diffed before and after to check
+# that no ordinary parenthetical was swept in. The known limitation: a source
+# with no number, no DOI, no public PDF and no 'according to X' wording still
+# cannot be recognised. All seven of today's uncounted entries are now counted
+# -- the Stanford working paper by its PDF address -- but the next such entry
+# will be invisible again unless whoever adds it also adds its pattern here.
 IDENT = re.compile(
     u'PMID\\s*\\d+'
     u'|doi:'
@@ -170,6 +185,11 @@ IDENT = re.compile(
     u'|NBER\\s+[Ww]'
     u'|SSRN'
     u'|RESULTS\\.md'
+    u'|https?://\\S+\\.pdf'          # a report hosted as a PDF by its publisher
+    u'|DIW\\s*\u8ba8\u8bba\u7a3f\\s*\\d+'
+    u'|CESifo Working Paper\\s*\\d+'
+    u'|Current Policy Perspectives\\s*\\d+-\\d+'
+    u'|\u636e[^\uff08\uff09]{0,80}\u7684\u62a5\u9053'   # 据 X 的报道: cited through news coverage
 )
 
 NORM = (u'核到', u'核了', u'读到', u'读了')
@@ -230,7 +250,13 @@ _FULL = [norm(p) for p in FULL]
 NEGATORS = (u'没', u'未', u'不')
 STRUCT_FULL_OBJ = (u'正文', u'全文', u'原文')
 STRUCT_FULL_VETO = (u'前半', u'部分', u'一半')
-STRUCT_PART_QTY = (u'一部分', u'前半', u'一半')
+# 12-07 (seventh change, audit entry 53): 分之 added, for a read reported as a
+# fraction of the body ("读到正文「讨论」章开头，约三分之二"). A statistic written
+# 百分之… can sit beside 正文 and is not a depth, but struct_part() is consulted
+# only when nothing in the entry says FULL, so the two entries where that happens
+# (Chi in midlife, Xiao in youth) keep the classification they already had. The
+# entry list was diffed before and after: this moved exactly one entry.
+STRUCT_PART_QTY = (u'一部分', u'前半', u'一半', u'分之')
 
 
 def has(window, patterns):
