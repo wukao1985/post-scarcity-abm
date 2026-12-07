@@ -131,6 +131,26 @@ answer:** exposure-only designs find "cooling, not AI" (StatCan W44, NY Fed post
 "AI reallocation" (Ahn & Carollo, Massenkoff & McCrory). No rewrite — a macro/attribution-leg reinforcement (reallocation
 that fits the mechanism) plus the exposure-vs-adoption sharpening; demand-side and measured-meaning legs untouched, held
 with the interpretive-causation / natural-rate-uncertainty / adoption-proxy / read-from-landing-page caveats.
+**The macro leg held through a *weak, revision-reinforced* print — and the cooling is still not AI-shaped — confirmed from
+two sides in one week, 2026-W49 (November jobs + OECD employer survey).** The pre-committed aggregate test flagged in
+W47/W48 — the **November 2026 Employment Situation** (BLS, Dec 4, read from the primary archive) — came back **weak**:
+**−6K payrolls** (a big miss vs ~+86–90K), **September revised +60K→+3K and October +165K→+144K** (combined −78K), U 4.0%
+only because participation/emp-pop were little changed (a soft labour-force reading, not re-employment). So the gloss
+returns to **"cooling,"** and unlike W40 this one is revision-*reinforced*, so the late-2026 US labour market has genuinely
+decelerated. **But the composition says the cooling is not AI-shaped:** the monthly losses are **consumer/cyclical** —
+leisure & hospitality −31K, transportation & warehousing −13K (couriers −22K), government −12K, retail −6K — while the
+**AI-exposed white-collar core held or grew** (information +1K, professional & business services +17K, financial −5K
+continuing a slow bleed but not accelerating), health care decelerating, **no AI mention**. This is the **fifth** macro
+test (calm-bad W32→reversed; strong W36; weak W40; strong W45; weak-reinforced W49), and the concept's claim — *a
+calm/cooling aggregate ≠ psychological stability, and the aggregate's moves aren't AI-shaped at the sector level* — now
+holds through a cooling print as it did through firming ones. In the **same week**, the **OECD "The Employment Impact of
+AI"** (Dec 1) delivered the demand-side mirror: across 8,000+ employers / 22,000+ workers in ~13–14 countries, **AI-driven
+layoffs remain rare** (~1% of adopters; 9% of the 11% cutting cite AI as major), adopters **3× more likely to be *growing*
+headcount**, OECD hedging attribution — the largest cross-national employer confirmation of the macro-null yet. So the
+decoupling's labour-macro leg is doubly reinforced (an aggregate print + the biggest employer survey, both reading
+"cooling-not-AI"); the measured-*meaning* and demand-side-preference legs are untouched. No rewrite — a macro-leg extension
+through a weak print plus an employer-survey confirmation, held with the one-preliminary-print and "weak-aggregate-hides-AI"
+caveats.
 
 ## 🌰 "Money buys relief, not meaning"
 The recurring 🟢 finding from cash-transfer/lottery/retirement evidence: money reliably removes
@@ -400,6 +420,17 @@ dual-breakpoint concept below). **Load-bearing caveat (kept explicit):** this is
 **industry-level adoption not deployment, read-from-secondary/news-page with the full PDF unparsed** — held 🟡 **below the
 anchor bar**, texture not an anchor. No rewrite — a strengthening of the *phenomenon* (US industry leg, inflow framing) and
 a distributional sharpening, with the AI *attribution* held open as before.
+**Sixth cross-national leg, in employer-survey form, 2026-W49 (OECD "The Employment Impact of AI").** The OECD's largest
+multi-country employer/worker survey (Dec 1; 8,000+ employers, 22,000+ workers, ~13–14 countries) adds a **sixth
+national-scale leg** (after Stanford/ADP + US Census, BOK, StatCan, Burning Glass): where AI *did* drive headcount cuts,
+**47% of those employers say early-career staff were hit harder than advanced-career, vs 9% the reverse** — the "career
+ladder under pressure" finding. Crucially it arrives with a **built-in attribution hedge**: AI-driven layoffs are rare
+overall (~1% of adopting firms; adopters 3× more likely to be *growing* headcount), and the OECD cautions AI is "one of
+several forces" and that **youth unemployment has been worsening for at least a decade** in some countries. So this is the
+cluster's established shape — *phenomenon-corroborated (early-career strain is real and cross-national), attribution-
+contested (it predates AI and AI-attributed cuts are rare)* — now from a 14-country employer survey, held 🟡 (employer
+self-report, correlational, read-from-secondary, primary 403'd). No rewrite — a sixth leg confirming the entry-rung
+phenomenon while keeping the AI attribution open, exactly as the prior five do.
 
 ## 🌰 Meaning-targeted automation
 Automation is not meaning-neutral within a job: the micro-tasks workers find most agentic and

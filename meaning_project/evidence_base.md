@@ -401,6 +401,38 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   consistent cores; full report PDF pending).
   https://www.raiseus.ai/news/new-report-white-collar-industries-are-1-5-million-jobs-short-of-trend ·
   https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says
+- **OECD, "The Employment Impact of AI" — the largest multi-country *employer + worker* survey yet: AI-driven layoffs
+  remain rare (~1% of adopters), with the career ladder under pressure where AI did cut; 🟡, BELOW the 🟢 bar (added
+  2026-W49).** OECD (Directorate for Employment, Labour and Social Affairs), "The Employment Impact of AI" (2d7de510-en),
+  released **Dec 1, 2026** (date + figures read across the OECD summary pages + four secondaries — the OECD publication
+  page returned **HTTP 403** this session, as the W47 OECD "work organisation" paper did; full report PDF on the backlog).
+  🟡 **with caveats — a large official employer/worker *survey*, correlational self-report, not peer-reviewed, NOT a
+  measured meaning outcome, read-from-secondary; explicitly NOT a 🟢 anchor** (reported base: **8,000+ employers and
+  22,000+ workers across ~13–14 OECD countries**, with comparable data from Japan; a sources discrepancy on the country
+  count, 13 vs 14, logged). *Shows:* **AI-driven layoffs remain limited** — among AI-adopting employers, **11% report
+  reducing headcount** over the past year and **only 9% of those** say AI was a *major* factor (the OECD's own framing:
+  only **~1.7% of AI-adopting firms** report an AI-related reduction that hit early-career staff harder; one secondary
+  rounds this to "AI behind cuts at ~1 in 100 adopting employers"); AI adopters are **~3× more likely to report headcount
+  *growth* (39%) than reduction (11%)**; **where AI did play a role in cuts, 47% of those employers say early-career staff
+  were impacted more than advanced-career, vs 9% the reverse** (the "career ladder under pressure" finding); and the OECD
+  **hedges attribution explicitly** — **AI is one of several forces**, and **youth unemployment has been worsening for at
+  least a decade** in some countries. *Use:* lands on **two** threads. **(1) Macro-null / "Was it ever AI?":** the
+  **demand/employer-side confirmation** of the aggregate reading — the largest cross-national employer survey yet, saying
+  AI layoffs are ~1-in-100 and that adopters are mostly *growing* — an employer-expectations leg alongside Yotzov
+  ("nine-in-ten executives see no impact") and the **honest-hedge roster** (StatCan "cooling, not AI shock"; BOK
+  "amplifier, not culprit"; OpenAI/Upwork "ChatGPT use alone does not explain these changes"): an *official* body hedging
+  its own attribution. **(2) Experience-creep:** the early-career-harder-hit cut (47% vs 9%) is a **sixth cross-national
+  leg** on the entry-rung thread (after Stanford/ADP + US Census, BOK, StatCan, Burning Glass), in **employer-survey
+  form** — consistent in direction with the whole cluster, arriving with the OECD's own "predates AI / one of several
+  forces" hedge, i.e. *phenomenon-corroborated, attribution-contested*, the cluster's established shape. *Limits (state
+  honestly):* 🟡 not 🟢 — employer self-report (the mirror of the Challenger self-attribution problem the project holds
+  below the bar, though here the direction is *conservative*: most firms decline to credit AI); correlational, not causal;
+  read-from-secondary with the primary 403'd; *stated* headcount effects, not a measured meaning/wellbeing outcome;
+  country-count discrepancy pending. Follow-up: parse the full PDF for the exact country count, the early-career
+  methodology, and any **job-quality / autonomy / intensity** findings (which would matter more to the meaning axis than
+  the headcount headline). VERIFIED 2026-W49 (OECD summary pages + four secondaries, consistent cores; full report PDF
+  pending; primary publication page 403'd).
+  https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html
 - **NY Fed — "Remote work, not AI, sidelined recent college graduates"** (Natalia Emanuel [NY
   Fed], Emma Harrington [UVA], Amanda Pallais [Harvard]; *Liberty Street Economics*, 1 Jun 2026).
   Federal employment data + an occupational remotability index, plus a single Fortune-500 tech-
@@ -580,6 +612,40 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   *where* the hiring landed (broad services + health care; high-exposure sectors flat), not an all-clear. Texture, not a
   pillar; the strongest clean "calm/firming surface, high-exposure sectors flat beneath" print since W36. VERIFIED
   2026-W45 (BLS primary archive). https://www.bls.gov/news.release/archives/empsit_11062026.htm)*
+  *(BLS **November 2026**, added W49 — the pre-committed aggregate test flagged in W47/W48, read directly from the BLS
+  primary archive release empsit_12042026; it returned **weak and revision-reinforced**, but the cooling is broad/cyclical,
+  NOT AI-shaped:* **−6,000 payrolls** — an outright monthly decline and a large miss (~**+86–90K** consensus; Dow Jones
+  +86K, LSEG +90K) — with **September revised down +60K → +3,000** and **October +165K → +144,000** (combined **−78K**), so
+  the prior two months are materially weaker than reported; **U 4.0%** (down from 4.1%; 4.5% a year earlier) **but with
+  participation 61.8% and emp-pop 59.3% little changed** — the rate fall reflects a soft labour-force reading, not
+  re-employment (the "good number" is the weak kind of good); **AHE $38.10, +0.2% m/m / +3.0% y/y** (wage growth still
+  cooling). **Composition (load-bearing):** the monthly losses are **consumer-facing / cyclical** — **leisure & hospitality
+  −31K**, **transportation & warehousing −13K** (couriers & messengers **−22K**, after +18K in October), **government −12K**
+  (federal −7K, state −2K, local −3K), **retail −6K** — while the tracked **high-AI-exposure white-collar sectors held or
+  grew**: **information +1,000** (flat/slightly positive, reversing the Aug/Sep declines), **professional & business
+  services +17K** (temp help +11K), **financial activities −5K** ("changed little," a slow bleed — down **129K since its
+  May-2025 peak** — but *not* accelerating), with **health care +17K** (a deceleration from the ~30K prior-12-month average)
+  and **manufacturing +13K**. **No AI mention in the release.** *Use:* the **fifth** distinct macro test in the tracking
+  window (calm-bad W32 → reversed; strong W36; weak W40; strong W45; now **weak-and-revision-reinforced W49**). It does two
+  things: **(1)** it **returns the null's gloss to "cooling"** — and unlike W40 (September, later softened on the W45
+  revision) this one is revision-*reinforced* (September walked down to +3K; October to +144K), so the late-2026 US labour
+  market has **genuinely decelerated**, which the project should state plainly; **(2)** but by the composition-over-headline
+  discipline the null lives on, **the cooling is not AI-attributable** — the bite is in leisure/transport/government/retail
+  (consumer-cyclical; couriers reversing an October bump; government reflecting fiscal drag), while the AI-exposed
+  white-collar core (information +1K, prof/biz +17K) was among the month's *better* performers and financial only continued
+  its slow multi-year drift. The genuine AI-adjacent signal stays the **slow burn** (financial −129K since May-2025;
+  information's longer-run decline — one secondary computes information −3.8% y/y vs total +0.5%, *unverified against the
+  primary, held loosely*), not the headline. So the macro-null does not break; it holds in its **cooling** form — *a cooling
+  aggregate whose cooling is not AI-attributable (this month), which is exactly where the meaning question stays live.*
+  **Load-bearing caveat:** one preliminary print (its own two revisions pending — the W45 September walk-back is the
+  standing reminder not to over-read even a revision-reinforced one); a *weak* aggregate is precisely where an AI-driven
+  hiring freeze would be indistinguishable from a macro-driven one, so "not AI-shaped" is a statement about *where the
+  losses landed* (consumer/cyclical, not the exposed white-collar core), not an all-clear; the information −3.8% y/y figure
+  is a secondary computation, not from the primary tables. **Cadence:** first of the December cluster W48 flagged — the
+  **Fed's final 2026 decision (Dec 9, W50)** follows, with market pricing (Fox/CME FedWatch) heavily on a **25bp hike** to
+  4.00–4.25% despite the weak print (an inflation-over-labour, stagflation-adjacent posture — logged as context, not
+  resolved; the decision is next week). VERIFIED 2026-W49 (BLS primary archive).
+  https://www.bls.gov/news.release/archives/empsit_12042026.htm)*
   *Dallas Fed TBOS:* 66% of TX firms use AI; 10% already cut
   headcount need, 30% expect to. *NACEWEB:* entry-level AI-skill demand ~tripled in two survey
   quarters; **40% of early-career workers report changing career plans because of AI.** *Use:*

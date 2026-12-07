@@ -641,6 +641,33 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   off-axis this week: an OECD AI-workforce supply/demand working paper (~Nov 16/25, off the meaning axis) and the standing
   Korn Ferry/ZipRecruiter vendor material.)*
 
+## W49 note (2026-W49 — the aggregate test landed; no new standalone idea, two existing ideas sharpened)
+- W49 (Nov 30–Dec 6) was **substantive on the labour/attribution core** — both the items W47/W48 pre-flagged landed within
+  three days — but stayed quiet on the measured-meaning core (no new UBI/purpose, companion, or Economic Index). No new
+  standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48). The two in-window items
+  — **(1) the BLS November jobs print** (Dec 4: **−6K payrolls**, a big miss; September/October **revised down 78K**; U
+  4.0% only because participation was little changed; losses **consumer/cyclical** — leisure −31K, transport/couriers
+  −13K/−22K, government −12K, retail −6K — while the **AI-exposed white-collar core held or grew** (information +1K, prof/
+  biz +17K, financial −5K slow-bleed); no AI mention) and **(2) the OECD "The Employment Impact of AI"** (Dec 1: 8,000+
+  employers / 22,000+ workers, ~13–14 countries; **AI-driven layoffs ~1-in-100 adopters**, adopters 3× more likely to be
+  *growing* headcount, but **early-career hit harder where AI did cut**, 47% vs 9%; OECD hedging attribution) —
+  **sharpen two existing ideas** rather than seeding one. (1) **"Was it ever AI? The confounded canary"** (W23) gains its
+  cleanest *aggregate* worked example yet: a genuinely cooling, revision-reinforced print whose weakness is demonstrably
+  consumer/cyclical — *not* in the AI-exposed sectors — paired in the same week with the largest employer survey (OECD)
+  finding AI layoffs are rare. The essay's spine ("the cooling is real; the AI attribution is not") now has a macro datum
+  and a demand-side survey landing together; it also gains the **Fed hike-into-weakness (Dec 9) posture** as a clean
+  "the market read this cooling as inflation-driven, not AI-driven" aside. (2) **"The edges fray first"** (W29) gains a
+  **sixth cross-national leg** (OECD early-career-harder-hit, employer-survey form, with the OECD's own "predates AI / one
+  of several forces" hedge). Both updated above / in evidence_base and concepts; a monthly print and an employer survey are
+  texture, not arguments, so neither idea is promoted. *(Honesty notes: the November print is a preliminary BLS estimate
+  (two revisions pending), read from the primary archive; "not AI-shaped" is a statement about where the losses landed,
+  not an all-clear (a weak aggregate hides an AI freeze). The OECD report is a large official **employer self-report
+  survey**, correlational, read-from-secondary with the publication page 403'd — held 🟡 below the 🟢 bar, not a measured
+  meaning outcome. Below-bar/forecast this week: the **WEF Future of Jobs 2027** forecast (31M losses by 2032, net +89M —
+  an exec-survey projection, useful only as another belief-vs-outcome entry), **Challenger's November AI-attributed-layoffs
+  tally** (20,992; self-attributed, below bar), the **SCSP task-force report** (policy group), and a Dec-7 tech-worker
+  survey (out of window).)*
+
 ## Parking lot (raw sparks)
 - "AI in the paycheck, not the headcount" (2026-W35 watch): a recurring reading that AI's near-term bite
   falls on *wages and hours* more than *employment counts* — Apollo/Slok (AI-exposed wage growth ~6.7pp
