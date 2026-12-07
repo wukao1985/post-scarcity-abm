@@ -24,6 +24,14 @@ Rules, stated so they can be argued with:
     uncounted (audit entry 32). The alternative was to keep adding one variant
     per wording forever, which is how the instrument drifted the first two
     times. 读完 is deliberately NOT normalised: it means the whole body.
+  * Added 12-07 (second change that day): besides the literal FULL list, a
+    window counts as FULL STRUCTURALLY when it holds an unnegated 读完 and
+    also 正文, 全文 or 原文 anywhere in the same window. Reason: the list matched
+    "PDF 全文逐字读完" but missed "正文逐字读完" and "逐字读完正文" -- still keyed
+    to word order, and it undercounted a full read in the midlife guide.
+    前半/部分/一半 in the same context veto the STRUCTURAL route only, so
+    "读完正文前半" is not promoted to FULL; whether it counts at all still
+    depends on the PART list.
 
 Run:  python3 meaning_project/tools/count_depth.py
 """
@@ -90,6 +98,8 @@ _PART = [norm(p) for p in PART]
 _FULL = [norm(p) for p in FULL]
 
 NEGATORS = (u'没', u'未', u'不')
+STRUCT_FULL_OBJ = (u'正文', u'全文', u'原文')
+STRUCT_FULL_VETO = (u'前半', u'部分', u'一半')
 
 
 def has(window, patterns):
@@ -111,11 +121,26 @@ def has(window, patterns):
     return False
 
 
+def struct_full(window):
+    """FULL by structure: 读完 (KEEP here) beside 正文/全文/原文, unnegated."""
+    for i, ch in enumerate(window):
+        if ch != KEEP:
+            continue
+        if i and window[i - 1] in NEGATORS:
+            continue
+        ctx = window  # the whole +-40 window: 正文 and 读完 can sit far apart
+        if any(v in ctx for v in STRUCT_FULL_VETO):
+            continue
+        if any(o in ctx for o in STRUCT_FULL_OBJ):
+            return True
+    return False
+
+
 def classify(raw_window):
     window = norm(raw_window)
     hit_a = has(window, _ABSTRACT)
     hit_p = has(window, _PART)
-    hit_f = has(window, _FULL)
+    hit_f = has(window, _FULL) or struct_full(window)
     if hit_p or (hit_a and hit_f):
         return 'part'
     if hit_f:
