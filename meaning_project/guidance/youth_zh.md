@@ -32,25 +32,55 @@
    （Zhao, Wang, Zhang, Ibrahim, Kraut & Yang 2026 —— 全名是 Dora Zhao, Grace Wang, Yutong Zhang, Lujain Ibrahim, Robert E. Kraut, Diyi Yang（斯坦福／牛津／CMU），"AI Deactivation Reduces Loneliness and Increases Social Interaction"，arXiv:2611.25263v1，2026-11-18 提交，只有 v1，[arXiv DOI 10.48550/arXiv.2611.25263](https://doi.org/10.48550/arXiv.2611.25263)，未经同行评审。预注册的（OSF，这一条我只在摘要外的概述里见到，没逐字核到）；入选条件是美国、每天用 ChatGPT 至少 15 分钟、账号满一个月、以 Chrome 为主浏览器，停用由一个浏览器扩展封掉三十多个 AI 站点来执行。所有 β 都是"以基线标准差为单位"，报的是"条件×时期"交互项，不是原始分。读到哪儿：HTML 全文逐字读到 2.3 节末（约 9 万字符里的 4 万，占四成四），方法节、讨论节和限度一节都没逐字读到，所以流失率（概述里写处理组留存 85.9%、对照组 74.3%，两组不一样）和预注册偏离（概述里写把预注册的 ANCOVA 换成了混合效应模型）我都只看到概述，没核到原文）
    所以该盯的信号是"离不开"，不只是"用得多"；也留意 AI 是不是顶掉了本来会去问人的那一下。
    亲密感本身也说明不了什么。🔴 **但上一版用来支撑这句的那组数字已经停用，下面这段留着只为说明改了什么，别再引。** 原来写的是：美国 463 名成人（聊天机器人"伴侣"、异地恋、见面恋各约 155 人），跟真人越亲密越不孤独，跟聊天机器人越亲密反而越孤独（标准化系数约 +0.22，真人两组约 −0.28 和 −0.36）；可一旦把"有没有人帮"（社会支持）放进模型，三组的这条关联都不显著了，社会支持本身和孤独强相关（约 −0.4 到 −0.56）。🔴 **这一整段降级，上面那三个数不要再引。** 这一轮去核原文：那个 DOI 我这里解析不了（ScienceDirect 抓取被拒），*Computers in Human Behavior: Artificial Humans* 这份期刊 PubMed 不收，按作者加主题检索搜出来的是**另一篇**——同一批作者（多一位 Yiyang Li）、同样 Prolific 招募、同样三组对比，但只有 150 人（每组 50），而且里面既没有"亲密感与孤独"的系数，也根本没有社会支持这个变量（孤独在那篇里是控制变量）。所以我怀疑上一版那两篇二手报道说的就是这一篇、人数被放大了三倍；也可能真有一篇更大的期刊版，我核不到。🟢 **我读完的那篇能说的是**：AI 伴侣组的亲密感水平比真人两组低（M=5.70 对 6.16 和 6.18，F(2,147)=4.99，p<0.01）；亲密感预测关系满意度（β=0.56，p<0.001），三组一样强；孤独感预测更低的关系满意度（β=−0.16，p<0.05）。作者自己说方向性还没解开。（Masterson, Ye, Li & Robert, "The Imitation of Intimacy: Comparing Satisfaction in Intimate Human and AI Companion Relationships"，HRI Companion '26（ACM/IEEE 人机交互会议 companion 论文集，2026-03，爱丁堡），[doi:10.1145/3776734.3794515](https://doi.org/10.1145/3776734.3794515)，CC BY 4.0，PDF 全文逐字读完；横截面，Prolific 招募，每组 50 人共 150 人，入选条件是美国、成年、恋爱 7 个月到 1.5 年，没写预注册，作者自己把它叫 exploratory、结果叫 preliminary，只有 6 页。还有两处限度要自己看清：LLM 组平均 39 岁、真人两组 32 和 35 岁，所以年龄是被控制掉的；而"LLM 伴侣"这一组把 ChatGPT 这类通用工具也算进去了，所以它量的不完全是"陪伴型 AI"）
-   🟡 要看的也许不是"跟 AI 多亲"，而是"出事时有没有真人能帮"——但这句现在算我的推论，不是上面哪篇证明的，因为能证明它的那个模型我核不到。
-   16 国 15,925 名 15–22 岁年轻人的调查方向一致，不过报告原文的说法比我上一版谨慎得多。
+   🟡 要看的也许不是"跟 AI 多亲"，而是"出事时有没有真人能帮"——这句算我的推论，不是上面哪篇证明的，因为能证明它的那个模型我核不到。
+   🔴 **而且下面这份 Gallup 报告其实不太支持它，甚至有点反着。** 它那个"高 70% 的调整后几率"是在控制了
+   friendship quality 和 social-time satisfaction 之后还留着的——也就是说，把"真人关系好不好、线下相处够不够"
+   按住了，AI 陪伴和孤独的关联并没有消失。这跟"问题其实只在有没有真人"说的不是一回事。
+   两点要说准：friendship quality 不等于"出事能打给谁"那种支持可得性，这两个构念本来就不同；而且那条估计的
+   "other characteristics" 报告没印出来，我没法知道里面有没有社会支持。所以它不足以推翻上面那句推论，
+   但**我手上唯一核实过的那个数并不替它说话**，所以这条自查题现在只能当一个值得问的问题，不是一条有证据的建议。
+   16 国 15,925 名 15–22 岁年轻人的这份调查，现在是这一条里唯一核到原文的证据，不再是别的结论的旁证。
    🟢 **"约三分之一"是 16 国的中位数，不是总体比例**：原文写的是 "a median of 33% report using AI for companionship"，
    而且汇总权重做过调整，让每个国家对总样本的贡献相等——所以这是"各国的中位数"，不能读成"全体年轻人里有三分之一"。
    🟢 **"朋友全在网上的人更常找 AI 陪"有数字，而且作者当场就把话收住了**：有线上专属好友的人报告 AI 陪伴的比例是 42%，
    没有的是 26%；紧接着原文自己写 "these patterns do not establish whether AI companionship supplements or substitutes
    for human relationships"。上一版漏了这句保留。整份报告也明写 "Because the study is observational, the findings
    cannot establish cause and effect"。
-   🟡 **"这些人更孤独"这一句我没核到原文。** 报告似乎确实报了"把 AI 当社交伴侣的人，孤独感偏高的调整后几率约高 70%"，
-   但这个数字出现在我读不到的那部分（PDF 前约四成是逐字，后面六成只拿到模型摘要），所以它现在只能算线索，不能当已核实的数字。
-   同一处还有一个没解开的矛盾：Gallup 的新闻稿把模型里的好友类型写成"面对面／仅线上／先线下后线上／AI"四类，
-   而报告摘要说 AI 不算好友类型、只是协变量。两种说法我都没能逐字核到，先记在这里。
+   🟢 **"这些人更孤独"这句现在核到了原文，是真的，但它只有一句话、没有区间。** 第 45 页原文：
+   "young people who report using AI as a social companion or friend also have 70% higher adjusted odds
+   of higher loneliness than those who do not report AI companionship, after accounting for friendship
+   quality, social-time satisfaction and other characteristics"。要紧的是这个数**只出现在正文一句话里**，
+   第 4 章的图表都没把它印成数字，所以"other characteristics"到底控了些什么，查不到；全报告也没给它置信区间。
+   作者自己紧接着写 "These findings are observational and do not establish whether dissatisfaction with
+   social time or AI companionship contributes to loneliness"。
+   🟢 **差点被我写错的一个数**：同一节第 44 页有个 "approximately 1.6 to 1.7 times the adjusted odds of
+   higher loneliness"，那是**仅线上好友**的，不是 AI 的。两个结果隔着一页，数值又正好接近 70% 换算出来的 1.7，
+   很容易挪到一起。核的时候我本来就是带着"大概 1.7"去问的，是原文那一句把我拦住了。
+   🟢 **上一版那个"没解开的矛盾"解开了，而且是新闻稿不对**：报告自己的正文和图注都把 AI 陪伴当**协变量**，
+   不是好友类型。第 43 页图 4.5 的回归注：模型 "adjusts for friendship quality across all three modes,
+   satisfaction with in-person time spent with friends and family, AI companionship" ——AI 和好友类型并列在控制项里。
+   报告的三种好友模式是面对面／先线下后线上／仅线上，第 4 页还明写这三类**不互斥**。Gallup 新闻稿把 AI 写成第四类
+   好友类型，是对它自己这份报告的误述。
+   🟡 **两处"33%"的分母不一样，报告没打通。** 第 2 页执行摘要写 "Among all respondents, a median of 33%"，
+   而第 36 页图 3.8 的注把分母写成"过去一个月至少用过一次 AI 的人"。按使用频率拆开是日用者 50%、周用者 35%、
+   更少用的 24%（第 36 页），这几个显然是在 AI 使用者里算的。所以"三分之一"到底是全体还是 AI 使用者里的三分之一，
+   报告两处说法对不上，我没法替它定，引用时就说"报告写的是 16 国中位数 33%"，别换算成人数。
+   🟡 **报告从没印出那道题是怎么问的。** 全文到尾注都没有问卷附录，AI 陪伴这一项只以"using AI as a social
+   companion or friend"的描述出现；印出来的那道 AI 题是用量题（"In the past month, how often did you
+   intentionally use AI apps, websites or platforms?"，第 34 页）。所以上面每个比例都压在一道没公开措辞的自报题上。
    （Gallup & Boston Children's Digital Wellness Lab (2026)，*Friendship in an Online-Offline World: Digital Life,
    Connection and Wellbeing Among Young People*，2026 年 11 月，第一期（Phase 1）报告，无 DOI；
    报告 PDF 在 https://digitalwellnesslab.org/wp-content/uploads/BCH_Gallup-Digital-Life-Insights_Report.pdf ，
-   读到执行摘要、"Notes About the Findings"、第 1 章和第 2 章前半逐字，第 3、4 章和结语没读到。
+   **这一轮整份读完了逐字正文，到第 53 页尾注**（上一版只读到第 2 章前半，其余是模型摘要——那个限度现在不成立了）。
+   孤独感用的是三题量表 TILS，合成 3–9 分（第 4 页，尾注 2 引 Hughes et al. 2004）；15–22 岁，2026 年 5 月 28 日至
+   8 月 21 日分国调查（表 1.1，第 7 页）。报告**没给总样本量**，上面那个 15,925 是我按表 1.1 各国样本量加出来的，
+   不是报告印出的数字；图表里的具体数值这次也没提取到，所以凡是只在图上的数都没核。
    **抽样有两处限度要记**：16 国里 14 国用的是非概率网络样本（只报 credibility interval，原文明写这些估计
    "do not account for clustering, stratification, or potential coverage and selection biases"），
    只有肯尼亚和南非是面对面的概率抽样——所以上一版把整项说成"在线调查"不准确。
+   报告只对肯尼亚和南非这两国用了 nationally representative 的说法，对那 14 国的网络样本一个字没提；
+   全文也没有一句提醒不要往全国年轻人身上推。🟡 一份专门问"线上专属好友"和"AI 陪伴"的调查用网络样本，
+   本身就偏向上网更多的人，这一句是我加的，报告没说。
    另外，关于线上好友的那组问题**只问了能经常用上联网设备的人**，而在肯尼亚符合这条的只有 58%；
    上面 42% 对 26% 那个比较就建在这个底子上。实地时间 2026-05-28 至 08-21，各国样本约 1,000 人（荷兰 820）。
    报告由 Pinterest Impact Fund 资助，而它的主调是"线上好友多半是在给线下关系做加法，不是替代"；
