@@ -42,6 +42,58 @@ Rules, stated so they can be argued with:
     the trigger narrowed, because the instrument should see citation wordings it was
     never told about, and prose should stay out of its vocabulary. Audit entry 44.
 
+  * Added 12-07 (SIXTH change that day) -- THE UNIT CHANGED. Up to now the unit
+    was one depth ANNOTATION found in a +-40-character window around a trigger
+    word, and five of the six changes above were repairs to that scheme: a
+    missing wording, a missing trigger, a false positive on prose. The fifth
+    change broke it outright. A citation that read only a blog -- "只读了博客" --
+    contains none of the trigger words 摘要/正文/全文/原文/逐字, so no window ever
+    opens around it and it cannot be counted; while the one in older_adults_zh.md
+    IS counted, because it happens to say "原文页打不开". An instrument whose
+    coverage depends on an incidental word is not measuring anything.
+
+    So the unit is now one CITATION ENTRY: one outermost full-width parenthetical
+    that contains an identifier, as groups() below cuts them. An entry gets
+    exactly one classification, from the whole entry's text, with no window and
+    no trigger. This is also the unit the guides' headers want: "30 条外部引文，
+    其中 6 条只核到摘要" is a sentence a reader can check by counting, which
+    "114 条标注" never was.
+
+    Three consequences, stated so they are not mistaken for errors:
+      * The numbers drop a long way (midlife 114 -> 30). Nothing was removed from
+        any guide; one citation that mentions its depth four times used to count
+        four times and now counts once.
+      * Entries whose only identifier is our own study (who_keeps_meaning_study)
+        are excluded. Read depth is a question about someone else's paper; our
+        own results file is not read to a depth.
+      * A fourth bucket, 'secondhand', for a citation that reached only a blog or
+        a press release and never the paper. It is weaker than abstract-only,
+        since nothing the authors wrote was read, and folding it into 摘要 is what
+        let two such citations pass as abstract-level reads.
+    The old window count is still printed, labelled 标注, because it measures
+    something real (how often depth is mentioned) and because keeping it makes
+    this change auditable rather than a silent renumbering. Audit entry 50.
+
+  * Added 12-07 (fifth change that day): three gaps found by the new companion
+    tool check_depth_gaps.py, which asks the opposite question -- is any citation
+    missing an annotation -- and consults this classify(). Running it turned up
+    citations that DO state a depth in wordings this file had never been told:
+      (a) a read stopped at a named section, "读了正文到 §7.1" -- PART. The old
+          struct_part route demanded a quantity word (一部分/前半/一半), and a
+          section number is not one.
+      (b) a read reported per section or per table, "取自第 4 节逐字", "取自表 4
+          的 B 栏" -- PART. The PART list held 逐字读, which needs 读 next to
+          逐字; here the verb is 取自.
+      (c) a read that never reached the cited work at all, only a blog post or a
+          press release about it: "只读了博客", "只核了 Monash 新闻稿的两处转载".
+          This is NOT abstract-only -- it is weaker, since nothing the authors
+          wrote was read -- so it gets a FOURTH bucket, 'secondhand', rather than
+          being folded into 摘要. Two citations were in this state and counted in
+          no bucket, which flattered every header that said how far the file had
+          been read. Audit entry 50.
+    The fourth bucket is why the printed line now has four numbers. A file with no
+    second-hand citation prints 0 there and its header needs no new wording.
+
   * Added 12-07 (fourth change that day): besides the literal PART list, a window
     counts as PART STRUCTURALLY when an unnegated plain 读 sits beside 正文/全文/原文
     and one of 一部分/前半/一半, and nothing in the window says FULL. Reason: the
@@ -81,7 +133,20 @@ PART = [
     u'逐字读',
     u'分三段读 PDF 正文逐字',
     u'那一条取自全文',
+    u'读正文到',          # 读了正文到 §7.1 -- stopped at a named section
 ]
+# Sources that are ABOUT the cited work but are not the cited work. Reading only
+# one of these is weaker than reading an abstract, so it is its own bucket.
+SECONDHAND_SRC = (u'博客', u'新闻稿', u'转载', u'报道', u'二手')
+# The guides describe their own earlier mistakes in fixed words. A sentence that
+# opens with one of these reports what a PREVIOUS version of the guide did, not
+# how far this citation was read, so it must not count as an annotation. Without
+# it, the Masterson retraction paragraph in midlife_zh.md -- "当时只核了二手报道。
+# 这一轮去核原文" -- counted as a second-hand read, while the citation it belongs
+# to says 全文逐字读完. Audit entry 50.
+RETRO_MARK = (u'\u4e0a\u4e00\u7248', u'\u5f53\u65f6', u'\u539f\u6765')
+# Section/table markers, for a read reported per section rather than per share.
+SECTION_MARK = (u'节', u'表', u'§')
 FULL = [
     u'读 PMC 全文',
     u'PDF 全文逐字读完',
@@ -93,8 +158,53 @@ FULL = [
 ]
 
 
+# What counts as a citable identifier, taken from an inventory of what the five
+# guides actually use: 83 doi:, 62 PMID, 36 PMC<digits>, 18 arXiv:, 6 RESULTS.md,
+# 4 SSRN, 4 NBER. An entry whose only identifier is a bare journal name is not
+# matched, which is a known hole -- see audit entry 50.
+IDENT = re.compile(
+    u'PMID\\s*\\d+'
+    u'|doi:'
+    u'|arXiv:\\d'
+    u'|PMC\\d+'
+    u'|NBER\\s+[Ww]'
+    u'|SSRN'
+    u'|RESULTS\\.md'
+)
+
 NORM = (u'核到', u'核了', u'读到', u'读了')
 KEEP = u'\u0001'  # stands in for 读完 while the verbs are collapsed
+
+
+OPEN, CLOSE = u'\uff08', u'\uff09'
+# Our own results files. An entry citing only these is not an external read.
+INTERNAL = u'who_keeps_meaning_study'
+
+
+def groups(text):
+    """Yield (start, end, body) for each OUTERMOST full-width paren group.
+
+    A citation in these guides is one parenthetical: "（author, journal,
+    identifier, how far it was read）". It runs from part of a line to a dozen
+    lines, and the next citation often begins on the same line, which is why
+    line-distance heuristics kept attributing one citation's annotation to its
+    neighbour. Nesting is counted, because a citation carries version markers in
+    inner parens, e.g. "arXiv:2609.07243（v3，2026-10-21）".
+
+    A stray close paren at depth 0 is ignored rather than raising: paren balance
+    is checked separately, and a crash here would hide every other finding.
+    """
+    depth = 0
+    start = None
+    for i, ch in enumerate(text):
+        if ch == OPEN:
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == CLOSE and depth:
+            depth -= 1
+            if depth == 0:
+                yield start, i + 1, text[start:i + 1]
 
 
 def norm(text):
@@ -188,17 +298,78 @@ def struct_part(window):
     return False
 
 
+def struct_verbatim_section(window):
+    """PART by structure: an unnegated 逐字 reported against a section or table.
+
+    Added 12-07 (fifth change, audit entry 50). The PART list's 逐字读 requires
+    the verb next to 逐字; the Jacobs citation in programmers_zh.md writes
+    "取自第 4 节逐字" and "取自表 4 的 B 栏", where the verb is 取自 and the
+    annotation is still a perfectly clear partial read. Requiring a section or
+    table marker keeps this from firing on 逐字核对 of an abstract, which the
+    ABSTRACT list already owns and which would otherwise be demoted to PART.
+
+    classify() additionally consults this route only when the window says
+    nothing about an abstract. The first version did not, and it demoted a
+    genuine abstract-only citation in midlife_zh.md to PART: that window reads
+    "PubMed 摘要逐字核对；Nature 页面抓取被拒，正文和限度一节一个字没读到", where
+    the 逐字 belongs to the abstract check and the 节 comes from a sentence saying
+    the body was NOT read. The negation guard cannot see that, because the
+    negated verb sits twenty characters away from 逐字. Audit entry 50.
+    """
+    if u'\u9010\u5b57' not in window:
+        return False
+    if not any(k in window for k in SECTION_MARK):
+        return False
+    for i in range(len(window) - 1):
+        if window[i:i + 2] != u'\u9010\u5b57':
+            continue
+        if i and window[i - 1] in NEGATORS:
+            continue
+        return True
+    return False
+
+
+def struct_secondhand(window):
+    """SECONDHAND: only a blog, press release or news report was read.
+
+    Added 12-07 (fifth change, audit entry 50). Two citations said plainly that
+    the cited paper was never opened -- "只读了博客", "只核了 Monash 新闻稿的两处
+    转载" -- and landed in no bucket, so both the per-file counts and the headers
+    built on them described the file as better-read than it was.
+
+    Deliberately NOT folded into 摘要: an abstract is the authors' own words, a
+    press release is someone else's summary of them, and the project's rule that
+    a citation must say how far it was read exists precisely to keep those apart.
+    classify() reaches this route only when nothing says abstract, part or full,
+    so a citation that read the abstract AND a blog still counts as 摘要.
+    """
+    if not any(k in window for k in SECONDHAND_SRC):
+        return False
+    if any(k in window for k in RETRO_MARK):
+        return False
+    i = window.find(u'\u53ea\u8bfb')          # 只读 (also 只核了/只读了 after norm)
+    while i >= 0:
+        if i == 0 or window[i - 1] not in NEGATORS:
+            return True
+        i = window.find(u'\u53ea\u8bfb', i + 1)
+    return False
+
+
 def classify(raw_window):
     window = norm(raw_window)
     hit_a = has(window, _ABSTRACT)
     hit_f = has(window, _FULL) or struct_full(window)
-    hit_p = has(window, _PART) or (not hit_f and struct_part(window))
+    hit_p = (has(window, _PART)
+             or (not hit_f and struct_part(window))
+             or (not hit_f and not hit_a and struct_verbatim_section(window)))
     if hit_p or (hit_a and hit_f):
         return 'part'
     if hit_f:
         return 'full'
     if hit_a:
         return 'abstract'
+    if struct_secondhand(window):
+        return 'secondhand'
     return None
 
 
@@ -208,7 +379,14 @@ def main():
         with io.open(path, encoding='utf-8') as fh:
             body = u''.join(l for l in fh if not l.startswith(u'>'))
         tags = sum(body.count(c) for c in (u'\U0001F7E2', u'\U0001F7E1', u'\U0001F534'))
-        counts = {'abstract': 0, 'part': 0, 'full': 0}
+        counts = {'abstract': 0, 'part': 0, 'full': 0, 'secondhand': 0}
+        entries = {'abstract': 0, 'part': 0, 'full': 0, 'secondhand': 0, None: 0}
+        total = 0
+        for _s, _e, g in groups(body):
+            if not IDENT.search(g) or INTERNAL in g:
+                continue
+            total += 1
+            entries[classify(g)] += 1
         seen = []
         for m in re.finditer(u'摘要|全文|正文|原文|逐字', body):
             lo, hi = max(0, m.start() - 40), m.end() + 40
@@ -218,8 +396,12 @@ def main():
             if kind:
                 counts[kind] += 1
                 seen.append(hi)
-        print(u'%-22s 标注=%d  只到摘要=%d  读了部分=%d  读完正文=%d' % (
-            os.path.basename(path), tags, counts['abstract'], counts['part'], counts['full']))
+        print(u'%-22s 外部引文=%d  只到摘要=%d  读了部分=%d  读完正文=%d  只到二手=%d  无标注=%d'
+              % (os.path.basename(path), total, entries['abstract'],
+                 entries['part'], entries['full'], entries['secondhand'],
+                 entries[None]))
+        print(u'%-22s   （旧口径，按窗口数标注：标注=%d  摘要=%d  部分=%d  读完=%d）' % (
+            u'', tags, counts['abstract'], counts['part'], counts['full']))
 
 
 if __name__ == '__main__':
