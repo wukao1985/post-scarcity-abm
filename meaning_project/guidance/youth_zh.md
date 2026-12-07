@@ -2,8 +2,10 @@
 
 > 适用：大约 16–30 岁，还在上学或刚进入职场，从一开始就有 AI 可用。
 > 标注：🟢 有数据（写明出处和局限）· 🟡 有理据的推断 · 🔴 坦白的建议（是判断，不是科学）。
-> 核验深度（12-07 第四次重数，用 `../tools/count_depth.py` 数，判定规则写在该脚本的注释里）：
-> 本份 79 条标注里，4 处注明只核到摘要，3 处注明读了正文的一部分，6 处注明读完了正文。
+> 核验深度（12-07 第五次重数，用 `../tools/count_depth.py` 数，判定规则写在该脚本的注释里）：
+> 本份 83 条标注里，4 处注明只核到摘要，4 处注明读了正文的一部分，6 处注明读完了正文。
+> 12-07 晚又补读了第 2 条那篇 Brynjolfsson 工作论文（子代理逐字读回摘要、引言、第 1.1、1.2 节与三条脚注），
+> 摘要里漏掉的那个限定语和四条作者自述的限度已补进第 2 条，详见 `../CITATION_AUDIT_2026-12.md` 第 46 条。
 > 其余没写明读到哪一步。标着“摘要逐字核对”的，深度就只到摘要，不是读过原文。
 > 这一轮三篇 PMC 全文（孤独与 AI 依恋综述、中国陪伴 AI 问卷、美国 18–24 岁全国调查）都按正文重写过，
 > 只到摘要从 7 降到 4，读完正文从 3 升到 6；标注总数从 60 升到 79，多出来的大半是这一轮补写的限度说明。
@@ -34,7 +36,12 @@
    只有数学一科、只看短期结果，作者自己把推广性列为待研究）
    要害在于：**用的时候你感觉不到损失。**
 2. 🟢 **入门岗位可能最先缩，但这条的证据比头条看着弱。** 美国 22–25 岁、AI 暴露最高职业的就业，比同龄低暴露者落后约 19%，主要是少招人，不是裁人（作者写"no evidence that increased separations explain the divergence"，而且最暴露职业里年轻人的离职率降得至少不比最不暴露的少）。🟢 **这个 19% 是"没跟上"的差距，不是绝对降幅**：原文给的水平数是，2022 年 11 月到 2026 年 6 月，最暴露那两个五分位里的 22–25 岁就业降了约 11%，最不暴露那三个五分位涨了约 10%，差 21 个百分点，折成相对值 19%。🟢 **上一版写"算上学历差距会缩小"，这个说法太轻了，这里改准。** 表 1（22–25 岁，最暴露 vs 最不暴露五分位）：不加控制 −0.179（SE 0.036，\*\*\*）；只控利率 −0.178（***）；控远程办公 −0.152（***）；**加上职业的大学学历占比就掉到 −0.091（SE 0.053，只到 p<0.1）；三项一起控制是 −0.080（SE 0.057，不显著）**。换成 2021 年平衡样本更极端：不加控制 −0.193（***），控学历 −0.059（不显著），全控 −0.051（不显著）。所以这条不是"缩小一点"，而是**在控制最全的那一栏里已经测不出来**。作者对这一点自己留了话：学历那一项"may reflect either an alternative explanation or the very channel through which AI operates"——也就是说，它既可能是别的解释，也可能正是 AI 起作用的那条路，原文没有断定是哪一种。🟢 **还有一处上一版漏了**：更暴露和更不暴露的职业在 ChatGPT 之前就有分化，作者特别点了新冠那段。
-   （Brynjolfsson, Chandar & Chen, "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"，Stanford Digital Economy Lab，2026 年 8 月版，无编号也无 DOI，PDF 在 https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf 。读到数据一节、事实 1 至 3 连表 1 表 2、事实 4 开头逐字（约到 PDF 第 16 页），事实 5、6 的正文、限度一节和附录只拿到摘要。ADP 工资单到 2026 年 6 月，2021 年 1 月起的月度平衡面板，每月 350 万至 500 万人；AI 暴露用两套测法（Eloundou 等 2024 的 GPT-4 β 评分，以及 Anthropic Economic Index 分"替代型／增强型"用法）。**版本要分清**：2025 年 8 月那版头条是"控制企业层面冲击后相对下降 13%"，2026 年 8 月这版把头条换成了上面那个"没跟上同龄低暴露者"的 19%，并把回归估计降为旁证——所以外面流传的 13% 和 19% 不是同一个量。（SIEPR 的论文页面至今挂的还是 2025 年 8 月那版。）**抽样限度**：ADP 样本偏大企业，10 人以下的企业很少，作者自己写"there may also be selection in which firms use ADP"；约 30% 的样本缺职位名称。作者明说这是描述性的："We interpret these facts as early, descriptive indicators—canaries in the coal mine—rather than causal estimates"，并写"this work does not estimate a causal impact of AI"）
+   （Brynjolfsson, Chandar & Chen, "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"，Stanford Digital Economy Lab，2026 年 8 月版，无编号也无 DOI，PDF 在 https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf 。读到数据一节、事实 1 至 3 连表 1 表 2、事实 4 开头逐字（约到 PDF 第 16 页），事实 5、6 的正文、限度一节和附录只拿到摘要。ADP 工资单到 2026 年 6 月，2021 年 1 月起的月度平衡面板，每月 350 万至 500 万人；AI 暴露用两套测法（Eloundou 等 2024 的 GPT-4 β 评分，以及 Anthropic Economic Index 分"替代型／增强型"用法）。**版本要分清**：2025 年 8 月那版头条是"控制企业层面冲击后相对下降 13%"，2026 年 8 月这版把头条换成了上面那个"没跟上同龄低暴露者"的 19%，并把回归估计降为旁证——所以外面流传的 13% 和 19% 不是同一个量。（SIEPR 的论文页面至今挂的还是 2025 年 8 月那版。）**抽样限度**：ADP 样本偏大企业，10 人以下的企业很少，作者自己写"there may also be selection in which firms use ADP"；约 30% 的样本缺职位名称。作者明说这是描述性的："We interpret these facts as early, descriptive indicators—canaries in the coal mine—rather than causal estimates"，并写"this work does not estimate a causal impact of AI"。
+   **12-07 补读（子代理逐字读回摘要、引言、第 1.1、1.2 节与脚注 3、10、12，约 3.99 万／9.18 万字符；事实 5、6 的正文和附录仍未读到）又添四事**：
+   🔴 一、**摘要里那句"补足型职业就业平或涨"，紧跟着一个限定语**："where usage primarily complements workers, employment is flat or rising, **especially for experienced workers**"。这半句恰好是对你说的——那点安慰先给的是有经验的人，论文没说它在你这个年龄段也成立。（表 3 的分组点估计本轮没拿到逐字文本，所以这里不写分组数字。）
+   🟢 二、**13% 和 19% 为什么不是同一个量，引言里有更干净的证据**：同一个描述性的"没跟上"口径，在 2025 年 7 月那版数据上读出 15%、在 2026 年 6 月那版上读出 19%，所以 13% 到 19% 的差距里大部分是换了口径和换了数据截止，不是情况恶化；13% 那个数出自企业固定效应那一档，脚注 10 自己写 "the firm fixed-effects estimates are more sensitive than the raw descriptive results"。
+   🟢 三、**两条抽样限度对年轻人特别要紧**：行业构成 "overrepresents the manufacturing and wholesale sectors"、"underrepresents the retail and accommodation/food sectors"（第 1.1 节）——而零售和餐饮住宿正是很多人第一份工作的地方；脚注 3 说 ADP 的客户群 "may not fully reflect new business formation"，所以新成立的小公司在样本里偏少，而刚入行的人恰好容易去那种公司。脚注 10 还记了两版之间**数据管线本身改过**（换了职业编码对照表，并对缺失的职业编码做了补填），而上面说的缺职位名称的约 30% 正是被补填的那部分。
+   🟢 四、**事实 6 的摘要原话**："Adjustment is occurring through employment rather than base compensation."——调整走的是岗位数，不是底薪。对你具体的意思是：已经在岗上的人工资不会先动，所以盯起薪看不出这么回事，该盯的是这一行还招不招人。）
 3. 🟢 **在本项目的 50 年美国数据里，"不工作"让人觉得生活没劲的代价，只在 25–39 岁这一段显著**（约 −3 个百分点，p≈0.02），
    中年和临近退休的人几乎为零；不过 25–39 岁和中年段之间的差别本身还不显著（p≈0.06）。
    （`../../who_keeps_meaning_study/RESULTS.md`；控制健康；样本不含 25 岁以下；一道题的结局）
