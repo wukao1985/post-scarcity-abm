@@ -3,6 +3,7 @@
 （12-07 第三轮：按条目边界重查读法，又新增四行——Kang & Baek、Szinovacz & Davey、Feng、Kosmyna。）
 （12-07 第四轮：Feng 那行重写了——读了 PMC 全文，查出指南把样本量和年龄范围两个名目配错了。）
 （12-07 第七轮：读到 De Freitas 正文后新增一行——三句只有报道撑着的话，被写成了论文的发现。）
+（12-07 第九轮：核了你文件里三篇预印本的版本，新增 Mertens 一行——那条记的是 v1，两个台面数字各差一倍。）
 
 只列核对后发现与原始来源不符的地方。main 上的 evidence_base.md 未改动；是否合并由 Kao 决定。
 
@@ -39,6 +40,8 @@
 
 | De Freitas, Oğuz-Uğuralp, Uğuralp & Puntoni, arXiv:2407.19096（evidence_base W41 更新段与文献条目两处）| 更新段写成 "measure an **acute, repeatable, explicitly non-cumulative** relief"，并冠以 "on a primary read"；文献条目里列着 Study 4 的 "weren't cumulative"、"akin to hunger, where you can be satiated, but it's short-lived"，以及作者 "decline the substitution claim" | 12-07 第七轮读到约三分之一正文（3.99 万／11.08 万字符，存档副本取页时间 2026-12-04 22:42 UTC）：这三句在我逐字读到的部分里一句都没有，而文献条目自己也写明来源是 arXiv 摘要 + HBS Working Knowledge 报道——所以 "on a primary read" 这个说法不成立，"explicitly non-cumulative" 也不是论文的说法。论文引言里的预期是 "consumers might continue to experience loneliness improvements even after interacting with a chatbot over multiple days"，摘要原话是 "consistently reduces loneliness over the course of a week"。另两处：条目写 "Harvard Business School / Wharton"，报告编号实为 Wharton School WP 24-078；"published in the Journal of Consumer Research 2025–26" 截至 2026-11-14 那份 arXiv 页面副本仍无任何卷期信息 | arXiv:2407.19096 存档副本，PDF 正文部分逐字；详见 CITATION_AUDIT_2026-12.md 第 55 条 |
 
+| Mertens, Kuzee 等, "Crashing Waves vs. Rising Tides", arXiv:2604.01363（evidence_base 文献条目）| "(MIT FutureTech, arXiv:2604.01363, Apr 2026). 🟢 (17,000+ worker evaluations of 3,000+ text-based O*NET tasks; preprint; 2029 figures are extrapolations)"；标注 VERIFIED 2026-06 | 两个台面数字都偏小，而且偏得不是一点：arXiv 摘要原话是 "over 60,000 evaluations by experienced workers" 和 "more than 6,000 text-based, LLM-addressable tasks derived from the U.S. Department of Labor's O*NET taxonomy"。最可能的解释是条目记的是 v1：页面显示 2026-04-01 提交，而现行版本是 v3（2026-07-23），两个数字大约各翻了一倍。条目没记版本号，所以这件事在文件里看不出来。另两处：标题只写了主标题，副标题 "Findings on AI Automation from Thousands of Worker Evaluations of Labor Market Tasks" 才带着这项研究的范围；"MIT FutureTech" 这个机构名**页面上没有**（作者里有 Neil Thompson，所以合理，但不是页面上的事实）。条目里的进度数字（Q2-2024 约 50%、Q3-2025 约 65%、2029 年 80–95%）这一轮没核到，不在我读到的摘要里。 | arXiv:2604.01363 摘要页存档副本，取页时间 2026-10-07 19:51 UTC；详见 CITATION_AUDIT_2026-12.md 第 57 条 |
+
 guidance 五份文件里的对应条目已在 claude/research-2026-11 分支改正。
-最后二十三行（Folk & Dunn、OpenResearch、Jacobs、Zhang 面板、Lee 实验、Brynjolfsson、Chopra、Chi、Sánchez-Izquierdo、Santos、Ueda、Hosoda-Urban、Lambert、Jin、Wels、Fang、Savolainen、Zhang *Front Psychol*、Kang & Baek、Szinovacz & Davey、Feng、Kosmyna、De Freitas）只写在这份勘误里，**两个勘误分支都没有动**，
+最后二十四行（Folk & Dunn、OpenResearch、Jacobs、Zhang 面板、Lee 实验、Brynjolfsson、Chopra、Chi、Sánchez-Izquierdo、Santos、Ueda、Hosoda-Urban、Lambert、Jin、Wels、Fang、Savolainen、Zhang *Front Psychol*、Kang & Baek、Szinovacz & Davey、Feng、Kosmyna、De Freitas、Mertens）只写在这份勘误里，**两个勘误分支都没有动**，
 以免改变上次请 Kao 过目的那个 diff。是否连它们一起改 evidence_base.md，等他定。
