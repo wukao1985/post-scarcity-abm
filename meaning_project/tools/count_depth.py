@@ -42,6 +42,17 @@ Rules, stated so they can be argued with:
     the trigger narrowed, because the instrument should see citation wordings it was
     never told about, and prose should stay out of its vocabulary. Audit entry 44.
 
+  * Added 12-07 (fourth change that day): besides the literal PART list, a window
+    counts as PART STRUCTURALLY when an unnegated plain 读 sits beside 正文/全文/原文
+    and one of 一部分/前半/一半, and nothing in the window says FULL. Reason: the
+    wording this project is required to use for a subagent-relayed read --
+    "读了正文的一部分", checklist item 25 -- was never in the PART list, so it
+    counted only where 逐字读 happened to share its window. The quantity word must
+    carry 一 (or be 前半/一半): a bare 部分 would catch "局限部分", the limitations
+    section, which says nothing about depth. This moved numbers in files not
+    edited that day, which is a counting fix and not a content change. Audit
+    entry 47.
+
 Run:  python3 meaning_project/tools/count_depth.py
 """
 import glob
@@ -109,6 +120,7 @@ _FULL = [norm(p) for p in FULL]
 NEGATORS = (u'没', u'未', u'不')
 STRUCT_FULL_OBJ = (u'正文', u'全文', u'原文')
 STRUCT_FULL_VETO = (u'前半', u'部分', u'一半')
+STRUCT_PART_QTY = (u'一部分', u'前半', u'一半')
 
 
 def has(window, patterns):
@@ -145,11 +157,42 @@ def struct_full(window):
     return False
 
 
+def struct_part(window):
+    """PART by structure: a plain 读 beside 正文/全文/原文 and a quantity word.
+
+    Added 12-07 (fourth change that day, audit entry 47). The PART list is
+    literal wordings, and the one wording this project standardised on --
+    "读了正文的一部分", required by checklist item 25 for every
+    subagent-relayed read -- was never in it. It counted in some files only
+    because 逐字读 happened to sit in the same window, and went uncounted in the
+    researchers guide where it did not. Same disease as the three earlier
+    changes: a list keyed to wording, missing the wording actually used.
+
+    The quantity word must be 一部分/前半/一半, not a bare 部分, because "局限部分"
+    (the limitations SECTION) sits next to 正文 in several citations and means
+    nothing about depth. KEEP (读完) is not a plain 读, so a full read cannot
+    fire this rule by itself; and classify() consults this route only when
+    nothing in the window says FULL, so "正文、图表、讨论和局限部分全读了逐字"
+    stays FULL instead of being demoted.
+    """
+    if not any(q in window for q in STRUCT_PART_QTY):
+        return False
+    if not any(o in window for o in STRUCT_FULL_OBJ):
+        return False
+    for i, ch in enumerate(window):
+        if ch != u'读':
+            continue
+        if i and window[i - 1] in NEGATORS:
+            continue
+        return True
+    return False
+
+
 def classify(raw_window):
     window = norm(raw_window)
     hit_a = has(window, _ABSTRACT)
-    hit_p = has(window, _PART)
     hit_f = has(window, _FULL) or struct_full(window)
+    hit_p = has(window, _PART) or (not hit_f and struct_part(window))
     if hit_p or (hit_a and hit_f):
         return 'part'
     if hit_f:
