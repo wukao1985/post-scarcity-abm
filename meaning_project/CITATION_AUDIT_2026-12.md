@@ -1887,3 +1887,27 @@ Chen 那篇（42644886）无 PMC 副本；Halford 那篇有编号无正文。
 **（八）Gans：摘要里有两条上一版整个漏掉的结论，而且比我引的那半条更直接。** 一是**技术质量和"被看见"不是一回事**：模型里机器做得更好会抬高产出，而单纯的公共显著度（public salience）自己就会削弱人的工作。二是作者把这叫**"意义外部性"**：外部开发者可以靠先公开演示、再去谈授权来赚钱，所以一个对开发者有利的项目可能对社会有害。对天天看 AI 编程 demo 的人，这两条比"工资调整不足时工人自己扛损失"更贴。同时降级一句：上一版写"纯理论模型，没有数据"是**我的推断**——摘要写的是 "Our model"，没提数据、校准或任何实证文献，但正文读不到。另外三个日期对不上（NBER 页面写 2026 年 7 月，页面引用元数据写 2026-08-03，EconPapers 写 2026-07 而 EPDATE 写 2026-08-18），以及作者在 NBER 页上自披的利益关系（AI 经济学书的版税、有偿演讲与咨询、Creative Destruction Lab 首席经济学家、反垄断与知识产权咨询、多家初创公司的股权和顾问身份）都已写进指南。
 
 **（九）文献库勘误补了两行，改了一行。** `evidence_base_ERRATA_2026-11.md`：Siddiq & Zhang 那条（"human capital (skills, reputation)" 漏了一组、"price rises" 要分成两件事、漏了接单量那一列）和 Ranjit 那条（开发者每人只打 10 项、主结论跑在模型评分上、限度还差两条）各一行；原有的 Ranjit 会议那一行从"CHI 2026 未证实"改成**部分证实**——arXiv HTML 版页面元数据写明 2026 年 ACM CHI（巴塞罗那，4 月 13–17 日）并给出 doi:10.1145/3772318.3791845，PDF 的 ACM 引用格式也写了，但没去 ACM 站核。按清单第 32 条，这两篇都写进指南了，所以条目必须跟上；它们在 `evidence_base.md`（main 上的文件）里已有条目，所以更正走勘误文件，不改 main 的内容。
+
+### 46. 程序员指南真清零：Brynjolfsson 工作论文和 Chopra 预印本也抓了原文，后者整条从 🟢 降为 🟡（12-07 晚）
+
+第 45 条做完以后，本份还剩两处只到摘要。两处都去抓了原文，所以现在整份指南只剩一处只到摘要，而那一处是永久天花板（Gans）。两篇都是子代理逐字读回再转述，按清单第 25 条记作**读了正文的一部分**。
+
+**（一）Brynjolfsson 等《Canaries in the Coal Mine?》：被我引的那句摘要里，紧跟着的半句整个漏了。** 指南拿这篇的"替代型职业在降、补足型职业平或涨"来给程序员一点底，而摘要的原话是 "where usage primarily complements workers, employment is flat or rising, **especially for experienced workers**"。漏掉的那半句恰好把这点底从指南自己的读者（二十几岁刚入行）身上挪开了。按清单第 33 条，这属于摘要内部的省略，不是文表不一致——更难发现，因为句子读起来是完整的。表 3 里的分组点估计这一轮没拿到逐字文本，所以指南里一个分组数字都没写，只写了这句缺失的限定语。
+
+**（二）Brynjolfsson：替代／补足是怎么测出来的，决定了这条能推多远。** 第 1.2 节：用 Anthropic Economic Index，把真实用户发给 Claude 的请求映射到 O*NET 任务，每个任务标成自动化型或增强型，再聚合到职业。两条限度要写进指南：一是这是**一家厂商的用户使用数据**，不是企业怎么部署 AI，更不是哪些职业实际在被替代；二是脚注 12 写明主结果用的 2025 年 3 月那版 AEI "only includes consumer application usage"，企业 API 的用法不在里面。
+
+**（三）Brynjolfsson：13%、16%、19% 不是同一个量。** 指南上一版把这三个数当成"同一条差距在扩大"。引言里有最干净的证据：**同一个描述性的"没跟上"口径，在 2025 年 7 月那版数据上读出 15%，在 2026 年 6 月那版上读出 19%**，所以 13% 到 19% 的差距里大部分是换了口径和换了数据截止，不是情况恶化。而 13% 那个数出自企业固定效应那一档，脚注 10 自己写 "the firm fixed-effects estimates are more sensitive than the raw descriptive results"。这条和第 ⑯ 类是同一个毛病的另一面：数字都抄对了，名目（哪个口径、哪版数据）没对上。
+
+**（四）Brynjolfsson：四条作者自己写的抽样限度，上一版一条都没写。** 第 1.1 节：行业构成 "overrepresents the manufacturing and wholesale sectors"、"underrepresents the retail and accommodation/food sectors"。脚注 3：ADP 的客户群 "may not fully reflect new business formation"，所以新成立的小公司在样本里偏少，而刚入行的人恰好容易去那种公司。脚注 10 还记了两版之间**数据管线本身改过**（换了职业编码对照表，并对缺失的职业编码做了补填），而缺职位名称的那约 30% 正是被补填的那部分。另有摘要里的事实 6，逐字："Adjustment is occurring through employment rather than base compensation."——调整走的是岗位数而不是底薪，所以盯自己的工资是盯错了数，该盯的是招不招人。这一条已写进指南。
+
+**（五）Chopra《Not Worth the Effort》："被判为 AI 辅助"这几个字里藏着整条的弱点，所以整条从 🟢 降为 🟡。** 上一版只读摘要，把野外那一半当成 🟢。读了正文：GitHub 上 "a pull request does not contain a verified field for AI assistance"，所以 AI 标签是**分类器预测的**，论文通篇用 "AI-predicted""suspected rather than verified AI use"，作者自己的结论句是 "I therefore do not interpret the estimates as causal effects of actual AI use."。检测器分布内准确率 95.5%，**出了分布降到 81.6%**，整体 90.2%。所以这条测的是"看起来像 AI 写的代码被怎么对待"，不是"用了 AI 的代码被怎么对待"。代码质量是**测量后控制**、不是随机化（初始增删行数、改动文件数、平均与最大循环复杂度、可维护性指数），作者写这些控制 "barely change the estimates"，但也明写 "This does not establish that AI-predicted and non-AI-predicted work are identical on unobserved dimensions of quality."，以及一句 "These estimates establish the consequential field pattern, but not its mechanism"。
+
+**（六）Chopra：样本不是"GitHub 大项目"。** 是 **166 个 Python 仓库**（从 PyPI 顶项目名单 2022–2025 里挑的、建于 2021 年前且有人工评审的仓库）、13,614 个 PR、4,907 名贡献者，PR 窗口 2019–2025，抽样框是 27,000 名贡献者的 32 万多个 PR（2010–2026）。作者自己写 "This selection strategy is not intended to produce a representative sample of all GitHub repositories."。指南上一版的"GitHub 大项目"已改成"166 个 Python 仓库"。另外研究一（野外分析）**不是预注册的**；预注册的是机制实验（OSF osf.io/dypjh）和代码辨识任务（OSF osf.io/76nrt），后者表 1 写明 "does not constitute a separate study"。
+
+**（七）Chopra：两个数都要按绝对量重读一遍，读完一个变小、一个变大。** "详细反馈少约 25%"里的"详细反馈"是**行内评论**，作者自述是 "the closest observable proxy for high-effort response"；系数（带仓库与月份固定效应）是 −0.2454（SE 0.0448，\*\*\*），而**基线是每个 PR 约 1 条行内评论**——所以绝对量是四分之一条评论。那个 25% 是对着全样本均值 0.97 算的，而 0.97 本身包含 AI 组；对着非 AI 组的 1.02 算是约 24%。反过来，"被拒高 30 个百分点"这个数**正文和表里其实是 32.2 个百分点**（0.3216，SE 0.0144，线性概率模型），摘要和引言写的是 30；被拒基线 17.3%。一个 32 点的效应加在 17.3% 的基线上，意思是被判为 AI 写的 PR 大约一半被拒——这个量大得让人该先怀疑标签，而不是先相信偏见。
+
+**（八）Chopra：最该知道的是这篇自己的实验没有复现野外那个大缺口。** 野外被拒高 32 点；而在那个预注册的 2×2 被试内实验里（代码固定、只改"有没有说明用了 AI"），引言的原话是 "the estimated disclosure difference is small and falls within the equivalence bounds"——**主动说明用了 AI，本身几乎没改变审阅优先级**。两边对不上，而这个对不上恰好是这篇最有意思的地方：真正被打折的可能不是"承认用了 AI"，而是"代码看起来没花功夫"。上一版把两半揉成一句顺的话，把这个张力抄没了。可做的那一条因此理由换了但更稳：实验里把实际投入的功夫摆出来，在已说明用 AI 的提交里把审阅优先级抬高 0.76 个排位（d_z=0.43，p<0.001，引言逐字）；并行中介模型里同时测了功夫、质量、能力三条路，作者写功夫那条是 "the only measured mediator with a statistically significant indirect effect"。间接效应和其区间、等效边界的具体值、那个 0.76 的 SE 和 N 都在没读到的那一半里。
+
+**（九）Chopra：还有一条反方向的，比上面两条都更有用。** 表 5 里不按行批的**总体评论反而涨了**（带固定效应的两列 +0.2514 和 +0.2477，p<0.01）。两个方向合起来讲的是一件具体的事：审阅者并没有少说话，是把费力的那种话换成了不费力的那种。但这一条自己也有个不一致：没加固定效应的那一列是 0.0138（SE 0.0874），完全不显著，而第 5.2 节只写"涨了 0.25"、没提那一列。另有三处文表不一致：30 个百分点（摘要、引言）对 32.2（第 5.1 节和表）；建设性反馈正文写 −4.1 个百分点、表 3 的原始差是 −0.087；表 3 里"初始改动文件数"两组都是 2.00、差值 0.00，却标了三个星号——这一条按清单第 33 条归为"看不出是结果不可靠还是抄错"，因为系数表没读到。
+
+**（十）文献库勘误补了两行。** Brynjolfsson 那条（摘要缺的限定语、AEI 的测法与脚注 12、三个百分数不是一个量、四条抽样限度、事实 6）和 Chopra 那条（`evidence_base.md` 里**根本没有这篇的条目**，所以这一行是新增，写明它该以什么面目进条目：预测标签、非因果、166 个仓库、两个数的绝对量、实验与野外对不上）各一行。按第 45 条的做法，更正只写进勘误文件，不改 main 上的 `evidence_base.md`，也不动那两个勘误分支。
