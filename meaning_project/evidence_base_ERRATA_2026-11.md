@@ -2,6 +2,7 @@
 
 （12-07 第三轮：按条目边界重查读法，又新增四行——Kang & Baek、Szinovacz & Davey、Feng、Kosmyna。）
 （12-07 第四轮：Feng 那行重写了——读了 PMC 全文，查出指南把样本量和年龄范围两个名目配错了。）
+（12-07 第七轮：读到 De Freitas 正文后新增一行——三句只有报道撑着的话，被写成了论文的发现。）
 
 只列核对后发现与原始来源不符的地方。main 上的 evidence_base.md 未改动；是否合并由 Kao 决定。
 
@@ -36,6 +37,8 @@
 | **新增条目（`evidence_base.md` 里没有这篇）**：Feng, Tian, Ho, Yorke & Hui《The Effectiveness of AI Chatbots in Alleviating Mental Distress and Promoting Health Behaviors Among Adolescents and Young Adults》，*J Med Internet Res* 2025;27:e79850，PMID 41313175| ——（年轻人指南"有结构的工具"那一条引了，写成"PubMed 检索"）| 🔴 **指南上两版都把数字和名目配错了**：29,637 人是 31 项研究、18 个国家和地区的叙述性综述总人数，心理困扰的合并估计只用 21 项试验、5,929 人（2,813 + 3,116）；年龄规则是一半以上受试者在 15–39 岁，不是全体。摘要没给、正文给了的三件：GRADE 等级 "very low to low"、31 项里 25 项高偏倦风险、和活动对照组比不显著（组间差距 P=.02）；另有发表偏倦（Egger P=.01）和做不了长期随访合并。生成式在整体困扰上效应最大（P=.007）、在抑郁上未达显著，作者原话是 "remains unknown"| PubMed 41313175，doi:10.2196/79850，**读了 PMC 全文**（PMC12661615，正文、限度、偏倦风险三节逐字；附录表 S1–S5、图 S1–S13 未读）；PROSPERO CRD42024603472；详见审计第 51 条 |
 | **新增条目（`evidence_base.md` 里没有这篇）**：Kosmyna 等《Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task》，arXiv:2506.08872| ——（研究者指南第 3 条引了，原先**整条没写读到哪一步**，是按条目边界重查才发现的）| 摘要原话 "A total of 54 participants took part in Sessions 1-3, with 18 completing session 4."——指南只写"54 人"，而最常被引的"换回手工后脑电变差"靠的是那 18 人。"主人翁感"在摘要里确有（"Self-reported ownership of essays"）。v1 与 v2 摘要实质无差别，只有页数图数从 206/92 改为 216/102| arXiv:2506.08872，doi:10.48550/arXiv.2506.08872，v2 为 2025-12-31，**只读摘要** |
 
+| De Freitas, Oğuz-Uğuralp, Uğuralp & Puntoni, arXiv:2407.19096（evidence_base W41 更新段与文献条目两处）| 更新段写成 "measure an **acute, repeatable, explicitly non-cumulative** relief"，并冠以 "on a primary read"；文献条目里列着 Study 4 的 "weren't cumulative"、"akin to hunger, where you can be satiated, but it's short-lived"，以及作者 "decline the substitution claim" | 12-07 第七轮读到约三分之一正文（3.99 万／11.08 万字符，存档副本取页时间 2026-12-04 22:42 UTC）：这三句在我逐字读到的部分里一句都没有，而文献条目自己也写明来源是 arXiv 摘要 + HBS Working Knowledge 报道——所以 "on a primary read" 这个说法不成立，"explicitly non-cumulative" 也不是论文的说法。论文引言里的预期是 "consumers might continue to experience loneliness improvements even after interacting with a chatbot over multiple days"，摘要原话是 "consistently reduces loneliness over the course of a week"。另两处：条目写 "Harvard Business School / Wharton"，报告编号实为 Wharton School WP 24-078；"published in the Journal of Consumer Research 2025–26" 截至 2026-11-14 那份 arXiv 页面副本仍无任何卷期信息 | arXiv:2407.19096 存档副本，PDF 正文部分逐字；详见 CITATION_AUDIT_2026-12.md 第 55 条 |
+
 guidance 五份文件里的对应条目已在 claude/research-2026-11 分支改正。
-最后二十二行（Folk & Dunn、OpenResearch、Jacobs、Zhang 面板、Lee 实验、Brynjolfsson、Chopra、Chi、Sánchez-Izquierdo、Santos、Ueda、Hosoda-Urban、Lambert、Jin、Wels、Fang、Savolainen、Zhang *Front Psychol*、Kang & Baek、Szinovacz & Davey、Feng、Kosmyna）只写在这份勘误里，**两个勘误分支都没有动**，
+最后二十三行（Folk & Dunn、OpenResearch、Jacobs、Zhang 面板、Lee 实验、Brynjolfsson、Chopra、Chi、Sánchez-Izquierdo、Santos、Ueda、Hosoda-Urban、Lambert、Jin、Wels、Fang、Savolainen、Zhang *Front Psychol*、Kang & Baek、Szinovacz & Davey、Feng、Kosmyna、De Freitas）只写在这份勘误里，**两个勘误分支都没有动**，
 以免改变上次请 Kao 过目的那个 diff。是否连它们一起改 evidence_base.md，等他定。
