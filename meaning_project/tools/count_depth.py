@@ -259,12 +259,48 @@ STRUCT_FULL_VETO = (u'前半', u'部分', u'一半')
 STRUCT_PART_QTY = (u'一部分', u'前半', u'一半', u'分之')
 
 
+CLAUSE_END = u'\u3002\uff1b\uff0c\uff01\uff1f.;,!?\n'
+NEG_LOOKBACK = 8
+
+
+def negated(window, i):
+    """True if a negator governs the pattern starting at index i.
+
+    Added 12-08 (audit entry 58). The first version looked only at the single
+    character before the match, which is what "没逐字核到" needs. But the negator
+    can sit several characters away and still govern the verb:
+    "我没在正文里逐字核到" normalises to "我没在正文里逐字读", where the character
+    before 逐字读 is 里. That citation is a sentence saying the body was NOT read
+    verbatim, and it was being counted as a partial read -- an annotation that
+    says "I did not read this" inflating the file's depth, which is the one
+    direction of error this instrument exists to prevent.
+
+    The scan stops at clause punctuation, so a negation in a previous clause
+    does not reach across: "正文没读到，摘要逐字核对过" keeps its abstract marker,
+    because the comma ends the negator's reach. 、 is deliberately NOT a stop,
+    being a list separator inside one clause ("正文、图表都没逐字读").
+    """
+    j = i - 1
+    steps = 0
+    while j >= 0 and steps < NEG_LOOKBACK:
+        ch = window[j]
+        if ch in CLAUSE_END:
+            return False
+        if ch in NEGATORS:
+            return True
+        j -= 1
+        steps += 1
+    return False
+
+
 def has(window, patterns):
     """True if any pattern occurs un-negated.
 
     A guide sentence can also say how far it did NOT get ("没逐字核到"), and the
     collapsed patterns are short enough to match inside that. Added 12-07: one
     such sentence in the youth guide was being counted as a partial read.
+    12-08: the negation test moved into negated(), which looks back a short span
+    instead of one character; see that docstring.
     """
     for pat in patterns:
         start = 0
@@ -272,7 +308,7 @@ def has(window, patterns):
             i = window.find(pat, start)
             if i < 0:
                 break
-            if i == 0 or window[i - 1] not in NEGATORS:
+            if not negated(window, i):
                 return True
             start = i + 1
     return False
