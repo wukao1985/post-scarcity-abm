@@ -48,6 +48,37 @@ def entries(text):
     return out
 
 
+# 每条条目要在标注后面写出设计（审计第 95 条）。
+# 词是自由的（RCT、三波面板、日记研究……），所以只能核
+# "标注后面紧跟着一段非空的词"，不能核它选对了哪个词。
+# 标明 ⚪ 不入库的条目除外。
+TAGGED = re.compile(u'^- ([\U0001F7E2\U0001F7E1\U0001F534])[ \u3000]*([^\n]*)')
+EXEMPT = u'\u26aa'
+
+
+def design_gaps(text):
+    out = []
+    for ln, body in entries(text):
+        first = body.split('\n')[0]
+        if EXEMPT in first:
+            continue
+        m = TAGGED.match(first)
+        if not m:
+            out.append((ln, u'\u6ca1\u6709\u6807\u6ce8', first[2:40]))
+            continue
+        rest = m.group(2)
+        k = rest.find('**')
+        if k >= 0:
+            # 格式是「标注 设计 · **引文**」，设计就是两者之间那段。
+            head = rest[:k].strip(u' \u3000\u00b7\u3001\uff0c,')
+        else:
+            head = re.split(u'[\uff08(\u3001\uff0c\u3002\u00b7]', rest,
+                            maxsplit=1)[0].replace('*', '').strip()
+        if not head:
+            out.append((ln, u'\u6807\u6ce8\u540e\u6ca1\u5199\u8bbe\u8ba1', rest[:40]))
+    return out
+
+
 def guide_text():
     return "\n".join(open(p, encoding="utf-8").read()
                      for p in sorted(glob.glob(os.path.join(ROOT, "guidance", "*_zh.md"))))
@@ -96,6 +127,12 @@ def main(argv):
     if want != have:
         print("头块声明：", want)
         print("不符：头块和实际对不上")
+        return 1
+    gaps = design_gaps(text)
+    print(u"\u8bbe\u8ba1\u6807\u6ce8\uff1a%d \u6761\u6ca1\u5199" % len(gaps))
+    for ln, why, extra in gaps:
+        print(u"  L%d %s\uff1a%s" % (ln, why, extra))
+    if gaps:
         return 1
     print("头块声明相符")
     return 0
