@@ -32,6 +32,14 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from count_depth import groups, IDENT, INTERNAL, classify  # noqa: E402
 
+AGG = re.compile(
+    u'五份指南合计 (\\d+) 条外部引文：'
+    u'(\\d+) 条只核到摘要，'
+    u'(\\d+) 条读了正文的一部分，'
+    u'(\\d+) 条读完了正文，'
+    u'(\\d+) 条只核到二手'
+)
+
 HEADER = re.compile(
     u'本份 (\\d+) 条外部引文里，'
     u'(\\d+) 条只核到摘要，'
@@ -44,6 +52,7 @@ HEADER = re.compile(
 def main():
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'guidance')
     bad = 0
+    totals = []
     for path in sorted(glob.glob(os.path.join(root, '*_zh.md'))):
         name = os.path.basename(path)
         with io.open(path, encoding='utf-8') as fh:
@@ -77,8 +86,27 @@ def main():
             print(u'*** %-22s %s' % (name, u'；'.join(problems)))
         else:
             print(u'    %-22s OK  %s' % (name, real))
+        totals.append(real)
     if bad:
         print(u'%d 份指南的表头和量具对不上' % bad)
+    # 审计头块里的合计句（第 92 条）是五份表头的和，所以让量具自己加。
+    audit = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..',
+                         'CITATION_AUDIT_2026-12.md')
+    if os.path.exists(audit):
+        with io.open(audit, encoding='utf-8') as fh:
+            m = AGG.search(fh.read())
+        want = [sum(x) for x in zip(*totals)] if totals else []
+        if m is None:
+            print(u'*** 审计头块里找不到五份合计句')
+            bad += 1
+        else:
+            got = [int(m.group(i)) for i in (1, 2, 3, 4, 5)]
+            if got != want:
+                print(u'*** 审计合计句 %s 对不上五份相加 %s'
+                      % (got, want))
+                bad += 1
+            else:
+                print(u'    %-22s OK  %s' % (u'审计合计句', want))
     return 1 if bad else 0
 
 
