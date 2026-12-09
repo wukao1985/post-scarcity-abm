@@ -44,23 +44,53 @@ def own_ids(entry):
             out.add((kind, v))
     return out
 
-bad = 0
-for path in sorted(GUIDE_DIR.glob("*_zh.md")):
-    body = u''.join(l for l in path.read_text().splitlines(True)
-                    if not l.startswith(u'>'))
-    entries = [g for _s, _e, g in cd.groups(body)]
-    byid = collections.defaultdict(list)
-    for e in entries:
-        depth = cd.classify(e)
-        if depth is None:
-            continue
-        for key in own_ids(e):
-            byid[key].append(depth)
-    for key, depths in sorted(byid.items()):
-        if len(set(depths)) > 1:
+def main():
+    bad = 0
+    for path in sorted(GUIDE_DIR.glob("*_zh.md")):
+        body = u''.join(l for l in path.read_text().splitlines(True)
+                        if not l.startswith(u'>'))
+        entries = [g for _s, _e, g in cd.groups(body)]
+        byid = collections.defaultdict(list)
+        for e in entries:
+            depth = cd.classify(e)
+            if depth is None:
+                continue
+            for key in own_ids(e):
+                byid[key].append(depth)
+        for key, depths in sorted(byid.items()):
+            if len(set(depths)) > 1:
+                bad += 1
+                print(f"*** {path.name}  {key[0]} {key[1]} 出现 {len(depths)} 次，"
+                      f"读法写得不一样：{sorted(set(depths))}")
+        print(f"    {path.name:22s} 带标识符的条目 {len(byid)} 篇，读法一致")
+
+    # 跨份：同一篇论文常在两三份指南里都被引（Chi 在中年人和研究者、Szinovacz 在
+    # 中年人和老年人、Folk & Dunn 在三份）。读法是"我读了这篇多少"的事实，和它出现在
+    # 哪一份里无关，所以跨份也必须写成同一个。12-09 第十九轮首次查：30 篇跨份论文
+    # 全部一致。原因大概是读深一篇时我会同一轮改掉所有引它的指南，而一份之内分在
+    # 两节的那份副本恰恰是分节改的时候各改各的——漂的是距离，不是份数。
+    allfiles = collections.defaultdict(list)
+    for path in sorted(GUIDE_DIR.glob("*_zh.md")):
+        body = u''.join(l for l in path.read_text().splitlines(True)
+                        if not l.startswith(u'>'))
+        for _s, _e, g in cd.groups(body):
+            depth = cd.classify(g)
+            if depth is None:
+                continue
+            for key in own_ids(g):
+                allfiles[key].append((path.name, depth))
+    cross = {k: v for k, v in allfiles.items() if len({r[0] for r in v}) > 1}
+    for key, rows in sorted(cross.items()):
+        if len({r[1] for r in rows}) > 1:
             bad += 1
-            print(f"*** {path.name}  {key[0]} {key[1]} 出现 {len(depths)} 次，"
-                  f"读法写得不一样：{sorted(set(depths))}")
-    print(f"    {path.name:22s} 带标识符的条目 {len(byid)} 篇，读法一致")
-print(f"\n{bad} 处同一篇论文的读法前后不一致" if bad else "\n全部一致")
-sys.exit(1 if bad else 0)
+            print(f"*** 跨份不一致  {key[0]} {key[1]}：")
+            for fn, d in sorted(set(rows)):
+                print(f"        {fn:22s} {d}")
+    print(f"    跨份出现的论文 {len(cross)} 篇，"
+          f"{'有不一致' if any(len({r[1] for r in v})>1 for v in cross.values()) else '读法一致'}")
+    print(f"\n{bad} 处同一篇论文的读法前后不一致" if bad else "\n全部一致")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
