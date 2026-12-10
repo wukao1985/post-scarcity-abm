@@ -69,7 +69,18 @@ def figures(seg):
         found.append(s.strip())
     return found
 
-VERB = re.compile(u'\u9010\u5b57')
+# 12-10 第五十九轮：原先只认「逐字」，于是 Kosmyna 那条被误报。
+# 它写的是「摘要原话是…」和「两版摘要我逐句比过」——比「逐字」更强的说法，
+# 只是用词不同，和 count_depth 早几轮栽的是同一个跟头（一张按措辞写的表，
+# 漏掉实际用的措辞）。改动前后在五份指南加 B 线上比过：只移动 Kosmyna 这一条。
+VERB = re.compile(u'\u9010\u5b57|\u539f\u8bdd|\u9010\u53e5')
+
+# 摘要档引文的第二种了结方式：明写它在本条里不支撑任何数字。
+# Gans 那条是纯理论模型，本条里的每个数都出自同条目里另外两份（都另有读深标注），
+# 这件事能从本项目自己的文件里核出来，不需要再读那份摘要。
+# 注意分界：这不是「摘要里没有数字」（那要去读摘要才知道），
+# 而是「本条里没有一个数出自它」。见审计第 108 条。
+NOFIG = re.compile(u'\u4e0d\u652f\u6491\u6570\u5b57')
 
 def scan(path):
     u"""每个条目返回（条号，档次集合，有无逐字，数字，引文头）。"""
@@ -81,9 +92,9 @@ def scan(path):
         for (a, b, g) in groups(body):
             cl = classify(g)
             if cl:
-                cites.append((cl, g, bool(VERB.search(g))))
+                cites.append((cl, g, bool(VERB.search(g)), bool(NOFIG.search(g))))
                 spans.append((a, b))
-        if not any(cl == 'abstract' for cl, _, _ in cites):
+        if not any(cl == 'abstract' for cl, _, _, _ in cites):
             continue
         prose, prev = [], 0
         for (a, b) in spans:
@@ -95,10 +106,11 @@ def scan(path):
             figs += figures(seg)
         if not figs:
             continue
-        depths = set(cl for cl, _, _ in cites)
-        verb = all(v for cl, _, v in cites if cl == 'abstract')
-        heads = [g[:46].replace('\n', ' ') for cl, g, _ in cites if cl == 'abstract']
-        rows.append((label, depths, verb, figs, heads))
+        depths = set(cl for cl, _, _, _ in cites)
+        verb = all(v or nf for cl, _, v, nf in cites if cl == 'abstract')
+        nofig = all(nf for cl, _, _, nf in cites if cl == 'abstract')
+        heads = [g[:46].replace('\n', ' ') for cl, g, _, _ in cites if cl == 'abstract']
+        rows.append((label, depths, verb, figs, heads, nofig))
     return rows
 
 if __name__ == '__main__':
@@ -110,16 +122,18 @@ if __name__ == '__main__':
         if not os.path.exists(f):
             continue
         for row in scan(f):
-            label, depths, verb, figs, heads = row
+            label, depths, verb, figs, heads, nofig = row
             key = 'sure' if depths == set(['abstract']) else 'mixed'
             buckets[key].append((os.path.basename(f),) + row)
     for key, title in (('sure', u'\u8be5\u6838\uff08\u6761\u76ee\u91cc\u7684\u5f15\u6587\u5168\u662f\u6458\u8981\u6863\uff09'),
                        ('mixed', u'\u8be5\u5206\u6e05\uff08\u6761\u76ee\u91cc\u6df7\u7740\u522b\u7684\u6863\uff09')):
         rows = sorted(buckets[key], key=lambda r: (r[3], r[0], r[1]))
         print(u'== %s\uff1a%d \u6761' % (title, len(rows)))
-        for fn, label, depths, verb, figs, heads in rows:
+        for fn, label, depths, verb, figs, heads, nofig in rows:
+            mark = (u'\u4e0d\u652f\u6491\u6570\u5b57' if nofig
+                    else u'\u5df2\u6807\u9010\u5b57' if verb
+                    else u'**\u672a\u6807\u9010\u5b57**')
             print(u'  %s \u6761\u76ee %s  %s  \u6570\u5b57 %s'
-                  % (fn, label, u'\u5df2\u6807\u9010\u5b57' if verb else u'**\u672a\u6807\u9010\u5b57**',
-                     u'\u3001'.join(figs[:8])))
+                  % (fn, label, mark, u'\u3001'.join(figs[:8])))
             for h in heads:
                 print(u'      %s' % h)
