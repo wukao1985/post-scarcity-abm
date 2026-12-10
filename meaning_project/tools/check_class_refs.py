@@ -30,6 +30,33 @@ def circled(n):
 
 NUM = {circled(n): n for n in range(1, 36)}
 
+HEAD_NUM = re.compile(u'([一二三四五六七八九十]+)类错误')
+
+
+def cn_to_int(mm):
+    u"""标题里的中文数字 → 整数：一/十/十七/二十/二十三 → 1/10/17/20/23。
+
+    12-10 第五十八轮改写。原先的写法是「若含十则 10 加十后一字」，
+    只对得了十一到十九：把标题改成「二十三类错误」时它算出 13，
+    而这个数正是用来和清单条数对账的，所以它算错了暂没人知道。
+    现在认到三十五，和 NUM 表的上限一致；超出范围或解不出来返回 None，
+    由调用处当成「对不上」报出来，而不是静静跳过。审计第 107 条。
+    """
+    if mm is None:
+        return None
+    s = mm.group(1)
+    d = {c: i + 1 for i, c in enumerate(u'一二三四五六七八九')}
+    if u'十' not in s:
+        return d.get(s) if len(s) == 1 else None
+    j = s.index(u'十')
+    head, tail = s[:j], s[j + 1:]
+    if head and head not in d:
+        return None
+    if tail and tail not in d:
+        return None
+    n = (d[head] if head else 1) * 10 + (d[tail] if tail else 0)
+    return n if 1 <= n <= 35 else None
+
 LIST_HEAD = re.compile(u'^## .*类错误', re.M)
 DEFLINE = re.compile(r'^(\S) \*\*', re.M)
 REF = re.compile(u'第[ 　]?(.)[ 　]?类')
@@ -66,18 +93,7 @@ def main():
                            u'应为 %s (U+%04X)' % (i, got, ord(got), exp, ord(exp)))
         print(u'分类清单：%d 条定义' % len(marks))
         # 标题上那个数也要复算
-        cn2n = {c: i + 1 for i, c in enumerate(CN)}
-        h = m.group(0)
-        hn = None
-        if u'十' in h:
-            j = h.index(u'十')
-            tail = h[j + 1] if j + 1 < len(h) else ''
-            hn = 10 + (cn2n[tail] if tail in CN and tail != u'十' else 0)
-        else:
-            for c in h:
-                if c in cn2n:
-                    hn = cn2n[c]
-                    break
+        hn = cn_to_int(HEAD_NUM.search(m.group(0)))
         if hn != len(marks):
             bad.append(u'标题写 %s 类，清单里是 %d 条定义' % (hn, len(marks)))
 
