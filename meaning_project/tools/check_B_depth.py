@@ -21,6 +21,14 @@ OTHER = r"读法：|全文读完|读了 PMC 全文|PMC 全文核对|读 PMC 全�
 DEPTH = re.compile(FOUR + "|" + OTHER)
 FOUR_RE = re.compile(FOUR)
 
+# 这份 IDENT 比 count_depth.py 那份窄，是有意的，而且两份干的根本不是一件事：
+# count_depth 的 IDENT 判「这个括号算不算一条外部引文」，所以它得认各种写法，
+# 12-10 第五十七轮还为此放宽到任何 http(s) 地址；这一份要的是**能跨文件对上的键**
+# ——拿它去 guidance/*.md 里搜，看这条 B 线条目的读深能不能在指南那边查到。
+# 审计第 105 条把两份不统一记成了漂移风险。第 60 轮去量了一遍：
+# 43 条 B 线条目里，没写读深的 29 条**每一条都带 DOI 或 PMID**，
+# 没有任何一条要靠 URL 才能在指南里命中。所以统一两份 IDENT 今天一行都改不动，
+# 属于为整齐而改，不做。改的是让这个差别自己报警——见下面的 no_ident。
 IDENT = re.compile(
     r"PMID\s*\d{7,8}|PMC\d{6,9}|arXiv:\d{4}\.\d{4,5}|10\.\d{4,9}/[^\s\)\]，。；]+")
 
@@ -87,6 +95,7 @@ def guide_text():
 def tally(text, guides):
     total = withd = four = cited = nowhere = 0
     rows = []
+    noid = []
     for ln, body in entries(text):
         total += 1
         if DEPTH.search(body):
@@ -96,6 +105,12 @@ def tally(text, guides):
             rows.append((ln, "有读深", ""))
             continue
         ids = {m.group(0).strip(" ,") for m in IDENT.finditer(body)}
+        if not ids:
+            # 一条没写读深、又连一个标识符都没有的条目：这把量具只会把它算进
+            # "查不到"，而它可能是在指南里引过的、只是用地址引的。
+            # 这正是第 57 轮在 count_depth 上踩过的坑（条目从计数里隐形）。
+            # 今天是 0 条，所以这条断言现在不改变任何数；留着是为了以后那一条。
+            noid.append((ln, body.split("\n")[0][2:46]))
         hit = any(re.sub(r"^PMID\s*", "", i) in guides for i in ids if i)
         if hit:
             cited += 1
@@ -104,7 +119,7 @@ def tally(text, guides):
             nowhere += 1
             rows.append((ln, "无读深·查不到", sorted(ids)[:2]))
     return dict(total=total, withd=withd, four=four, cited=cited,
-                nowhere=nowhere, nodepth=total - withd), rows
+                nowhere=nowhere, nodepth=total - withd, noid=noid), rows
 
 
 def main(argv):
@@ -127,6 +142,13 @@ def main(argv):
     if want != have:
         print("头块声明：", want)
         print("不符：头块和实际对不上")
+        return 1
+    if got["noid"]:
+        print(u"\u6ca1\u6709\u6807\u8bc6\u7b26\u7684\u6761\u76ee"
+              u"\uff08\u91cf\u5177\u67e5\u4e0d\u4e86\u5b83\uff09\uff1a%d \u6761"
+              % len(got["noid"]))
+        for ln, head in got["noid"]:
+            print(u"  L%d %s" % (ln, head))
         return 1
     gaps = design_gaps(text)
     print(u"\u8bbe\u8ba1\u6807\u6ce8\uff1a%d \u6761\u6ca1\u5199" % len(gaps))
