@@ -17,8 +17,14 @@ ROOT = os.path.dirname(HERE)
 
 # 本项目写读深的说法：四档正式说法，加 B 线里实际用过的几种等价写法
 FOUR = r"只到摘要|只核到摘要|读了正文的一部分|读完了正文|只到二手|只核到二手"
-OTHER = r"读法：|全文读完|读了 PMC 全文|PMC 全文核对|读 PMC 全文|核全文|读到全文末尾"
-DEPTH = re.compile(FOUR + "|" + OTHER)
+# 12-10 第六十一轮：这把量具原先除四档正式说法外，还认 7 种等价写法：
+#   OTHER = "读法：|全文读完|读了 PMC 全文|PMC 全文核对|读 PMC 全文|核全文|读到全文末尾"
+# 数是对的，词不齐：14 条写了读深的里只有 5 条用正式说法。
+# 那一轮把 B 线那 9 条按它们各自写下的读法改成四档，这里就把等价写法全撐掉，
+# 只认四档——以后用别的说法写读深，会被算成"没写"，撞上头块那串声明数而失败。
+# 所以 DEPTH 和 FOUR_RE 现在是同一套词，下面的 withd == four 断言盯着这一点：
+# 谁日后往 DEPTH 里加一种写法而没加进 FOUR_RE，立刻就会响。审计第 110 条。
+DEPTH = re.compile(FOUR)
 FOUR_RE = re.compile(FOUR)
 
 # 这份 IDENT 比 count_depth.py 那份窄，是有意的，而且两份干的根本不是一件事：
@@ -142,6 +148,12 @@ def main(argv):
     if want != have:
         print("头块声明：", want)
         print("不符：头块和实际对不上")
+        return 1
+    if got["withd"] != got["four"]:
+        print(u"DEPTH \u548c FOUR_RE \u5bf9\u4e0d\u4e0a\uff1a"
+              u"\u5199\u4e86\u8bfb\u6df1 %d \u6761\uff0c"
+              u"\u5176\u4e2d\u56db\u6863\u6b63\u5f0f\u8bf4\u6cd5 %d \u6761"
+              % (got["withd"], got["four"]))
         return 1
     if got["noid"]:
         print(u"\u6ca1\u6709\u6807\u8bc6\u7b26\u7684\u6761\u76ee"
