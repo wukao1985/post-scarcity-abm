@@ -177,6 +177,17 @@ FULL = [
 # cannot be recognised. All seven of today's uncounted entries are now counted
 # -- the Stanford working paper by its PDF address -- but the next such entry
 # will be invisible again unless whoever adds it also adds its pattern here.
+# 12-10 (audit entry 105) that prediction came true: a company research report
+# cited by title and date -- no DOI, no number, not a PDF, not news coverage --
+# dropped out of the count the moment it was upgraded from news coverage to the
+# report itself, because the only pattern it had matched was the news wording.
+# So the PDF-only alternative is widened to any http(s) address: a citation that
+# carries an address a reader can open is an external citation, whatever the file
+# type. Diffed before and after across all five guides plus evidence_track_B.md:
+# no parenthetical anywhere held an address that the old pattern missed, so this
+# widening changes nothing but the one new entry. check_B_depth.py keeps its own,
+# stricter IDENT for the B-line table (bare DOIs); the two are deliberately not
+# shared, which is a drift risk recorded in audit entry 105.
 IDENT = re.compile(
     u'PMID\\s*\\d+'
     u'|doi:'
@@ -185,7 +196,7 @@ IDENT = re.compile(
     u'|NBER\\s+[Ww]'
     u'|SSRN'
     u'|RESULTS\\.md'
-    u'|https?://\\S+\\.pdf'          # a report hosted as a PDF by its publisher
+    u'|https?://\\S+'               # any address a reader can open (see note above)
     u'|DIW\\s*\u8ba8\u8bba\u7a3f\\s*\\d+'
     u'|CESifo Working Paper\\s*\\d+'
     u'|Current Policy Perspectives\\s*\\d+-\\d+'
