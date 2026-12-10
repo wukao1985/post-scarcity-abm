@@ -1,0 +1,113 @@
+# -*- coding: utf-8 -*-
+u"""错误分类的符号表：手写的圈号没有量具复算过，所以写错了也没人知道。
+
+两件事：
+一、分类清单（审计那一节）里每条定义的行首符号，必须是从 ① 起连续的圈号。
+   12-10 第五十一轮发现第 15、16 条定义的行首分别是 ⓴（U+24F4）和 ⑶（U+2476）。
+二、全项目每一处「第 X 类」的 X，必须是圈号表里的字，或者中文数字（叙述里的"第四类是…"）。
+   同一轮发现「第 ⑨ 类」被写成「第 Ⅸ 类」（U+2168，罗马数字九）两处、
+   以及一处「第 ㌩ 类」（U+3329，是个计量单位方块字）。
+圈号两段：U+2460–U+2473 是 ①–⑳，U+3251 起是 ㉑ 以后。两段不连号，所以手搓最容易错。
+"""
+import glob
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CN = u'一二三四五六七八九十'  # 一二三四五六七八九十
+
+
+def circled(n):
+    u"""第 n 类的圈号。1–20 在 U+2460 段，21 起在 U+3251 段。"""
+    if 1 <= n <= 20:
+        return unichr(0x2460 + n - 1) if sys.version_info[0] == 2 else chr(0x2460 + n - 1)
+    if 21 <= n <= 35:
+        return chr(0x3251 + n - 21)
+    raise ValueError(n)
+
+
+NUM = {circled(n): n for n in range(1, 36)}
+
+LIST_HEAD = re.compile(u'^## .*类错误', re.M)
+DEFLINE = re.compile(r'^(\S) \*\*', re.M)
+REF = re.compile(u'第[ 　]?(.)[ 　]?类')
+CODE = re.compile(r'`[^`\n]*`')  # 代码跨内是在说这个字本身，不是引类号
+
+
+def md_files():
+    out = []
+    for pat in ('*.md', 'guidance/*.md', '*/*.md'):
+        for p in sorted(glob.glob(os.path.join(ROOT, pat))):
+            if p not in out:
+                out.append(p)
+    return out
+
+
+def main():
+    bad = []
+
+    # 一、分类清单的行首符号
+    audit = os.path.join(ROOT, 'CITATION_AUDIT_2026-12.md')
+    s = open(audit, encoding='utf-8').read()
+    m = LIST_HEAD.search(s)
+    if not m:
+        bad.append(u'找不到分类清单的标题')
+    else:
+        start = m.end()
+        nxt = s.find('\n## ', start)
+        body = s[start:nxt if nxt > 0 else len(s)]
+        marks = [c for c in DEFLINE.findall(body) if c != '-']
+        want = [circled(i + 1) for i in range(len(marks))]
+        for i, (got, exp) in enumerate(zip(marks, want), 1):
+            if got != exp:
+                bad.append(u'清单第 %d 条定义的行首是 %s (U+%04X)，'
+                           u'应为 %s (U+%04X)' % (i, got, ord(got), exp, ord(exp)))
+        print(u'分类清单：%d 条定义' % len(marks))
+        # 标题上那个数也要复算
+        cn2n = {c: i + 1 for i, c in enumerate(CN)}
+        h = m.group(0)
+        hn = None
+        if u'十' in h:
+            j = h.index(u'十')
+            tail = h[j + 1] if j + 1 < len(h) else ''
+            hn = 10 + (cn2n[tail] if tail in CN and tail != u'十' else 0)
+        else:
+            for c in h:
+                if c in cn2n:
+                    hn = cn2n[c]
+                    break
+        if hn != len(marks):
+            bad.append(u'标题写 %s 类，清单里是 %d 条定义' % (hn, len(marks)))
+
+    # 二、全项目的「第 X 类」
+    used = set()
+    for p in md_files():
+        t = open(p, encoding='utf-8').read()
+        t = CODE.sub('', t)
+        for mm in REF.finditer(t):
+            c = mm.group(1)
+            if c in NUM:
+                used.add(NUM[c])
+            elif c in CN:
+                pass  # 叙述里的序数，不是分类号
+            else:
+                bad.append(u'%s：「第 %s 类」的 %s 不是圈号 (U+%04X)'
+                           % (os.path.relpath(p, ROOT), c, c, ord(c)))
+    if used:
+        hole = [n for n in range(1, max(used) + 1) if n not in used]
+        print(u'引到的类号：1-%d，空缺 %s'
+              % (max(used), hole if hole else u'无'))
+        if hole:
+            bad.append(u'类号不连续，空缺 %s（要么字写错了，'
+                       u'要么这一类没人引）' % hole)
+
+    print(u'符号表：%d 处对不上' % len(bad))
+    for b in bad:
+        print('  ' + b)
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
