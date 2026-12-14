@@ -688,6 +688,16 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   If drafted, its cleanest use is a **methodology** cut: "the labour-share record low is real and alarming —
   and attributing it to AI is a textbook over-attribution error." Still needs a peer-reviewed / non-bank causal
   wage result before it becomes an *evidence* piece rather than a *how-not-to-misread-data* piece.
+  **W50 update — a worker-side self-report instance, below the bar.** The **TechEquity × "What We Will" survey**
+  (Dec 7, 2026; 373 US tech workers; advocacy-run, small, non-representative) reports **59% heavier workload** and
+  **71% shorter project timelines** under AI — a fresh worker-side instance of the intensification / "extended workday"
+  reading (the job survives but the work is degraded: more load, compressed time). It also opens a **worker-side leg of
+  the belief-vs-outcome gap** (76% job-security fear, 48% "training my replacement," 47% of the unemployed blaming AI for
+  their layoff) in the same quarter the measured record says AI layoffs are ~1-in-100 (OECD, W49) — pairing with ITDF
+  (public, W43) and WEF 2027 (forecast, W49). *Still parked, not promoted:* a single advocacy self-report survey does not
+  clear the bar this thread waits on — a peer-reviewed / non-conflicted source that *measures* work intensity (hours,
+  pace, autonomy), not self-reported stress. The felt threat is nonetheless a real psychological variable worth citing as
+  such, carefully separated from measured displacement.
 - "The invisible tax" (Passi: asymptomatic harm / intuition rust — AI's costs to identity and
   competence trail its benefits, so they're under-reported and under-regulated).
 - "The double exposure" (OECD: young men take both the first employment hit and the steepest

@@ -151,6 +151,18 @@ decoupling's labour-macro leg is doubly reinforced (an aggregate print + the big
 "cooling-not-AI"); the measured-*meaning* and demand-side-preference legs are untouched. No rewrite — a macro-leg extension
 through a weak print plus an employer-survey confirmation, held with the one-preliminary-print and "weak-aggregate-hides-AI"
 caveats.
+**Policy-side attribution note added 2026-W50.** The macro leg gained a *demand-management* data point: the **Fed's Dec 9
+decision** — a **25bp hike to 4.00–4.25%, unanimous (12–0), explicitly inflation-weighted** — resolves the W49 watchlist
+question by showing the central bank reads the late-2026 cooling as a **cyclical/inflationary** problem (it tightened
+*into* the −6K November print because inflation, not an AI labour shock, is judged the binding constraint). The FOMC's own
+labour language was calm ("job gains have kept pace with the workforce, and the unemployment rate has changed little"). So
+the concept's "the aggregate's moves aren't AI-shaped" footing now has a policy-side corroboration alongside the
+labour-measurement one — the Fed implicitly joins the honest-hedge roster (the cooling is inflation, not AI). A
+monetary-policy datum, not a meaning or labour measurement; the "inflation not AI" read is the project's inference from the
+Fed's priorities, not an FOMC statement about AI. Related: the **belief-vs-outcome gap** now runs public → forecast →
+*worker* (ITDF W43 → WEF 2027 W49 → TechEquity W50: tech workers' acute dread vs measured rare AI layoffs), with the honest
+refinement that a *felt* threat is itself a meaning-relevant psychological variable, not only an attribution error to
+correct. No rewrite.
 
 ## 🌰 "Money buys relief, not meaning"
 The recurring 🟢 finding from cash-transfer/lottery/retirement evidence: money reliably removes
