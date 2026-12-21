@@ -466,6 +466,56 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   human-facing side" reading **holds** (verified from primary, not the headline). VERIFIED
   2026-06 (primary report). → augmentation-vs-automation watchlist; the dual (economic+
   psychological) breakpoint.
+- **Anthropic Economic Index — "Undercurrents" report (Dec 15, 2026; the first new AEI since June's "Cadences," and
+  the first to pivot from usage composition to a *macro* productivity/employment/wage read; added 2026-W51).** Anthropic
+  (Societal Impacts / Economic Research), "Undercurrents," released **Dec 15, 2026** (read across four secondaries —
+  unite.ai, welcome.ai, fourweekmba, letsdatascience — consistent on the core figures; the primary report page was not
+  directly retrievable this session, serving the Feb-2025 launch post instead — **full primary read on the backlog**). 🟢
+  **with a prominent provider caveat** for the usage/self-estimate data (the AEI's usual tier — Claude-usage data, not
+  whole-economy), **🟡 for the macro productivity/unemployment/wage analysis** (provider-authored; a correlational
+  cross-industry comparison the authors themselves call **"suggestive rather than a clean causal measurement"**;
+  read-from-secondary). *Shows:* **(productivity)** AI estimated to have added **~0.3–1 percentage point a year to US
+  labour-productivity growth since 2025** (63 industries through Q2-2026), the gap widening in 2025 — **but** technology and
+  finance were already pulling ahead *before* ChatGPT, so part predates AI, and "the productivity gains cannot yet be
+  attributed to AI alone." **(unemployment/wages)** **No statistically significant divergence** in relative unemployment or
+  real-wage trends between more- and less-AI-exposed workers; real hourly pay grew nearly in lockstep since 2012 and
+  **stagnated for *both* groups from 2025**; exposed-industry headcount has declined since 2023 but with no significant
+  *relative* break. **(labour share)** Began falling again in 2025 (stable 2023–24); the **most-exposed quarter of
+  industries accounts for ~90% of the decline since early 2022** (slide began pre-ChatGPT); employees were **less likely
+  than business owners** to expect AI to benefit their pay. **(junior)** Flags **pressure on junior/entry-level employment
+  in exposed occupations** and notes it can coexist with a flat aggregate because **22–24-year-old grads are only ~2% of
+  the labour force** (one secondary adds US four-year computing-major enrolment **down ~20% since 2024**). **(self-estimate)**
+  Surveyed workers now estimate AI could do **44% of their tasks autonomously, up from 36% in April 2026.** *(Reported by a
+  subset of secondaries, held loosely pending the primary: a shift to **monthly** data releases ~45 days after month-end via
+  Hugging Face with Chat/Cowork/1P-API/Claude-Code datasets and a fresh non-comparable baseline; and **income explaining
+  ~85% of cross-country usage-index variation in Oct-2026, up from 66% in Oct-2024** — a widening global usage divide. Two
+  secondaries give internally-inconsistent productivity-gap figures — 6pp vs 13pp vs "20% since 2022" — **unverified,
+  dropped pending the primary.**)* *Use:* lands on **three** threads. **(1) Macro-null:** the clearest **provider-side**
+  confirmation yet — productivity up with *no* unemployment/wage divergence — joining the honest-hedge roster (a conflicted
+  party reading *against* the AI-displacement story on its own data; cf. the SI Workforce Hub the next day, below).
+  **(2) Economic–meaning decoupling:** productivity up / pay flat for both groups / labour share falling is the decoupling
+  in one sentence — the gains appearing in firms' *output*, not workers' *pay* — the rent-capture limb (Jiang's "extended
+  workday"; IMF "wages without headcount"), now with a provider macro estimate behind it. **(3) Experience creep:** the
+  **aggregate-vs-cohort reconciliation** the base needed — the aggregate-employment null and the measured young-cohort harm
+  (Stanford/ADP, US Census, BOK, StatCan, Burning Glass, OECD) are *not* in tension, because the affected cohort is ~2% of
+  the labour force, so junior harm hides inside a flat aggregate. *Limits (load-bearing):* provider-authored (Anthropic on
+  its own economic footprint); macro claims correlational and author-flagged suggestive-not-causal; part of the productivity
+  gap predates ChatGPT; Claude usage ≠ total AI; the 44% task figure is a *self-estimate/expectation*, not a measured
+  outcome; read-from-secondary with the primary unretrieved and the secondaries internally inconsistent on the productivity
+  magnitude. Follow-up: parse the primary PDF for the productivity-gap magnitude (resolve 6/13/20), the junior
+  specification, the labour-share decomposition, the monthly cadence, and the income-usage figure before any citation.
+  VERIFIED 2026-W51 (four secondaries, consistent cores; primary report page pending).
+  https://www.anthropic.com/research/the-anthropic-economic-index
+  *(Related, below the bar — not folded: the **"SI Workforce Hub"** (Dec 16, 2026), a Department of Labor + White House
+  AI-jobs tracker built with 40+ AI-vendor partners (Anthropic, Google, Microsoft, Nvidia, OpenAI, Walmart), concluding AI
+  is **"transforming jobs instead of eliminating them"** — Microsoft data showing **no statistical link between an
+  occupation's AI exposure and its employment level**, ~**3.7M openings since 2023 tied to AI *infrastructure*** (data-
+  centre/chip-fab construction, i.e. not re-employed white-collar workers — the Goldman caveat intact), record business-
+  startup applications, higher-paying AI-skill postings; preliminary. A **new ongoing attribution instrument** worth
+  tracking (cf. California's CAIT, W27) but **below the anchor bar** — government+AI-vendor partnered (the parties most
+  incentivised to assert "AI isn't destroying jobs"), preliminary, read from one AP-sourced secondary. Logged as W51
+  attribution texture, not an anchor.
+  https://spectrumlocalnews.com/us/snplus/politics/2026/12/16/trump-administration-ai-jobs-tracker)*
 - **IMF Staff Discussion Note SDN/2026/001, "Bridging Skill Gaps … New Jobs Creation in the AI
   Age"** (Goraya, Mendes Tavares et al., IMF, 9 Jan 2026; Lightcast job-postings). *Shows:*
   new-skill postings carry a 2–3.4% wage premium and +1.3pp local employment — **but

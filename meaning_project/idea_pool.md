@@ -668,6 +668,33 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   tally** (20,992; self-attributed, below bar), the **SCSP task-force report** (policy group), and a Dec-7 tech-worker
   survey (out of window).)*
 
+## W51 note (2026-W51 — a substantive labour/attribution week, quiet on meaning; no new standalone idea, three existing ideas sharpened)
+- W51 (Dec 14–20) was **substantive on the macro-null / attribution / decoupling core** but quiet on the measured-meaning
+  core (no new UBI/purpose, companion, or measured meaning outcome; the December jobs print is due early January). No new
+  standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48/W49/W50). The two in-window
+  items — **(1) the Anthropic Economic Index "Undercurrents"** (Dec 15; the first new AEI since June "Cadences"):
+  productivity +~0.3–1pp/yr since 2025 (suggestive-not-causal, part predates ChatGPT), **no unemployment/wage divergence by
+  AI exposure**, **labour share falling again** in 2025 (firms capturing the gains), junior pressure maskable by the
+  ~2%-of-labour-force cohort share, task-automation self-estimate 44% (up from 36% in April); and **(2) the "SI Workforce
+  Hub"** (Dec 16; DoL + White House + 40 AI-vendor partners): "transforming not eliminating," Microsoft data no
+  exposure/employment link, ~3.7M AI-*infrastructure* openings since 2023 — **sharpen three existing ideas** rather than
+  seeding one. (1) **"Still waters, rapid currents"** (W26) / the decoupling pieces gain their cleanest one-line peg yet —
+  *"productivity up, pay flat"* (output/productivity rising while wages stay flat and the labour share falls, the gains
+  captured by firms not workers). (2) **"Was it ever AI? The confounded canary"** (W23) gains a sharp methodology add —
+  *the two biggest "AI isn't destroying jobs" statements of the week both came from the parties most incentivised to say it
+  (an AI vendor on its own footprint; the administration jointly with the AI labs), and the measured record agrees — the
+  conflicted-source self-hedge at provider-and-government scale, alongside BOK/StatCan/OpenAI–Upwork/Fed.* (3) **"The edges
+  fray first"** (W29) gains a reconciliation line — *the aggregate-employment null and the measured entry-rung signal
+  coexist because the affected cohort is only ~2% of the labour force* (Anthropic's own framing), resolving the apparent
+  tension rather than choosing between them. All three updated above / in evidence_base and concepts; a provider macro
+  report and a government tracker are texture, not arguments, so neither idea is promoted. *(Honesty notes: Anthropic
+  "Undercurrents" is **provider-authored**, its macro claims **correlational and author-flagged suggestive-not-causal**,
+  read from four secondaries with the primary unretrieved and internally inconsistent on the productivity magnitude — held
+  AEI-tier 🟢-with-caveat on usage data, 🟡 on the macro claims. The SI Workforce Hub is **government+AI-vendor-partnered,
+  preliminary, read from one secondary** — below the bar, a new instrument to watch, not an anchor. The 44% task figure is a
+  worker self-estimate (belief), not a measured outcome. The November CPI (Dec 10) and Fed hike (Dec 9) are W50-window
+  macro-cadence items already logged.)*
+
 ## Parking lot (raw sparks)
 - "AI in the paycheck, not the headcount" (2026-W35 watch): a recurring reading that AI's near-term bite
   falls on *wages and hours* more than *employment counts* — Apollo/Slok (AI-exposed wage growth ~6.7pp

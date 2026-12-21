@@ -163,6 +163,24 @@ Fed's priorities, not an FOMC statement about AI. Related: the **belief-vs-outco
 *worker* (ITDF W43 → WEF 2027 W49 → TechEquity W50: tech workers' acute dread vs measured rare AI layoffs), with the honest
 refinement that a *felt* threat is itself a meaning-relevant psychological variable, not only an attribution error to
 correct. No rewrite.
+**Provider-side and government-side corroboration in one week — "productivity up, pay flat" — 2026-W51 (Anthropic
+"Undercurrents" + SI Workforce Hub).** The decoupling's macro/wage leg gained its cleanest one-sentence statement yet, from
+two conflicted sources reading the same way within 24 hours. The **Anthropic Economic Index "Undercurrents"** (Dec 15, the
+first new AEI since June "Cadences") estimates AI added **~0.3–1pp/yr to US labour productivity since 2025** (author-flagged
+suggestive-not-causal; part predates ChatGPT) while finding **no unemployment or real-wage divergence** between more- and
+less-exposed workers — real pay flat for *both* groups since 2025 — and the **labour share falling again in 2025** (the
+most-exposed quarter of industries ≈90% of the decline since early 2022). That is the decoupling in one line: *the economic
+gains appear in output/productivity, not in workers' pay; firms capture them.* The **SI Workforce Hub** (Dec 16, DoL +
+White House + 40 AI-vendor partners) is the government-side echo — no AI-exposure/employment link, "transforming not
+eliminating." So the concept's "the aggregate's calm/gains ≠ the workers' gain or psychological stability, and the moves
+aren't cleanly AI-attributable" footing now has **provider *and* government corroboration in a single week** — held with
+the load-bearing caveat that **both come from the parties most incentivised to assert "AI isn't destroying jobs"** (an AI
+vendor on its own footprint; the administration jointly with the AI labs), so they join the honest-hedge roster (BOK,
+StatCan, OpenAI–Upwork, the Fed) rather than settle attribution, and the macro claims are correlational and
+read-from-secondary (primary unretrieved). The productivity-up / pay-flat / labour-share-falling finding also feeds the
+rent-capture limb (Jiang's "extended workday"; IMF "wages without headcount"). The measured-*meaning* and demand-side-
+preference legs are untouched. No rewrite — a macro/wage-leg strengthening (the decoupling's one-line peg) plus a
+conflicted-source methodology flag.
 
 ## 🌰 "Money buys relief, not meaning"
 The recurring 🟢 finding from cash-transfer/lottery/retirement evidence: money reliably removes
@@ -443,6 +461,16 @@ cluster's established shape — *phenomenon-corroborated (early-career strain is
 contested (it predates AI and AI-attributed cuts are rare)* — now from a 14-country employer survey, held 🟡 (employer
 self-report, correlational, read-from-secondary, primary 403'd). No rewrite — a sixth leg confirming the entry-rung
 phenomenon while keeping the AI attribution open, exactly as the prior five do.
+**Aggregate-vs-cohort reconciliation added 2026-W51 (Anthropic "Undercurrents").** The AEI's December report supplies the
+bridge the cluster needed between the **macro-null** (aggregate employment calm) and the **six-legged entry-rung signal**
+(Stanford/ADP, US Census, BOK, StatCan, Burning Glass, OECD): in Anthropic's own framing, a **measured junior deterioration
+in AI-exposed occupations can coexist with a flat aggregate because 22–24-year-old graduates are only ~2% of the labour
+force**, so junior harm hides inside the aggregate without contradiction. This tightens the honest form of the concept —
+the macro-null and experience creep are **not rivals**; the small cohort share is *why* both hold at once. The SI Workforce
+Hub's own concession that early-career effects are "understudied / need more work" (Dec 16) is a government-side echo of the
+same gap. Held with the provider-authored / correlational / read-from-secondary caveats (and the ~20%-since-2024 US
+computing-major enrolment drop as an anticipatory behavioural companion). No rewrite — a reconciliation note resolving the
+apparent aggregate-vs-cohort tension, not a mechanism change.
 
 ## 🌰 Meaning-targeted automation
 Automation is not meaning-neutral within a job: the micro-tasks workers find most agentic and
