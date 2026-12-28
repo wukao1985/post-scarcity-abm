@@ -433,6 +433,36 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   the headcount headline). VERIFIED 2026-W49 (OECD summary pages + four secondaries, consistent cores; full report PDF
   pending; primary publication page 403'd).
   https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html
+- **Ramani & Zhang, "Adversarial Hiring" — a *non-automation* AI mechanism for the entry-level slowdown (AI degrades the
+  hiring market's application signal); 🟡, BELOW the anchor bar; a W50-window item caught in the W52 sweep (added
+  2026-W52).** Arjun Ramani & Whitney Zhang (economics PhD students, MIT), working paper titled (per Fast Company)
+  **"Adversarial Hiring,"** surfaced ~**Dec 9, 2026** (Futurism Dec 9; Fast Company Dec 11) — a **W50-window** item the W50
+  Monday sweep missed, caught in the W52 broader sweep. 🟡 **with prominent caveats — a non-peer-reviewed preprint by two
+  PhD students (not an institution/agency), built on a survey of hiring processes at ~**10,000 companies** (said to
+  represent ~**12% of US employment**) measuring self-reported changes to the *hiring process*; read from four secondaries
+  (Futurism, Fast Company, Yahoo/Futurism syndication, IBTimes), primary PDF unparsed; explicitly NOT a 🟢 anchor.**
+  *Shows (as reported):* the proliferation of AI in the **job-application process** — mass AI-written applications —
+  **degrades the information an application conveys** to employers, so firms face more and less-distinguishable candidates,
+  hire fewer through open online channels, and shift toward referrals/networks; the authors estimate this channel explains
+  **~one-fifth of the slowdown in entry-level hiring since 2023** and frame it as **reduced labour-market dynamism**. *(One
+  secondary adds: successful hires from purely online applications fell ~**72%** (2023) → ~**59%** (2026) on Glassdoor data
+  — held loosely pending the primary.)* *Use:* a **new candidate mechanism** on the experience-creep / attribution cluster,
+  and the base's **first in which AI harms hiring *without doing the job*** — a *third lane* in the "Was it ever AI?" debate
+  beside "AI automates junior tasks" (Stanford/ADP, US Census, BOK) and "cyclical cooling, not AI" (StatCan, NY Fed
+  postings). It cuts both ways honestly: it **strengthens** "AI is implicated in the entry-level signal" while
+  **complicating** "AI is automating junior roles," because a **matching-market friction** is a different mechanism — and a
+  different remedy (hiring-signal design, not task reallocation) — from task automation; it would also help reconcile the
+  W42 absolute-vs-relative junior puzzle (part of the measured decline as a hiring-channel artifact rather than a demand
+  effect). *Limits (load-bearing):* non-peer-reviewed working paper; two-PhD-student authorship; the ~1/5 is a survey-based
+  *decomposition estimate*, not a clean causal identification; self-report of hiring-process change; read-from-secondary
+  with the primary unparsed; prior-dated (W50), caught late. → **folded as a 🟡 below-anchor-bar note** (a mechanism to
+  track, same tier as Burning Glass / PwC), explicitly **not** a 🟢 anchor. Counter-signal to hold alongside it: the
+  **Strada Institute employer survey** (Dec 17, 2026; GlobeNewswire) finds **60%+** of moderate/heavy-AI-using employers
+  report *increased* entry-level hiring — the recurring firm-level valence split (cf. Ramp/Revelio), itself a self-report
+  survey held below the bar. Follow-up: find and parse the MIT primary PDF for the decomposition method, survey frame, ~1/5
+  CI, and Glassdoor series before any citation. VERIFIED 2026-W52 (four secondaries, consistent core; primary PDF pending).
+  https://www.futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring ·
+  https://www.fastcompany.com/91655518/real-reason-companies-hiring-fewer-young-people
 - **NY Fed — "Remote work, not AI, sidelined recent college graduates"** (Natalia Emanuel [NY
   Fed], Emma Harrington [UVA], Amanda Pallais [Harvard]; *Liberty Street Economics*, 1 Jun 2026).
   Federal employment data + an occupational remotability index, plus a single Fortune-500 tech-
