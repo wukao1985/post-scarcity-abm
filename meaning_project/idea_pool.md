@@ -695,6 +695,28 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   worker self-estimate (belief), not a measured outcome. The November CPI (Dec 10) and Fed hike (Dec 9) are W50-window
   macro-cadence items already logged.)*
 
+## W52 note (2026-W52 — a quiet Christmas week; no new standalone idea, one existing idea gains a "third lane")
+- W52 (Dec 21–27) was **genuinely quiet** — Christmas week, with **no new in-niche primary research dated to the window**;
+  the only in-window material was year-in-review commentary (NPR/Planet Money Dec 22, Fast Company Dec 24, Guardian, MIT
+  Sloan), below the bar. No new standalone idea rose (logged honestly, per
+  W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48/W49/W50/W51). The week's one genuine payoff was a **catch** — a
+  prior-dated (W50) item the earlier sweep missed — and it **sharpens one existing idea**: **"Was it ever AI? The confounded
+  canary"** (W23) gains a **third lane**. The attribution debate has run as a two-way contest — *AI automates junior tasks*
+  (Stanford/ADP, US Census, BOK) vs *cyclical cooling, not AI* (StatCan, NY Fed postings). **Ramani & Zhang, "Adversarial
+  Hiring"** (MIT, ~Dec 9) proposes a third: **AI is causally implicated but not by doing the work** — mass AI-written
+  applications *degrade the hiring market's information signal*, so a measured entry-level decline can be partly a
+  **matching-market artifact** (they estimate ~1/5 of the entry-level slowdown since 2023). That is a genuinely new,
+  teachable distinction for the methodology piece: *which of three mechanisms — automation, cyclicality, or hiring-signal
+  friction — is doing the work, and why the answer changes the remedy.* A **second, lighter note** for the methodology
+  pieces: the 2026 **year-in-review genre** independently converged on the project's own **macro-null / reorganisation**
+  framing ("AI changed work in 2026, it didn't eliminate it") — a worked example that the careful read became the consensus
+  read, held explicitly as *cultural consensus, not evidence*. Both updated above / in evidence_base and concepts; a
+  below-bar preprint catch and a genre observation are texture, not an argument, so neither is promoted. *(Honesty notes:
+  "Adversarial Hiring" is a **non-peer-reviewed two-PhD-student preprint**, survey-based, read-from-secondary, prior-dated —
+  held 🟡 below the anchor bar, the ~1/5 and Glassdoor figures loose pending the primary. The counter-catch — **Strada**
+  employer survey (Dec 17): 60%+ of AI-heavy employers report *more* entry-level hiring — is a self-report survey below the
+  bar, logged only as the recurring firm-level valence split.)*
+
 ## Parking lot (raw sparks)
 - "AI in the paycheck, not the headcount" (2026-W35 watch): a recurring reading that AI's near-term bite
   falls on *wages and hours* more than *employment counts* — Apollo/Slok (AI-exposed wage growth ~6.7pp

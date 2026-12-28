@@ -471,6 +471,23 @@ Hub's own concession that early-career effects are "understudied / need more wor
 same gap. Held with the provider-authored / correlational / read-from-secondary caveats (and the ~20%-since-2024 US
 computing-major enrolment drop as an anticipatory behavioural companion). No rewrite — a reconciliation note resolving the
 apparent aggregate-vs-cohort tension, not a mechanism change.
+**A new candidate *mechanism* — hiring-signal degradation — added 2026-W52 (Ramani & Zhang, "Adversarial Hiring," MIT).**
+The concept names a *phenomenon* (the entry rung is raised/hollowed) whose *mechanism* has been assumed to be **task
+automation** (AI absorbs routine junior tasks). This W50-window catch (surfaced ~Dec 9, caught in the W52 sweep) proposes a
+**distinct mechanism**: AI harms entry-level hiring **without doing the job** — mass AI-written applications **degrade the
+information an application conveys**, so firms face noisier candidate pools, hire fewer through open online channels, and
+lean on referrals/networks; the authors estimate this **matching-market friction** explains **~1/5 of the entry-level
+hiring slowdown since 2023** and call it reduced labour-market dynamism. This matters for the concept in two honest ways:
+(1) it is the first mechanism in the cluster where the harm is to the entry *gate* (the hiring signal), not the entry
+*tasks* (their automatability) — so "the raised rung" may be, in part, a *raised/noisier gate*; and (2) it would help
+reconcile the W42 **absolute-vs-relative junior puzzle** (part of the measured young-cohort decline could be a
+hiring-channel artifact rather than a labour-demand effect). It also feeds the "Was it ever AI?" attribution strand a
+**third lane** (AI-implicated-but-not-automation, beside "AI automates" and "cyclical cooling, not AI"). Held 🟡 **below the
+anchor bar** — a non-peer-reviewed two-PhD-student preprint, survey-based, read-from-secondary, prior-dated; the ~1/5 is a
+decomposition estimate, not clean identification. Counter-texture in the same week (also below-bar, also a catch): the
+**Strada Institute employer survey** (Dec 17) finds **60%+** of AI-heavy employers report *more* entry-level hiring — the
+recurring **firm-level-vs-cohort valence split** (Ramp/Revelio family), unresolved. No rewrite — a new *mechanism to track*
+and a fresh instance of the valence split, neither resolving the phenomenon's attribution.
 
 ## 🌰 Meaning-targeted automation
 Automation is not meaning-neutral within a job: the micro-tasks workers find most agentic and
