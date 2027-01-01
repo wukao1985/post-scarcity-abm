@@ -18,6 +18,70 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   among US working-class whites as stable work/community eroded. *Shows:* collapse of work +
   meaning + community tracks real mortality. *Solid but correlational/confounded.*
 
+- **Meaning in life and purpose in life are distinct constructs in the retirement transition** —
+  Sánchez-Izquierdo, Mota & Oliveros, *BMC Psychology* 14(1) (2026). 🟡 (systematic review, 50 studies:
+  31 qualitative, 34 cross-sectional; only one with a causal-identification strategy and one with a randomised
+  control arm; no intensive-longitudinal design; 36/50 Europe–North America, 43/50 high-income; English and
+  Spanish only; first five years post-retirement only; MMAT 19 high / 31 moderate / none low). *Shows:* the
+  "population-level meaning stays broadly stable after retirement" line has to be split by design. The one study
+  in the corpus with a causal-identification strategy (Yemiscigil et al., HRS panel N=8,113, pension-eligibility
+  age as the instrument) finds purpose *rising* over 4–8 years, with the largest gains among those of lower
+  socioeconomic status and those who had been dissatisfied with work; the authors attribute the cross-sectional
+  "retirement erodes purpose" reading to reverse causality plus omitted variables. The "barely moved" results are
+  the two large panels (Grünwald, NPPS N=5,034, very small effects; Gruszczyńska, N=596, trajectories set at
+  baseline); cross-sectional Coelho (Portugal N=1,330) points the other way. *Who breaks* is named in the text:
+  those whose identity was tightly bound to their occupation, then those who lost workplace ties with no community
+  ties replacing them, the health-limited and the financially insecure — and so is who doesn't (retired African
+  American women showing identity continuity; resourced women through new leisure pursuits). *Limits:* the
+  46-vs-6 split needs its qualifier — only 6 of 50 measured purpose with a dedicated quantitative instrument,
+  the other 42 folded it under meaning, inferred it from qualitative material or never measured it; one of those
+  6 used a purpose scale while reporting it as "meaning in life", which the authors call the field's
+  terminological inversion (this project's class ⑯, here in the primary literature); at least ten different
+  quantitative instruments across the corpus, so no meta-analysis was possible; the "engine-and-scaffold" framing
+  is the authors' own, self-described as a hypothesis awaiting test. *Use:* the honest backing for "purpose after
+  work is not automatically lost", plus three findings that bear on design — self-enhancement values are
+  *highest* in the group with the worst wellbeing trajectory, which the authors read as compensation and on which
+  they write that urging such people to find more purpose may backfire (social ties, money and health first);
+  meaning needs both "I value it" and "others treat it as mattering", and those with only the first keep feeling
+  empty; and in one large Canadian survey the only significant predictor of retirement satisfaction was lifestyle
+  planning, not financial planning (that finding and the Peru pension one are within-review restatements).
+  VERIFIED 2027-01 (PMC13798913 full text: results, discussion, limitations, quality appraisal; supplementary
+  tables 3–5 unread, so item-level MMAT scores, the full facilitator/barrier mapping and the five intervention
+  descriptions were not seen). PMID 43079558
+- **Retirement transitions and spouse disability: effects on depressive symptoms** — Szinovacz & Davey,
+  *J Gerontol B* 59(6):S333–42 (2004). 🟢 (HRS waves 1–4, N=2,649; observational). *Shows:* forced, early or
+  abrupt-and-complete retirement raises depressive symptoms — the result this project has been citing, and it
+  holds. *Limits:* that sentence is the first line of the results, not the paper's subject. The paper is about
+  **how spouse disability changes retirement's psychological consequences**, and that result is significant only
+  for women who had *stopped working altogether* and saw the exit as forced or too early; for men it is not
+  significant, and for those who retired on time and kept working the direction reverses. So it cannot be cited
+  as a general "spouse disability makes retirement worse" finding. *Use:* the voluntariness axis under the
+  midlife guidance's "make it your own choice" line — with the gender and employment-status conditions stated.
+  VERIFIED 2027-01 (PubMed abstract verified word-for-word; a 2004 journal whose full text is a permanent
+  ceiling for this project). PMID 15576864, doi:10.1093/geronb/59.6.s333
+- **Rising NEET rates are explained by higher prevalence of ill health, not by a rising penalty** — Wels,
+  P Kelly, Smeeth, Bridger Staatz, Li, Ploubidis, Chaturvedi & Patalay, *BMC Glob Public Health* 4(1) (2026). 🟢
+  (15,242 people, 66,160 person-observations, 15 years of UK data; Blinder-Oaxaca probit decomposition plus
+  within-person fixed effects, exposure lagged about a year — one of the stronger designs in this corpus).
+  *Shows:* NEET ran 10.5–11.5% in 2014–18, 12–15% in 2009–13 and 15–16% in 2019–23, and the rise comes almost
+  entirely from higher *prevalence* of self-reported ill health and psychological distress rather than from a
+  larger *penalty* attached to being unwell. *Limits:* "the penalty did not change" holds only for the most
+  recent comparison (2019–23 vs 2014–18), where no health-variable unexplained term is significant. It does not
+  hold a period earlier: self-reported illness or disability ran −2.718 (−4.392 to −1.043) between 2009–13 and
+  2014–18, within-person −0.148 (−0.285 to −0.011) — i.e. being unwell then mattered *less* for dropping out
+  than it did in 2014–18, an exception the abstract itself states. What did grow is the penalty on **age** (most
+  recent period 1.246, 0.795–1.696; within-person 0.367, 0.146–0.589), while the penalty on
+  **being female shrank** (−1.028, −1.969 to −0.086). One qualifier that reverses the reading if dropped: although the
+  relative risk for 16–17-year-olds has risen since 2016, their absolute level is still below the 18–24 band.
+  The paper is also internally inconsistent: the methods define the age variable as 16–17 vs 18–24 while the
+  sentence reporting it says 16–18 vs 19–24. A large unexplained constant remains in the decomposition; the
+  within-person model uses only about 70% of the original sample; stratifying by socioeconomic and demographic
+  variables showed no significant between-group differences. *Use:* the 🟢 answer to "are young people dropping
+  out because work got harsher, or because more of them are unwell?" — on this evidence, the latter. Note the
+  data span the period before and after generative AI spread but the paper does not touch AI at all, so it is a
+  baseline for the youth thread, not evidence about AI. VERIFIED 2027-01 (PMC13772467 full text; the age and sex
+  figures are quoted in the body from supplementary table S7, and that table, S1–S10 and figures S1–S23 were
+  not read). PMID 43040542
 ## "Money without work" natural experiments
 
 - **Retirement & wellbeing.** Mixed literature; retirement can raise life satisfaction (relief
@@ -1362,6 +1426,33 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
     VERIFIED 2026-W46 (five secondary outlets, consistent figures; primary PDF pending).
     https://openai.com/index/ai-effect-on-freelance-work/
 
+- **Chopra, "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work"** —
+  arXiv:2612.00544 v1 (30 Nov 2026). 🟡 **and it has to be 🟡**: the AI label is a classifier's prediction, not
+  a fact. GitHub "does not contain a verified field for AI assistance", the paper says "AI-predicted" and
+  "suspected rather than verified AI use" throughout, and the author writes "I therefore do not interpret the
+  estimates as causal effects of actual AI use."; the detector runs 95.5% in-distribution,
+  **81.6% out of distribution**, 90.2% overall. *Shows:* when a pull request looks AI-assisted, reviewers give it less of the
+  effort-signalling kind of attention and reject it more. Inline comments — which the author calls "the closest
+  observable proxy for high-effort response" — fall by 0.2454 (SE 0.0448, p<0.001) against a baseline of about
+  one per PR; the widely quoted "25% less detailed feedback" is that coefficient against the AI-containing
+  group's mean of 0.97, and about 24% against the non-AI group's 1.02. Rejection rises **32.2 percentage points**
+  in the body and tables (0.3216, SE 0.0144) against a 17.3% baseline, though the abstract and introduction say
+  30. *Limits:* 166 Python repositories (top PyPI projects 2022–2025, created before 2021, with human review),
+  13,614 PRs, 4,907 contributors, PR window 2019–2025; the author states "This selection strategy is not
+  intended to produce a representative sample of all GitHub repositories." Study 1 is **not** preregistered —
+  what was preregistered is the mechanism experiment (OSF osf.io/dypjh) and the code-identification task
+  (OSF osf.io/76nrt). The field and experimental results do not line up: in the experiment "the estimated
+  disclosure difference is small and falls within the equivalence bounds", i.e. volunteering that AI was used
+  barely moved review priority. Table 5 also shows *overall* comments rising (+0.2514, +0.2477, p<0.01), and
+  without fixed effects the estimate is 0.0138 (SE 0.0874), not significant. *Use:* the reviewer-side companion
+  to Lee et al. and Chi et al. — those two show AI use eroding the *author's* own sense of ownership and
+  meaning; this one shows the *audience* discounting work that looks AI-assisted, which is the social half of the
+  same problem. The actionable finding attaches to effort, not disclosure: making the actual effort visible
+  raised review priority by 0.76 rank positions (d_z=0.43, p<0.001), whereas saying "I used AI" did not. So the
+  advice is "show your work", never "announce the tool". VERIFIED 2027-01 (arXiv:2612.00544 v1 HTML, read back
+  verbatim in four passes by a subagent; **sections 5.3–7 and the appendix were not reached**, so the mediation
+  indirect effects and intervals, the equivalence bounds and the experiment's sample size are not in hand).
+  https://arxiv.org/abs/2612.00544
 ## Purpose as a measurable health (mortality) variable — the 🟢 floor under "meaning matters"
 
 - **O'Súilleabháin PS, Kirwan EM, … McKenna G, "Loneliness predicts mortality risk via the erosion of purpose in life"** — *Social
