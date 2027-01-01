@@ -326,8 +326,9 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
 
 - 💡 🟢 **"Optimized but unowned."** Chi et al. (arXiv, preregistered, N=470): AI-authored personal goals
   are *objectively better* (higher SMART quality) yet produce **lower ownership, commitment, and
-  follow-through** — only 46.6% acted on ≥2 goals vs 72.8% for self-authored, with psychological ownership
-  (not goal quality) the mediator. The vivid, actionable companion to "How you use AI decides whether it
+  follow-through** — 46.6% vs 72.8% took at least one action on at least one goal (corrected 2027-01 from
+  "≥2 goals"; denominator is the 332 who returned, not 470), with psychological ownership (not the
+  LM-assigned SMART score) the mediator for the psychological gaps, and only partly so for acting (32%). The vivid, actionable companion to "How you use AI decides whether it
   erodes your meaning" — but one level *upstream*: it's not doing the task with AI, it's letting AI decide
   *what to pursue*. Sharpest hook is the **inversion**: the augmentation-optimist story is "AI helps the
   least-skilled most," but here the **low-self-efficacy** users (the ones most likely to reach for AI)

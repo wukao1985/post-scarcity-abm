@@ -276,9 +276,11 @@ elsewhere) is the only one that settles the question.
 **Mechanism extended upstream 2026-W30 (Chi et al., "Optimized but Unowned").** The psychological limb of
 this axis now has a *second independent preregistered paradigm* and reaches a level *above* task execution.
 Lee et al. found passive/automated *doing* of a task erodes self-efficacy/ownership/meaning; Chi et al.
-(N=470) find that letting AI *author your goals* — deciding *what to pursue* — corrodes **psychological
-ownership → commitment → follow-through** (46.6% vs 72.8% acted on ≥2 goals), with ownership (not the
-objectively-higher goal quality) the mediator. So the ownership-erosion mechanism operates at the
+(N=470, 332 at follow-up) find that letting AI *author your goals* — deciding *what to pursue* — corrodes
+**psychological ownership → commitment → follow-through** (46.6% vs 72.8% took at least one action on at
+least one goal — corrected 2027-01 from "≥2 goals", and the denominator is the 332 who returned, not 470),
+with ownership (not the higher SMART score, which a language model assigned) the mediator for the psychological
+gaps; for acting, the mediation is partial (32%, CI lower bound against zero). So the ownership-erosion mechanism operates at the
 *intention* layer, not only the execution layer: the corrosive variable is *whose the goal is*, independent
 of how good it is. **Notable wrinkle:** the erosion is **steepest for low-self-efficacy** users — the ones
 most likely to reach for AI — which may **reverse**, on the ownership/meaning axis, the augmentation-optimist

@@ -32,14 +32,19 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
     recipients reported better mental wellbeing, less depression/loneliness, stronger economic
     security. Public microdata (FSD). *Shows:* cash reduces stress + lifts wellbeing modestly —
     relief/security, not restored purpose. VERIFIED 2026-05 (VATT / Finnish Gov / Kela results).
-  - OpenResearch / Altman ($1k/mo, 3yr, 1000 recipients, 2020–2023; results Jul 2024):
-    stress & mental distress improved in **year 1** but **faded by year 2**. Researchers
-    attribute the fade partly to confounds: year-1 overlap with COVID relief payments, and
-    inflation eroding the fixed $1k. Also: spending went to essentials (rent/food/transport),
-    minimal physical-health effects, slight drop in work hours, parenting gains for lowest-income.
-    *Shows:* cash → real but bounded/temporary psychological relief; "fade" is confounded, so
-    don't over-read it as "money's comfort always evaporates." VERIFIED 2026-05 (multiple
-    secondary sources incl. openresearchlab.org findings, CBS, Michigan Ross summaries).
+  - OpenResearch / Altman ($1k/mo, 3yr, 1000 recipients, 2020–2023; employment paper now
+    published in *QJE* 141(4):2675–2734, doi:10.1093/qje/qjag042): stress & mental distress
+    improved in **year 1** but **faded by year 2**. Corrected 2027-01 on two counts, against both
+    primary papers. The fade's attribution was wrong here: the health paper's own candidate
+    explanations are consumption/debt/savings dynamics, pressure to share the money with others, and
+    anticipation of the transfer ending — not year-1 COVID-relief overlap or inflation, which this
+    entry had put in the researchers' mouths. And "slight drop in work hours" was far too light: the
+    employment paper's headline is **labour-force participation down 4.2pp** (SE 1.7, FDR q=0.030),
+    with weekly hours down 1.3 (SE 0.6) and 2.1 (SE 0.8) counting the partner. Also: spending went to
+    essentials (rent/food/transport), minimal physical-health effects, parenting gains for
+    lowest-income. *Shows:* cash → real but bounded/temporary psychological relief; the fade is
+    real, and *why* it fades is the authors' open question rather than a settled confound, so don't
+    over-read it in either direction. VERIFIED 2026-05, corrected 2027-01.
   - GiveDirectly Kenya: wellbeing + aspiration gains; framing (community vs basic-needs) matters.
   - **Germany — Pilotprojekt Grundeinkommen (RCT).** Bohmann, Fiedler, Kasy, Schupp & Schwerter
     (DIW Berlin / WU Vienna / Mein Grundeinkommen); DIW Wochenbericht 15/2025; CESifo Working
@@ -796,9 +801,13 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   datum; the most citable *institutional* framing yet. **Caught 2026-W28 as a missed item** (slipped
   past every daily Jun 21–Jul 12); to be written up once the full text is read.
   https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report
-- **Mertens, Kuzee et al., "Crashing Waves vs. Rising Tides"** (MIT FutureTech, arXiv:2604.01363,
-  Apr 2026). 🟢 (17,000+ worker evaluations of 3,000+ text-based O*NET tasks; preprint; 2029 figures
-  are extrapolations). *Shows:* little evidence of "crashing waves" (sudden occupational wipeouts);
+- **Mertens, Kuzee et al., "Crashing Waves vs. Rising Tides"** — subtitle "Findings on AI Automation
+  from Thousands of Worker Evaluations of Labor Market Tasks" (arXiv:2604.01363; v1 Apr 2026, current
+  version v3 of 23 Jul 2026). 🟢 (corrected 2027-01: over 60,000 evaluations by experienced workers
+  across more than 6,000 text-based, LLM-addressable O*NET tasks — this entry had 17,000+ and 3,000+,
+  most likely v1's figures, roughly half of each, and since it recorded no version the gap was invisible
+  in the file. "MIT FutureTech" is not on the page either, though Neil Thompson is an author; preprint;
+  2029 figures are extrapolations; the pace figures below were not re-checked this round). *Shows:* little evidence of "crashing waves" (sudden occupational wipeouts);
   strong evidence of "**rising tides**" — broad, gradual capability growth across *all* text-based
   tasks at once. Pace: AI completed ~50% of 3–4-hour human tasks in Q2-2024, ~65% by Q3-2025;
   projected 80–95% by 2029. *Limits:* preliminary preprint, subjective "task completion," text-tasks
@@ -951,13 +960,20 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   doesn't move loneliness while a *stranger* does. VERIFIED 2026-06.
   https://www.sciencedirect.com/science/article/pii/S0022103126000417
 - **AI companionship predicts *subsequent* loneliness (12-month panel)** — Folk & Dunn,
-  *Psychological Science* (2026). 4-wave prospective panel, N>2,000, four English-speaking countries.
-  *Shows:* a **bidirectional loop** — loneliness predicts later AI-companion use *and* AI-companion
-  use predicts *higher later* loneliness; proposed mechanism: simulated connection meets the
-  immediate craving without building human-relationship skill/habit. *Limits:* observational
-  (reverse causality/confounding possible despite prospective design), self-report, no chatbot-type
-  breakdown, English-speaking only. *Use:* prospective, direct-measure counterpart to Aalto's
-  Reddit proxy — two methods, same direction. VERIFIED 2026-06. https://doi.org/10.1177/09567976261427747
+  *Psychological Science* (2026). 12-month longitudinal study, N>2,000, four **Western** countries
+  (corrected 2027-01: the abstract says Western, not English-speaking, and never describes four
+  waves). *Shows:* a loop that holds **one measure at a time**, which this entry had reported as a
+  flat bidirectional loop. On the single-item emotional-isolation measure, AI-companion use predicts
+  *higher later* loneliness; on the broader, more stable social-connection scale, use
+  **did not significantly predict** decreases in connection, and what held there was the reverse
+  direction (less connected → more later use). *Limits:* observational (reverse
+  causality/confounding possible), self-report, no chatbot-type breakdown, four Western countries;
+  and the mechanism this
+  entry used to give — simulated connection meeting the craving without building
+  human-relationship skill — is not in the abstract, which instead urges "caution... given the
+  exploratory nature of our analyses". *Use:* prospective, direct-measure counterpart to Aalto's
+  Reddit proxy — two methods, same direction on the isolation measure only. VERIFIED 2026-06,
+  corrected 2027-01. https://doi.org/10.1177/09567976261427747
 - **AI companionship harms the *already-isolated* — survey + coded transcripts (Character.AI)** — Zhang,
   Zhao, Hancock, Kraut & Yang (Stanford), *Nature Human Behaviour* (published ~4 Aug 2026; peer-reviewed
   version of arXiv 2506.12605). Survey of **N=1,131** US Character.AI users (Prolific), with **237** donating
@@ -997,10 +1013,14 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   mediator identified. So the cluster now spans **cross-sectional (Zhang *Nature*, JAMA Pediatrics) + RCT (Li et al.)
   + *two* prospective panels (Folk & Dunn, Zhang longitudinal)**, all one direction; the causal-direction gap is
   *narrowed* (a second longitudinal design, mediator identified) though not closed (panels aren't RCTs; ~63%
-  attrition). **Update (2026-W41): the cluster now survives its strongest counter-evidence.** De Freitas et al.'s "AI
-  Companions Reduce Loneliness" (JCR; the paper most often cited *against* this reading) turns out, on a primary read,
-  to measure an **acute, repeatable, explicitly non-cumulative** relief (15-min chat ≈ a real person; Study 4's one-week
-  relief "weren't cumulative"; the authors' analogy is *hunger*) — i.e. it **confirms the short-term-relief limb**
+  attrition). **Update (2026-W41, corrected 2027-01): the reconciliation rests on a secondary source.** De Freitas
+  et al.'s "AI Companions Reduce Loneliness" (Wharton School WP 24-078; the paper most often cited *against* this
+  reading) was read here from the arXiv abstract plus an HBS Working Knowledge summary, never from the primary text,
+  so the earlier phrase "on a primary read" was wrong. The wording is affected too: "explicitly non-cumulative" is
+  the summary's framing, not the paper's, and the abstract itself says the chat "consistently reduces loneliness over
+  the course of a week", while the introduction expects that "consumers might continue to experience loneliness
+  improvements even after interacting with a chatbot over multiple days". The acute-relief reading may still be
+  right, but on what has actually been read it **confirms the short-term-relief limb**
   (Zhang's "social snack") and says nothing about the **durable** trajectory the panels track. So the apparent conflict
   dissolves once time horizons are separated: *AI companions relieve loneliness in the moment and do not reduce it over
   time.* The sub-question's honest standing is thereby strengthened, not weakened — both limbs are now anchored (acute
@@ -1083,11 +1103,16 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   displacement (crowd-out) pathway** over a pure "sustained-engagement" pathway. Authors' design implication: build
   "AI companions that support human social relationships without displacing them." *Use:* the **longitudinal
   confirmation of the crowd-out *mechanism*** the project's "relatedness crowd-out" coinage rested on as a *working
-  causal story* — now shown **prospectively**, by the *same group* whose cross-sectional *Nature* study the project
-  anchors, and with the mediator (**lower in-person interaction**) directly measured rather than inferred. Answers
-  the W38 "watch for a *longitudinal* study" gap on the **adult-companion** side (the *youth*-longitudinal gap from
-  JAMA Pediatrics remains open). A **second prospective-panel leg** alongside Folk & Dunn (a distinct 4-wave,
-  4-country, general-AI-companion panel) — two independent longitudinal designs, same direction, now with the
+  causal story* — but corrected 2027-01: this is a **two-wave** panel, and the mediator (in-person interaction)
+  and the outcome (well-being) are **both measured at wave 2**, with only the predictor crossing waves, so the
+  mechanism is not measured prospectively and this entry's "directly measured rather than inferred" overstated it
+  (indirect effect −0.02, p=0.001; wave-2 engagement → time with people −0.17, CI −0.27 to
+  −0.08, p<0.001; the direct path −0.06, p=0.074, not significant; the authors' limitations section does
+  not flag the same-wave measurement). Answers in part the W38 "watch for a *longitudinal* study" gap on the
+  **adult-companion** side (the *youth*-longitudinal gap from JAMA Pediatrics remains open). The **one** genuinely
+  prospective panel beside it is Folk & Dunn (12-month, four Western countries — corrected 2027-01: not a
+  4-wave, 4-country design, and its own direction holds on one loneliness measure only) — two longitudinal
+  designs, same direction, now with the
   *displacement mediator* identified. *Limits (load-bearing, and why it's a strengthening not a clean causal
   pillar):* ~63% attrition + self-selection into Character.AI mean the panel cannot fully rule out that lower-well-
   being / lower-interaction users are the ones who *sustain* companion use; it **narrows but does not close** the
@@ -1096,8 +1121,10 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   pending). https://arxiv.org/abs/2609.07243
 - **AI companions relieve loneliness *in the moment* but not over time — the acute-relief counterweight that, read
   carefully, *confirms* the crowd-out cluster (added 2026-W41).** De Freitas, Oğuz-Uğuralp, Uğuralp & Puntoni, "AI
-  Companions Reduce Loneliness" (Harvard Business School / Wharton; Wharton School WP 24-078, arXiv:2407.19096,
-  submitted **9 Jul 2024**; published in the *Journal of Consumer Research* 2025–26 — HBS summary says "published… in
+  Companions Reduce Loneliness" (Wharton School WP 24-078, arXiv:2407.19096; corrected 2027-01: the report number is
+  Wharton's, and "Harvard Business School" was this entry's own addition; submitted **9 Jul 2024**; as of the
+  2026-11-14 copy of the arXiv page there was still no volume or issue, so *Journal of Consumer Research*
+  publication is unconfirmed — HBS summary says "published… in
   June," citation "(forthcoming)"). **Prior-dated; surfaced recirculating in the W41 sweep as the headline-level
   *counter-evidence* to the relatedness crowd-out thread — logged as a standing counterweight, NOT a W41 event.** 🟢
   **with caveats** (peer-reviewed top venue; **six studies** — Studies 1–2 LLM-coded real conversations + app reviews
@@ -1122,7 +1149,8 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   via Zhang's **"social snack"**), while leaving fully intact the project's actual claim, about the **durable**
   trajectory tracked by the ~12-month panels (Folk & Dunn; Zhang longitudinal, mediated by lower in-person interaction)
   and the already-isolated subgroup (Zhang *Nature*). The two literatures are **not in tension** — they measure
-  **different time horizons**: De Freitas measures *acute, repeatable, non-cumulative* relief over a week; the panels
+  **different time horizons**: De Freitas measures *acute, repeatable* relief over a week, called non-cumulative by
+  the HBS summary rather than by the paper itself (corrected 2027-01); the panels
   measure *baseline wellbeing trajectory* over a year. So the careful read is **"AI companions relieve loneliness in the
   moment and do not reduce it over time"** — the project's position, now with the relief limb experimentally anchored,
   and a worked example that the cluster **survives its strongest-looking counter-evidence**. *Limits (state honestly):*
@@ -1139,24 +1167,51 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
 - **Lee et al., "Relying on AI at work reduces self-efficacy, ownership, and meaning while active
   collaboration mitigates the effects"** — *Scientific Reports* 16:13583 (2026). Pre-registered
   experiment (N=269) + follow-up (N=270). *Shows:* **passive** AI use (copy the output) reliably
-  undermined self-efficacy, psychological ownership and perceived work meaningfulness — and the
-  declines **persisted** after returning to manual work; **active** collaboration (draft first,
-  then AI-refine) preserved all three at levels indistinguishable from independent work. *Use:*
+  undermined self-efficacy, psychological ownership and perceived work meaningfulness. Corrected
+  2027-01 on four counts, all from the full text. **Ownership did not persist**: after the second
+  task no group differed (every p above 0.344) and the authors say it rebounded; what lingered was
+  self-efficacy (p<0.001) and meaning (p=0.017) only. That lingering is measured across the *next
+  ten-minute writing task in the same session*, not days or weeks — the paper's own word is
+  "lingering", not "persisted". "Preserved all three" rested on the **active** collaboration group
+  merely **not differing** from the no-AI group; compared with the copy group its immediate
+  self-efficacy was not significant (p=0.239), and the second-round self-efficacy and meaning reached
+  only p=0.055 and p=0.054, at about ninety per group — a sample never designed for equivalence.
+  And "self-efficacy" here is *AI-independent* self-efficacy (all three items ask "without the aid of
+  AI tools"); the pre-registered AI-dependent version sits in the supplement. The N=270 follow-up
+  replicated only two of the three: passive use was **unrelated** to work meaning (r=0.05, p=0.392).
+  *Use:*
   AI use *per se* does not corrode the psychological sources of meaning — *how* you use it does.
   Makes augmentation-vs-automation a **psychological** category, not only an economic one; pairs
   with the SO study and the human-empathy/care findings. VERIFIED 2026-06.
 - **Chi et al., "Optimized but Unowned: How AI-Authored Goals Undermine the Motivation They Are Meant
   to Drive" — the ownership-erosion mechanism, pushed upstream to goal-authorship (added 2026-W30).**
   Chi, Rietsche, Göldi, Ungar & Guntuku; arXiv:2605.12344 (submitted 12 May, rev. 13 May 2026; Univ. of
-  Pennsylvania / Bern Univ. of Applied Sciences). 🟢 **preregistered experiment, with caveats** (N=470;
-  two-week behavioural follow-up; **preprint — not yet peer-reviewed**; single-session goal-setting task,
-  not workplace field data; short horizon; US/university-adjacent sample likely). *Shows:* participants
-  given **LLM-authored** personal goals (vs self-authored) ended up with objectively *better-formed* goals
-  by SMART criteria (d=2.26) but reported **lower psychological ownership** (d=1.38), commitment (d=1.19)
-  and perceived importance (d=1.13); at 2-week follow-up only **46.6%** had acted on ≥2 goals vs **72.8%**
-  of the self-authored group. **Mediation:** psychological ownership — *not* objective goal quality —
-  explains every downstream motivational/behavioural gap. **Heterogeneity:** people **low in trait
-  self-efficacy** (most likely to reach for AI help) showed the **steepest** ownership erosion. *Use:* a
+  Pennsylvania / Bern Univ. of Applied Sciences). 🟢 **preregistered experiment, with caveats** (N=470
+  at baseline, 332 at follow-up; two-week **self-reported** follow-up; **preprint — not yet
+  peer-reviewed**; single-session goal-setting task, not workplace field data; short horizon; US Prolific
+  adults, mean age 43.4, 53.8% women — corrected 2027-01 from "US/university-adjacent sample likely",
+  and note the sample sits squarely in midlife). *Shows:* participants given **LLM-authored** personal
+  goals (vs self-authored) ended up with *better-formed* goals by SMART criteria (d=2.26) but reported
+  **lower psychological ownership** (d=1.38), commitment (d=1.19) and perceived importance (d=1.13); at
+  two-week follow-up **46.6%** had taken at least one concrete action on at least one goal vs **72.8%** of
+  the self-authored group. Six corrections, 2027-01. The follow-up is **not behavioural**: the authors'
+  own first limitation is "We mainly measured psychological outcomes and self-reported action, not
+  objective behavioral attainment", the measure being one yes/no item per goal. Those two percentages
+  are out of **332, not 470** (70.6% retention, attrition equal across arms) and are for at least **one**
+  goal, not ≥2 — per-goal it is 1.95 vs 1.43 goals acted on (t(327.7)=4.99). "Objectively
+  better-formed" needs its instrument: SMART scores were assigned by Gemini 3.1 Pro, and this is the
+  project's first case of an **LM extrapolation that was itself checked** — v3 added four Prolific
+  raters over 90 goals (3.06 vs 4.29, |d|=2.60; r=0.86 with the model's totals), though no ICC is printed,
+  the check covers totals only, and the scoring scheme changed between versions without explanation.
+  **Mediation:** psychological ownership — *not* objective goal quality — explains the
+  *psychological* gaps (84–108% mediated), but the "every downstream gap" wording was v2's and v3
+  **deleted "behavioral"**. For actually acting, only **32%** is mediated (ab=0.41, 95% CI [0.02, 0.81],
+  lower bound against zero) with the direct path b=0.84 (p=0.047) still standing — the authors call it
+  partial mediation. **Heterogeneity (exploratory, not preregistered):** people low in trait self-efficacy
+  showed the steepest ownership erosion (b=0.62, p<0.001) but **ΔR² is only 0.015**, and the
+  parallel moderation by confidence in *attaining* goals is not significant at all (p=0.53) — on which
+  the authors write the line worth keeping: "but it does not help them feel capable of pursuing a goal they
+  did not formulate." *Use:* a
   **second, independent, preregistered *causal*** test of the mechanism Lee et al. (above) found for task
   *execution* — but applied to **goal-setting itself**, one level *upstream* of execution: the corrosive
   thing isn't doing the task with AI, it's the *intention* not being one's own. Strengthens the "how you
@@ -1164,9 +1219,12 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   wrinkle — it may **reverse** the augmentation-optimist "AI helps the least-skilled most" (Brynjolfsson
   call-center; Anthropic human-capital-enables-use) *on the ownership/meaning axis*: those least equipped
   to compensate may lose the most sense of authorship. *Limits (state honestly):* preprint, lab goal-task
-  not field/workplace, 2-week horizon, no income/employment context. VERIFIED 2026-W30 (primary arXiv
+  not field/workplace, 2-week horizon, no income/employment context; one preregistered follow-up
+  prediction came out the *other* way and is unreported above (confidence in attaining goals fell more in
+  the self-authored arm, −0.52 vs −0.39, one-tailed p=0.84). VERIFIED 2026-W30 (primary arXiv
   HTML v2 + abstract; ~10-week catch-up, missed by prior daily scans, grep-confirmed never previously
-  logged). https://arxiv.org/abs/2605.12344
+  logged); **corrected 2027-01 against v3** (2026-09-16, though the body's running head prints 8 Sep —
+  the two dates disagree); preregistration OSF cajg2. https://arxiv.org/abs/2605.12344
 - **Broady, Dunson & Barr, "Rethinking Automation Risk: AI Applicability and Occupational Outcomes,
   2019–24" — a sub-🟢 *methodological caution*, not a displacement anchor (added 2026-W31).** Federal
   Reserve Bank of Chicago Working Paper 2026-12 (2 Jul 2026; verified from the primary PDF,
