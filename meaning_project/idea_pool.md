@@ -93,9 +93,14 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   crowd-out mechanism named and its mediator measured — a stronger causal footing for the "companions deepen the deficit
   in those who adopt them" claim. (Still a panel not an RCT; ~63% attrition — narrows, doesn't close, reverse
   causality.)
-- 💡 🟢 **"What gets automated first is what felt most human."** Ranjit/CHI: the agency- and
-  happiness-producing tasks are disproportionately AI-exposed. Reframes the risk from "jobs vanish"
+- 💡 🟢/🟡 **"What gets automated first is what felt most human."** Ranjit/CHI: the agency- and
+  happiness-producing tasks are disproportionately AI-*exposed*. Reframes the risk from "jobs vanish"
   to "the meaningful parts go first" — remedy is task-allocation design, not just retraining.
+  (Corrected 2027-01: the ranking is a language model's scores for all 10,131 tasks, validated against
+  202 workers' and 197 developers' ratings rather than built from them — validation positive, six
+  of seven dimensions agreeing on human data alone, ICC 0.634 to 0.742. Only 7 of 34 dimensions
+  cleared both thresholds, and "exposed" is an AII index with no validation step, not observed
+  automation — so the step from "exposed" to "automated first" is the 🟡 half of the tag.)
 - 💡 🟡/🔴 **"The ungiven hours."** BCG: AI frees ~a day/week but 66% of workers get no framework
   for the freed time; the default is drift, not meaning. The real problem isn't automation, it's
   the absence of institutions for redirecting freed human capacity.
@@ -590,7 +595,7 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   more diverse, but hourly rate +1.5%**; **43/63 categories** shed ChatGPT-common activities, content-writing fastest;
   the provider's own line: *"ChatGPT use alone does not explain these changes"*) — **sharpens one existing idea and one
   methodology angle** rather than seeding a new one. (1) **"Commoditized competence"** (W26) gains a freelance-channel
-  *complication*: on the *same* Upwork market where Siddiq & Zhang found the human-capital premium eroding, the per-hour
+  *complication*: on the *same* Upwork market where Siddiq & Zhang found human capital losing predictive weight, the per-hour
   skill price is now essentially flat (+1.5%) *even as* the market grows the projects (bigger budgets/hours/bundling) —
   so the honest form is **"commoditised per hour, re-valued by scope/orchestration"** (value migrates to assembling
   bundled, multi-skill, AI-involved projects, not to selling a discrete craft by the hour), with content-writing the

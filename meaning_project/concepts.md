@@ -448,8 +448,9 @@ large (W42), Canadian flows read it as mostly cyclical with a coding exception. 
 update (phenomenon tighter; AI-causation more openly contested), held read-from-secondary (two outlets; primary PDF unread).
 No rewrite — a strengthening of the phenomenon and a sharpening of the "Was it ever AI?" caveat.
 **Freelance-channel commoditization complicated 2026-W46 (OpenAI × Upwork) — "rebundling, not replacement."** The
-concept's demand-side commoditization strand (Siddiq & Zhang, W26: AI-exposed Upwork categories reward price over
-skill/reputation, the human-capital premium eroding) gains a second primary datum on the *same* market, and it
+concept's demand-side commoditization strand (Siddiq & Zhang, W26, corrected 2027-01: in AI-exposed Upwork
+categories price gains predictive weight while all three human-capital groups lose it, and order volume itself
+fell about 7%) gains a second primary datum on the *same* market, and it
 complicates rather than confirms. OpenAI × Upwork's "Rebundling of Freelance Work in the AI Age" (Nov 10) finds
 AI-related freelance projects getting **bigger** — budgets **~52%** higher, **~41%** more hours, task briefs **~45%**
 more diverse (clients bundling AI work with production/integration skills) — while the adjusted **hourly rate barely
@@ -519,8 +520,14 @@ recurring **firm-level-vs-cohort valence split** (Ramp/Revelio family), unresolv
 and a fresh instance of the valence split, neither resolving the phenomenon's attribution.
 
 ## 🌰 Meaning-targeted automation
-Automation is not meaning-neutral within a job: the micro-tasks workers find most agentic and
-satisfying are disproportionately the ones being offloaded to AI (Ranjit et al., CHI 2026). So even
+Automation is not meaning-neutral within a job: the micro-tasks associated with agency and
+satisfaction are disproportionately the ones most *exposed* to AI (Ranjit et al., CHI 2026). Two
+precisions added 2027-01. The ranking comes from a language model's scores for all 10,131 tasks, with
+the 202 workers' and 197 developers' own ratings serving as validation rather than as its source —
+positive validation (six of seven dimensions agree on human data alone, ICC 0.634 to 0.742), but
+"workers find" overstated whose judgement produced the ranking. And exposure is not observed
+offloading: it is an AII index with no validation step of its own, on which only 7 of 34 dimensions
+cleared both of the paper's thresholds. So even
 where augmentation nominally "leads," the *good parts* can be the parts that go first. Reframes the
 risk from job loss to meaning loss, and points to task-allocation design as a 🔴 lever. (Seeded
 2026-W23.)
@@ -623,8 +630,8 @@ captured by firms — so the space where purpose, relationships, and recovery wo
 *contracts*. Crucially this lands even on workers who keep their jobs and even where AI nominally
 *augments* them, which forces a corollary: **augmentation is not automatically meaning-safe.** The same
 "augmenting" AI can extend hours (Jiang), reorganise away the satisfying tasks (Ranjit), and — from the
-demand side — **commoditize distinctiveness** (Siddiq & Zhang: AI-exposed markets reward price over
-skill/reputation, eroding the human-capital premium). So Lee et al.'s "keep humans in the augmentative
+demand side — **commoditize distinctiveness** (Siddiq & Zhang: in AI-exposed categories price gains
+predictive weight while all three human-capital groups lose it, and demand itself fell about 7%). So Lee et al.'s "keep humans in the augmentative
 loop" is necessary but not sufficient: augmentation preserves *task-level* ownership while hours,
 rent-capture, and commoditization can still hollow the job around it.
 **Autonomy path gains a named mediator 2026-W28 (thin).** The algorithmic-management/surveillance route

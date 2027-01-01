@@ -1188,12 +1188,23 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   catch. Revisit if the authors' promised causal (DiD) follow-up appears. VERIFIED 2026-W31 (primary
   PDF). https://doi.org/10.21033/wp-2026-12
 - **Ranjit et al., "Are We Automating the Joy Out of Work?"** — arXiv:2603.14963 (preprint; CHI 2026 venue not confirmed on the arXiv page, corrected 2026-11).
-  Survey of workers/developers rating 171 representative tasks, then LM-scaled to 10,131 O*NET
-  computer-assisted tasks. *Shows:* tasks workers associate with **agency and happiness are
-  disproportionately AI-exposed** relative to tasks they rate routine/low-meaning; plus a
-  worker↔developer mismatch on what AI should optimise. *Limits:* self-reported meaning ratings,
+  Survey design corrected 2027-01: 202 workers each faced all 171 representative tasks, but the
+  **197 developers rated 10 tasks each** (at least three developers per task) — the paper's own
+  Figure 1 says "202 workers and 197 developers rate 171 tasks", which contradicts its methods
+  section. Ratings were then LM-scaled to 10,131 O*NET computer-assisted tasks. *Shows:* tasks
+  associated with **agency and happiness are disproportionately AI-exposed** relative to ones rated
+  routine/low-meaning; plus a worker↔developer mismatch on what AI should optimise. Corrected
+  2027-01: the regression behind that result ran on the **language model's scores**, not on the
+  workers' own ratings ("We divided our 10,131 tasks (LM-annotated)"); the worker ratings served as
+  validation. That validation came out positive — re-run on human data alone, six of seven
+  dimensions agree, the exception being "requires novel ideas or creativity", and ICC rises from
+  0.634 (CI 0.602–0.664) to 0.742 (0.722–0.760). *Limits:* self-reported meaning ratings,
   LM-inferred scaling (not independent measurement), design-advocacy venue, no causal/longitudinal
-  arm. *Use:* the **task-selection** layer above Lee et al.'s individual mechanism — reframes the
+  arm; two more added 2027-01 — only **7 of 34 dimensions** cleared both thresholds (FDR p<0.05
+  and Δ≥0.1 scale points), and the β/SE/CI live only in Figure 3 and appendix table 20,
+  neither read, so this entry carries no effect sizes; and the introduction defines high exposure as
+  the 75th percentile of AII while the regression classes 3,179 of 5,528 computer tasks (about 57%)
+  as high-exposure, unexplained, with no validation step for the AII label itself. *Use:* the **task-selection** layer above Lee et al.'s individual mechanism — reframes the
   risk from "some jobs vanish" to "the parts of jobs that *produce* wellbeing are the parts being
   targeted." VERIFIED 2026-06. https://arxiv.org/abs/2603.14963
 - **Giuntella, Koenig & Stella, "AI and the wellbeing of workers"** — *Scientific Reports* 15:20087
@@ -1243,8 +1254,16 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   2026-W26; sub-🟢, flagged).** Two back-filled papers extend the competence story beyond the individual
   task level. (1) **Siddiq & Zhang, "Human Capital, AI, and Labor Commoditization"** (UCLA Anderson;
   arXiv:2606.21880, Jun 2026): DiD around ChatGPT on real Upwork data (text embeddings) finds that in
-  more AI-exposed categories the predictive importance of **human capital (skills, reputation) for demand
-  declines** while **price rises** — the skilled-human-capital premium erodes ("commoditization"). 🟡-
+  more AI-exposed categories **price gains predictive weight for demand** (+0.0111, SE 0.0010) while all
+  **three** human-capital groups lose it — self-presentation −0.0285, credentials −0.0238,
+  reputation −0.0294 (the ~7.8% in circulation is those three summed; no per-group SE or CI is
+  reported). Corrected 2027-01 on three counts: human capital is three groups, not the two named here
+  before; the client-side mechanism — work moving to cheaper freelancers — is **not significant**
+  in the baseline window (−0.0325, SE 0.0225) and only becomes so in 2025Q2–2026Q1, so "price
+  rises" names a weight shift rather than a demonstrated reallocation; and the heaviest row was missing
+  — order volume in high-exposure categories itself fell −0.0725 (SE 0.0117, about −7.0%),
+  later about −9.6%, so this is a market that shrank, not one that stayed big and went
+  price-shopping. 🟡-
   leaning (preprint; **online-freelance market**, not salaried; category-level exposure; authors' framing)
   — the **SDT-competence threat from the *demand* side**: AI can devalue distinctiveness independently of
   task substitution; pairs with PwC "raised floor" and Lee et al. The freelance channel may be an early,
@@ -1272,7 +1291,7 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
     ChatGPT-common activities *lose* share on Upwork, with **content-writing falling fastest**. OpenAI's own
     conclusion: **"ChatGPT use alone does not explain these changes in freelance demand"** / "does not point to a
     simple substitution story." *Use:* a **complication, not a confirmation**, of the Siddiq & Zhang commoditization
-    reading on the *same* Upwork market — the human-capital premium erodes at the *hourly* level (flat +1.5%) even as
+    reading on the *same* Upwork market — the skill price is flat at the *hourly* level (+1.5%) even as
     the market *grows the projects* (budgets/hours/bundling up), so "commoditised per hour, re-valued by
     scope/orchestration" and the SDT-competence arc shifting from "master a skill" to "orchestrate AI + production +
     integration" (the project's inference, not the report's claim). Also a methodology datum: **a conflicted provider
