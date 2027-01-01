@@ -89,7 +89,10 @@ has its most direct demand-side *test*: Julian Jacobs' cross-national survey (ar
 Denmark/India) puts the core trade-off *to respondents* — hold income constant via a guarantee, would you still work? — and
 finds a measured **Work Values Index** (≈⅓ intrinsic, ~¼ social/community, 17% status, ~¼ financial), that a **majority would
 leave** if salary were guaranteed **but ~1 in 5 would stay even at 120% of salary**, that the **intrinsically-motivated
-refuse a basic income at *any* substitution level**, and that income-substituted-but-role-less workers re-seek Jahoda's
+disproportionately refuse — but not at *any* price**: 23% of them would still not leave at 120% against 14% of the
+transactional (a 9.14-point gap, p<0.01), while among those who do accept the median reservation wage is 80% of
+current pay (corrected 2027-01; this entry used to say they "refuse a basic income at *any* substitution level"), and
+that income-substituted-but-role-less workers re-seek Jahoda's
 latent functions via **volunteering/work-like activity** — all spread **evenly across income and collar**. Jacobs' own
 conclusion is the concept in a sentence: a basic income "may be necessary" for an AI shock but "could ultimately fail to
 compensate workers" for the non-monetary benefits lost. So the decoupling's demand-side footing is now three-legged (Chueri's
@@ -541,12 +544,16 @@ authors read the association as a **marker of distress, not a cause** (the rever
 / lonely kids turn to AI). So the crowd-out's *causal* story still rests on Aalto/Folk & Dunn (prospective) and
 Li et al. (RCT); W38 adds who and where, not whether. Keep the marker-not-cause honesty visible when citing.
 **Longitudinal test of the mechanism, 2026-W39 (Zhang et al., arXiv 2609.07243).** The crowd-out (social-
-displacement) pathway — the coinage's *working causal story* — now has a **prospective** test: a two-wave
+displacement) pathway — the coinage's *working causal story* — now has a **two-wave panel** test: a
 Character.AI panel (~12mo, N=1,182→439; the same Stanford-led team as the *Nature* study) finds sustained companion
 engagement associated with **lower well-being**, and the links are **"mainly explained by lower in-person social
-interaction"** — the displacement mediator, measured over time rather than inferred. So the coinage's causal footing
-upgrades from cross-sectional + RCT to **cross-sectional + RCT + two prospective panels** (Folk & Dunn + this), with
-the *mechanism* (crowd-out via reduced human interaction) now longitudinally supported and the mediator identified.
+interaction"**. **Read the measurement before leaning on it: the mediator (time with people) and the outcome
+(well-being) are both wave-2 measures; only the predictor crosses waves.** So the displacement step is itself a
+same-wave association, not a prospective one, and the paper's limitations section does not flag this (corrected
+2027-01; this entry previously said the mediator was "measured over time rather than inferred" and counted the study
+as a second prospective panel). So the coinage's causal footing upgrades from cross-sectional + RCT to
+**cross-sectional + RCT + one prospective panel (Folk & Dunn) + this two-wave panel**, with the *mechanism*
+(crowd-out via reduced human interaction) named and its mediator measured, but its two links not separated in time.
 **This is a causal-*direction* upgrade, not causal proof:** a panel is not an RCT, and ~63% attrition + self-
 selection into Character.AI leave open that lower-well-being / lower-interaction users are the ones who *sustain*
 use — so it narrows, without closing, the reverse-causality gap Li et al.'s RCT still bridges. Keep that honesty

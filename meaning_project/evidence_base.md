@@ -1447,8 +1447,12 @@ in the labour section.)*
   strongly motivated by *non-monetary* aspects of work; the **Work Values Index** splits respondents ≈ **⅓ intrinsically
   motivated** ("for its own sake"), **~¼ socially/community motivated**, **17% status-motivated**, **~¼ financially
   motivated**; a **majority would leave** their role if salary were guaranteed as income, **but ~1 in 5 would stay even at
-  up to 120% of salary**; the **intrinsically-motivated disproportionately refuse a basic income at *any* substitution
-  level**; workers attached to work for non-monetary reasons who are income-substituted *but lose the role* are more likely
+  up to 120% of salary**; the **intrinsically-motivated disproportionately refuse a basic income, but not at *any*
+  level**: at 120% of salary 23% of them still would not leave against 14% of the transactional (a 9.14-point gap,
+  SE 1.27, z=7.00, p<0.01), while among the intrinsically-motivated who do accept, the median reservation wage is 80%
+  of current pay (70% for the transactional) — so most of them would leave at some price (corrected 2027-01; this line
+  used to read "at *any* substitution level", which holds only for that 23%); workers attached to work for
+  non-monetary reasons who are income-substituted *but lose the role* are more likely
   to pursue **volunteering or work-like activity**; and these non-monetary motivations are spread **roughly evenly across
   the income distribution and between white- and blue-collar workers**. Author's conclusion: a basic income "may be
   necessary to manage a future AI labour shock" yet "could ultimately fail to compensate workers" for the non-monetary

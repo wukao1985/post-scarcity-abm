@@ -84,11 +84,13 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   from an adult-and-student story into "the front line is the youngest." *Cross-sectional; authors say marker-not-
   cause — keep the reverse-causality honesty visible.*
   **Causal spine upgraded 2026-W39 (Zhang et al. longitudinal, arXiv 2609.07243).** A two-wave Character.AI panel
-  (~12mo, N=1,182→439; same Stanford-led team as the *Nature* study) confirms the crowd-out **prospectively** and
-  names the mediator: sustained companion use → lower well-being, **mainly explained by lower in-person interaction**
-  — the social-displacement pathway measured over time, not just inferred. So the piece's spine is now
-  cross-sectional + RCT + *two* prospective panels (Folk & Dunn + this), with the crowd-out mechanism *longitudinally*
-  supported and the mediator identified — a materially stronger causal footing for the "companions deepen the deficit
+  (~12mo, N=1,182→439; same Stanford-led team as the *Nature* study) names the mediator: sustained companion use →
+  lower well-being, **mainly explained by lower in-person interaction**
+  — **but the mediator and the outcome are both wave-2 measures; only the predictor crosses waves**, so the
+  social-displacement step is a same-wave association, not a prospective one (corrected 2027-01; this entry used to
+  say it confirmed the crowd-out "prospectively" and that the pathway was "measured over time"). So the piece's
+  spine is now cross-sectional + RCT + *one* prospective panel (Folk & Dunn) + this two-wave panel, with the
+  crowd-out mechanism named and its mediator measured — a stronger causal footing for the "companions deepen the deficit
   in those who adopt them" claim. (Still a panel not an RCT; ~63% attrition — narrows, doesn't close, reverse
   causality.)
 - 💡 🟢 **"What gets automated first is what felt most human."** Ranjit/CHI: the agency- and
@@ -408,8 +410,10 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   (1) **Chandar & Klein Teeselink** (Stanford DEL, 41 countries, Sep 20) gives **"The edges fray first"** (W29) its
   first *causal, international* leg and a sharper honest sub-thesis — **"senior expansion, not junior destruction"**
   (junior share −1.9pp, but senior +6.7% and junior −2.5% n.s., inside firms growing +3.3%); (2) **Zhang et al.
-  longitudinal** (arXiv 2609.07243, Sep 7) gives **"The relatedness trap"** (W23) a *prospective* confirmation of the
-  crowd-out mechanism (social-displacement pathway, mediator = lower in-person interaction). Both are updated above.
+  longitudinal** (arXiv 2609.07243, Sep 7) gives **"The relatedness trap"** (W23) a **two-wave** confirmation of the
+  crowd-out mechanism's shape (social-displacement pathway, mediator = lower in-person interaction) — though the
+  mediator and the outcome are both wave-2 measures, so the displacement step is not itself prospective (corrected
+  2027-01). Both are updated above.
   A **process correction** also worth carrying: the shutdown-delay risk W37/W38 flagged for the Sep jobs report was
   **already moot** (a CR passed Sep 1–2, funding through Dec 11) — a small lesson for the methodology pieces on
   checking whether a flagged risk is still live before carrying it forward.
@@ -516,8 +520,11 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
 - 💡 🟡/🔴 **"The ones who wouldn't take the money."** Julian Jacobs' cross-national survey ("What is Work For?",
   arXiv:2610.39375, Oct 29; n=8,234; UK/US/Denmark/India) is the first to put the economic–meaning decoupling's core
   trade-off *to respondents*: hold income constant via a guarantee, would you still work? A **majority** say they would
-  leave — but **~1 in 5 would keep working even at 120% of salary**, the **intrinsically-motivated refuse a basic income at
-  *any* substitution level**, and income-substituted-but-role-less workers go seek **volunteering / work-like activity** —
+  leave — but **~1 in 5 would keep working even at 120% of salary**, the **intrinsically-motivated disproportionately
+  refuse — though not at *any* price**: 23% of them still would not leave at 120% against 14% of the transactional,
+  while among those who do accept the median reservation wage is 80% of current pay (corrected 2027-01; this entry
+  used to say they "refuse a basic income at *any* substitution level"), and income-substituted-but-role-less workers
+  go seek **volunteering / work-like activity** —
   with these non-monetary motivations spread **evenly across income and collar**. The piece is the sharpest demand-side
   illustration yet that **income substitution ≠ meaning substitution** (Jacobs' own line: a UBI "may be necessary" but
   "could ultimately fail to compensate" for the non-monetary benefits of work) — and a concrete, survey-grade companion to
