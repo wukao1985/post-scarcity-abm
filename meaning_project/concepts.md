@@ -519,7 +519,7 @@ contact count)**, that predicts cognitive impairment and shorter life. This pins
 crowd-out bites: AI companions cut *isolation* without touching *loneliness*, and loneliness is the
 limb with the health cost. The clean one-line form: **AI companions target the wrong variable.**
 (Note the recurring **"vital sign"** framing — Yoneda urges screening loneliness as one; the project
-already calls purpose a vital sign (Emile) — so both limbs of the meaning case now read, from outside
+already calls purpose a vital sign (O'Súilleabháin et al.) — so both limbs of the meaning case now read, from outside
 researchers, as measurable health variables, not soft concerns.)
 **Fourth method + conditionality, 2026-W34:** Zhang et al. (*Nature Human Behaviour*; survey of 1,131
 Character.AI users + 237 donating coded chat transcripts) adds a method the prior three lacked (coded

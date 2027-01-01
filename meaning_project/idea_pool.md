@@ -42,7 +42,7 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
 
 ## Tier 2 — added 2026-W22
 
-- 💡 🟢 **"Purpose is a vital sign."** The Emile (2026, HRS) mortality-mediation finding makes the
+- 💡 🟢 **"Purpose is a vital sign."** The O'Súilleabháin et al. (2026, HRS) mortality-mediation finding makes the
   case that framing meaning-loss as a soft cultural issue is miscalibrated: purpose erosion is
   measurable and, at population scale, lethal — it mediates ~88% of the loneliness→mortality link.
   Reframes the whole project's stakes from "nice to have" to "health variable." Caveat the
@@ -69,7 +69,7 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   the author's brand; pairs with the three-layer framework piece.*
 - 💡 🟢/🔴 **"The relatedness trap."** AI companions, sold as a loneliness cure, may worsen it by
   raising the perceived cost of human-relationship effort (Aalto/CHI crowd-out + empathy-preference
-  + Emile/OECD mortality). Design reversal: companions as *bridges* to human connection, not
+  + O'Súilleabháin et al./OECD mortality). Design reversal: companions as *bridges* to human connection, not
   endpoints. A rare piece with both a strong 🟢 spine and a concrete 🔴 design lever.
   **Sharpened 2026-W34 (Zhang et al., *Nature Human Behaviour*):** the harm is **conditional, not
   universal** — it concentrates in users with **small offline networks** who come **for companionship**
