@@ -327,9 +327,18 @@ competence-building developmental arc rather than eliminating the job. Useful fr
 is conflicted (PwC sells AI advisory) and clashes with the NY Fed postings null; phenomenon-real /
 attribution-contested read unchanged.
 **Demand-side + cohort added 2026-W26.** Two extensions, both sub-🟢 (preprint / prospective). *Demand
-side:* Siddiq & Zhang (Upwork) find AI-exposed markets reward **price over skill/reputation** — the
-human-capital premium erodes ("commoditization"). So the raised rung has a market-pricing companion: even
-on the rung, distinctiveness is worth less. *Who it hits hardest:* Manning & Aguirre locate a
+side:* Siddiq & Zhang (Upwork) find that in AI-exposed categories **price gains predictive weight**
+(+0.0111, SE 0.0010) while all three human-capital groups lose it — self-presentation −0.0285,
+credentials −0.0238, reputation −0.0294 (the ~7.8% in circulation is those three summed; no per-group
+SE or CI is reported anywhere). Two corrections to how this was filed (2027-01). The client-side
+mechanism — work shifting to cheaper freelancers — is **not significant** in the baseline window
+(−0.0325, SE 0.0225), only in the 2025Q2–2026Q1 one, so "markets reward price over skill" names the
+weight shift, not a demonstrated reallocation. And the heaviest row was left out: order volume in
+high-exposure categories itself fell −0.0725 (SE 0.0117, about −7.0%), later about −9.6% — so this is
+not a market that stayed big and went price-shopping, it shrank. The raised rung still has a
+market-pricing companion, but "even on the rung, distinctiveness is worth less" now carries the softer
+reading: distinctiveness predicts hiring less well, in a market with roughly 7% less work in it.
+*Who it hits hardest:* Manning & Aguirre locate a
 **"double-jeopardy" cohort** — ~6.1M (4.2%) clerical/admin workers both highly exposed *and* low adaptive
 capacity. This is **distinct from the young-graduate thread** (older, more marginal, weakest capacity to
 substitute Jahoda's latent functions) — and the likeliest place the *meaning* cost concentrates, vs the
@@ -353,15 +362,32 @@ dedicated instruments — young and old are well-measured; the middle is under-m
 middle" is a hypothesis to test, not a settled finding. CRR also corrects the *voluntary-retirement*
 framing: it's displacement, not opt-out, and the involuntary channel is the one carrying the
 cognitive/mortality cost (Kouchekinia, men 51–64).
-**⚠️ Attribution caveat updated 2026-W33 — the remote-work confound was tested directly, and the signal
-survived.** The Stanford/ADP "Canaries in the Coal Mine?" Aug-2026 revision (data through Jun-2026) widened
-the 22–25 AI-exposed employment gap from ~16% to **~19%** and reported it **"remains when we control for …
-remote work"** — the first direct author-level response to the W23 confound (NY Fed: remote work explains
-~⅔ of the young-grad rise), engaging rather than sidestepping it. Update the read from "attribution open"
-to **"contested but the AI reading strengthened: the confound was tested directly and the signal survived
-*and* widened."** Not yet closed — no magnitude/coefficient for the remote-work-controlled specification
-could be verified (read from the press/publication summary, not the primary regression); recovering that
-coefficient is the outstanding primary-PDF task before calling the dispute settled.
+**⚠️ Attribution caveat updated 2026-W33, corrected 2027-01 — the remote-work confound was tested
+directly, but the signal does not survive every control in the same table.** The Stanford/ADP "Canaries
+in the Coal Mine?" Aug-2026 revision (data through Jun-2026) reported the 22–25 AI-exposed employment
+gap and said it **"remains when we control for … remote work"** — the first direct author-level
+response to the W23 confound (NY Fed: remote work explains ~⅔ of the young-grad rise), engaging rather
+than sidestepping it. Three things this entry had wrong, all fixed against the primary PDF.
+**(1) The figures are not one gap widening.** ~16% was the Sep-2025 version's regression headline and
+~19% is the current version's descriptive "failed to keep up" measure; on that same descriptive measure
+the readings are 15% on the Jul-2025 data cut and 19% on the Jun-2026 cut, and the 13% still in
+circulation comes from the firm-fixed-effects specification, which footnote 10 itself calls "more
+sensitive than the raw descriptive results". So most of the apparent widening is a change of measure
+and data cut, not deterioration.
+**(2) Remote work is not the only control in that table.** Table 1 (22–25, most- vs least-exposed
+quintiles): −0.179 (SE 0.036) with no controls, −0.152 with remote work, but −0.091 (SE 0.053, only
+p<0.1) once occupation college-share is added and −0.080 (SE 0.057, not significant) with all three;
+the 2021 balanced sample is starker still (−0.059 and −0.051, both n.s.). The authors leave the reading
+open — college-share "may reflect either an alternative explanation or the very channel through which
+AI operates".
+**(3) The outstanding primary-PDF task recorded here was completed in 12-08 and this entry never
+caught up.** The coefficients above are read verbatim from the PDF, not from a press summary.
+So the read stays **"contested"**: the confound was tested directly and the gap held against remote
+work alone, but not once education entered. Also unrecorded here, and material to the concept: the
+substitute/augment split is measured with the Anthropic Economic Index — one vendor's consumer usage
+mapped to O*NET tasks, not firm deployment (footnote 12) — and the complement half of the headline
+carries its own qualifier, "especially for experienced workers", which moves that reassurance off the
+young cohort this concept is about.
 **Internationalised 2026-W35 — the shape now replicates outside the US.** The Bank of Korea Issue Note
 (18 Aug 2026) gives the "edges vs middle" reading its **first non-US institutional replication**: over
 2022–2026, **94%** of a 285K youth (15–29) employment loss fell in high-AI-exposure sectors while workers

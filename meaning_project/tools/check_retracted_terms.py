@@ -40,7 +40,14 @@ RETRACTED = [
 ]
 
 # 一行里有这些字样，就是在记录"曾经写错"，不算复活
-EXEMPT = re.compile(r"原写|更正|勘误|不能再写成|原先写|曾写成|已撤回|记错|上一版|改掉|退掉")
+EXEMPT = re.compile(
+    r"原写|更正|勘误|不能再写成|原先写|曾写成|已撤回|记错|上一版|改掉|退掉"
+    # 活文件是英文的，所以豁免词也得有英文的一套（2027-01-01 补；只写中文的那一版
+    # 会把 concepts、idea_pool 里用英文写的更正说明当成复活，自己误报）
+    r"|correct|errat|retract|earlier wording|previous wording|former wording"
+    r"|earlier version|no longer|superseded|was removed",
+    re.IGNORECASE,
+)
 
 SKIP_FILES = ("evidence_base_ERRATA", "CITATION_AUDIT")
 

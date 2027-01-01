@@ -190,10 +190,16 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   reassurance.** Aggregate employment stability ≠ meaning stability, because the tasks reorganised away
   may be the competence- and autonomy-bearing ones. Recasts the economic–meaning decoupling as the
   project's *opening*, not a complication.
-- 💡 🟢/🟡 **"Commoditized competence."** Siddiq & Zhang (Upwork DiD): in AI-exposed categories, demand
-  rewards *price* over *skill/reputation* — the human-capital premium erodes. The SDT-competence route to
-  meaning is blocked from *both* ends: AI does the tasks that built mastery, *and* the market stops paying
-  for distinctiveness. (Hold the preprint / freelance-market caveats honestly.)
+- 💡 🟢/🟡 **"Commoditized competence."** Siddiq & Zhang (Upwork DiD): in AI-exposed categories price
+  gains predictive weight (+0.0111, SE 0.0010) while all three human-capital groups lose it —
+  self-presentation −0.0285, credentials −0.0238, reputation −0.0294 (the ~7.8% in circulation is those
+  three summed). The SDT-competence route to meaning is blocked from *both* ends: AI does the tasks that
+  built mastery, *and* distinctiveness predicts hiring less well. (Corrected 2027-01: the client-side
+  mechanism — work moving to cheaper freelancers — is not significant in the baseline window (−0.0325,
+  SE 0.0225), only in the 2025Q2–2026Q1 one, so "the market stops paying for distinctiveness" overstates
+  it; and demand itself fell, order volume in high-exposure categories −0.0725, SE 0.0117, about −7.0%,
+  later about −9.6% — so this is a market that shrank, not one that stayed big and went price-shopping.
+  Hold the preprint / freelance-market caveats honestly.)
 - 💡 🟡 **"The expectations gap."** Yotzov et al.: employers forecast −0.7% own-firm employment over three
   years while their own workers forecast +0.5% — a ~1.2pp gap. Workers haven't priced in the risk
   employers already see. A piece on *psychological preparedness* — displacement may arrive to people who
