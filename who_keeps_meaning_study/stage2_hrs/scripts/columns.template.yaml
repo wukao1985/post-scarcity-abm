@@ -1,0 +1,98 @@
+# HRS Stage-2 栏位映射 —— 冻结前由 Kao 对着官方 codebook 填。
+#
+# 为什么是一份映射而不是写死的变量名：预注册里"题项名、取值和波次待拿到 codebook
+# 后逐一核对"那句还没销掉。这个环境联系不了 HRS，所以**脚本里一个 RAND 变量名都不
+# 臆造**；填完这份映射，脚本才跑得起来，缺哪项它会点名报出来。
+#
+# 填法：把右边换成 codebook 里的真实列名。留空的项脚本会当成"没映射"而停下。
+# 改过之后连同 DEVIATIONS.md 一起提交，冻结标签记下这份文件的 SHA-256。
+
+# ---- 文件 ----
+files:
+  rand: ""            # RAND HRS Longitudinal File 的文件名（.dta/.sav/.csv 都行）
+  leave_behind: ""    # leave-behind 心理社会数据的文件名；若每波一个文件，见 per_wave
+
+  per_wave: false     # leave-behind 若是每波一个文件，设 true 并在 waves 里逐波给路径
+
+# ---- 波次 ----
+# 只取 2006 年起（预注册：leave-behind 量表较稳定的时期）。
+# A 组 2006/2010/2014/2018/2022，B 组 2008/2012/2016/2020；同一人约每 4 年答一次。
+waves: [2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022]
+covid_waves: [2020, 2022]        # 预注册：分开报告，不并入主估计
+era_break: 2016                  # 2016 年起自填问卷资格和回收率变了，分段报告
+
+# ---- 标识 ----
+ids:
+  person: ""          # 个人唯一标识（RAND 里通常由 HHID 与 PN 拼成，按 codebook 填）
+  household: ""       # 家户标识，聚类用
+
+# ---- 结局与中介：量表题 ----
+# Ryff 生活目标 7 题版，1–6 分。哪几题反向**待 codebook**，填进 pil_reverse。
+# 计分：反向题翻转后取均值；主分析要求 7 题里至少答 4 题（随 HRS 规程），
+# 敏感性分析要求至少 5 题（Shiba et al. 2022 的做法）。
+scales:
+  pil:
+    items: {}         # {2006: [col1, ..., col7], 2008: [...], ...}
+    reverse: []       # 反向题在 items 列表里的位置（0 起），待 codebook
+    min_answered: 4
+    min_answered_sensitivity: 5
+    range: [1, 6]
+  mastery:            # 个人掌控感 5 题（Q22a–e），无反向题
+    items: {}
+    reverse: []
+    min_answered: 2   # 指南：缺失超过三题记缺失 -> 5 题里至少答 2 题
+    range: [1, 6]
+  constraints:        # 感知约束 5 题（Q21a–e），无反向题
+    items: {}
+    reverse: []
+    min_answered: 2
+    range: [1, 6]
+  life_satisfaction:
+    items: {}
+    reverse: []
+    min_answered: 1
+    range: []         # 量程按 codebook 填
+
+# ---- 结局：核心问卷 ----
+cesd: {}              # {2006: col, ...} CES-D 总分（抑郁症状）
+
+# ---- 暴露 ----
+exposure:
+  employment_status: {}   # {2006: col, ...} 就业状态
+  # 就业状态的取值编码，按 codebook 填。脚本只认这四类，其余算"其他"。
+  employment_codes:
+    working: []           # 全职或兼职在职
+    laid_off: []          # 暂时下岗
+    unemployed: []        # 失业找工作
+    disabled: []          # 因伤病不能工作
+    retired: []
+  retire_volition: {}     # {2006: col, ...} "想退 / 被迫 / 一部分"那道题
+  retire_volition_codes:
+    wanted: []
+    forced: []
+    partly: []
+  retire_reason_health: {}   # 退休原因含健康的题（用于把 HEALTH 单列）
+  planned_retire_age: {}     # t0 自报的计划退休年龄（INV-wide 用）
+  actual_retire_age: {}      # 实际退休年龄；没有就留空，脚本改用年龄差推
+
+# ---- 协变量（t0 测）----
+covariates:
+  age: {}
+  sex: {}
+  race_ethnicity: {}
+  education: {}
+  self_rated_health: {}
+  chronic_count: {}
+  wealth: {}            # 脚本自己切五分位
+  married: {}           # 已婚或同居
+  volunteer_hours: {}   # 核心问卷的志愿时长题（H4 首选）
+  volunteer_freq: {}    # 自填问卷的志愿频率（H4 退而求其次）
+  friends_inperson: {}  # 与朋友当面见面频率（H5）
+  religious_attend: {}  # 宗教参与（探索性）
+  lb_weight: {}         # leave-behind 权重（稳健性用）
+
+# ---- 取样 ----
+sample:
+  t0_age_min: 50
+  t0_age_max: 66
+  gap_years: 4          # 同一人相邻两次 leave-behind
