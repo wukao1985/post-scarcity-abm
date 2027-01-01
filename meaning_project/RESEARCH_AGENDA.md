@@ -64,8 +64,9 @@
 ## 5. 要 Kao 判断或 unblock 的
 
 1. **对外发表**：要不要发、发哪（Medium / 公众号「第二纸笔」/ 其他），用谁的名义。
-2. **需注册的数据**：HRS（免费注册）能把第二篇从"一题代理"升级到"真正的生活目标量表"。预注册草案已写好（`../who_keeps_meaning_study/stage2_hrs/PREREGISTRATION_DRAFT.md`，含"掌控感"中介检验），拿到 codebook 后核对题项即可冻结。要的话需他本人注册、
-   下载后放进项目文件夹或私有仓库。本环境出网只通 GitHub 和 pypi。
+2. **需注册的数据**：HRS（免费注册）能把第二篇从"一题代理"升级到"真正的生活目标量表"。预注册草案已写好（`../who_keeps_meaning_study/stage2_hrs/PREREGISTRATION_DRAFT.md`，含"掌控感"中介检验），拿到 codebook 后核对题项即可冻结。要的话需他本人注册下载。**数据只留在他本人机器上**（2027-01-01 收紧，依协议
+   "not to transfer … to any third party other than staff or students"）：不进项目文件夹、不进仓库，
+   脚本推仓库、他本机跑、只回传汇总结果。本环境出网只通 GitHub 和 pypi。
 3. **每日日报定时任务**：频道去建。
 
 ## 6. 节奏

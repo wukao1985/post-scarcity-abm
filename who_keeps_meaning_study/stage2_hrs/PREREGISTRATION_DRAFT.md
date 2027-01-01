@@ -47,8 +47,12 @@ HRS（美国 50 岁以上，两年一波）的心理社会自填问卷（Psychos
 
 ## 数据与样本（计划）
 
-- 数据：RAND HRS Longitudinal File（就业、人口、健康）+ 各波 leave-behind 心理社会数据。由 Kao 本人注册下载，
-  放进项目文件夹或私有仓库；本环境不联系 HRS。
+- 数据：RAND HRS Longitudinal File（就业、人口、健康）+ 各波 leave-behind 心理社会数据。由 Kao 本人注册下载。
+  **数据只留在他本人的机器上**（2027-01-01 收紧）：协议写 "Not to transfer HRS Public Release data to any
+  third party other than staff or students"，而云端工作目录和仓库都不是他的机器，也不是他的 staff/students，
+  所以数据既不进项目文件夹、也不进仓库（`post-scarcity-abm` 还是公开仓库）。做法改成：分析脚本推到仓库，
+  他在本机跑，只把汇总结果发回来。另记协议两条：HRS 要求时须证明已销毁下载的数据文件及其派生文件；
+  发表要带指定引文并寄一份研究产品给 HRS。本环境不联系 HRS。
 - 观测单位：同一人相邻两次 leave-behind（t0 → t0+4 年）。t0 在职（全职或兼职），t0 年龄 50–66。
 - 只取 2006 年起的波次（leave-behind 量表较稳定的时期）；COVID 前后分开报告。
 
