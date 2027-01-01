@@ -911,7 +911,7 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   stakes argument stands (persistence, structural risk, funding cuts), but no longer as an unbroken
   upward trend. VERIFIED 2026-06 (NCHS provenance via TFAH).
   https://www.tfah.org/report-details/pain-in-the-nation-2026-report/
-- **Involuntary job loss causally accelerates cognitive decline.** Kouchekinia, Neumark & Bruckner,
+- **Lower area-level employment predicts faster cognitive decline (Bartik IV, not individual job loss).** Kouchekinia, Neumark & Bruckner,
   NBER WP 35117 (Apr 2026, rev. May). Bartik-IV using local labour-demand shocks; HRS. *Shows:*
   lower *area-level* employment (Bartik IV, not individual job loss) predicts faster cognitive decline —
   a 10-pp employment drop ≈ −0.19 SD — larger in **men 51–64**, no clear effect at 65+, via the *employment* channel (not income
