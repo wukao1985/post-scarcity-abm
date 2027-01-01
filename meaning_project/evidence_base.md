@@ -332,6 +332,137 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   2026-W44 (two independent secondary outlets, consistent figures; primary *Economic and Social Reports* PDF pending).
   https://thehub.ca/2026/10/28/young-canadians-hiring-rate-falls-to-3-3-percent-even-in-jobs-ai-barely-touches/ ·
   https://www.hcamag.com/ca/news/general/employers-blaming-ai-for-weak-youth-hiring-may-be-off-target/595486
+- **Ahn & Carollo, "Artificial Intelligence and Labor Market Reallocation" — the first institutional labour source in this
+  base reading *toward* an AI-specific effect, and the exposure-vs-adoption lesson it carries (added 2026-W47).** Hie Joo
+  Ahn & Nicholas A. Carollo (Federal Reserve — Board of Governors / Technology & Growth Center research page), **posted
+  Nov 17, 2026**; an earlier version circulated as an NBER conference paper dated **Jul 16, 2026** (f245251). 🟢 **with
+  caveats** (Fed economists; **CPS + JOLTS** worker-flow data combined with an **OpenAI AI-exposure** measure and a
+  **Lightcast AI-*adoption*** measure; builds labour-force stocks, worker flows, market tightness, and individual-level
+  "hirability"/"separability" indices; natural rate recovered from trend components of unemployment inflows/outflows plus a
+  structural model — a strong design; **but** causal language is interpretive ("the patterns *suggest*…"), the natural-rate
+  figure comes "with considerable uncertainty," adoption is inferred from Lightcast postings, US-only, and this is
+  **read from the research landing page — primary / NBER conference PDF unparsed**, on the backlog). *Shows:* since LLMs
+  arrived, workers high on **both** AI exposure **and** adoption saw **larger declines in job-finding and job-switching
+  rates** than others; their **within-job activity switching rose** noticeably; AI's **positive effects on nominal wage
+  growth and hours worked weakened markedly** post-LLM; **dispersion in job-finding prospects rose markedly since 2023,
+  "largely driven by AI factors";** and the **natural rate of unemployment is estimated to have risen ~0.2pp** since LLMs
+  (with the stated uncertainty). Author mechanism: **within-firm task reorganisation + a reconfiguration of labour inputs,
+  alongside weaker demand for the most AI-exposed** — i.e. *reallocation*, not an aggregate collapse. *Use:* the
+  **first institutional reading *toward* AI** in the base, deliberately paired against the exposure-based hedges (StatCan
+  W44 "cooling, not AI shock"; BOK W35 "amplifier, not culprit"; the NY Fed postings null; our own contract-buffer null).
+  **The load-bearing point is methodological, and it sharpens the "Was it ever AI?" thread into its most falsifiable form:**
+  Ahn & Carollo condition on *observed adoption* (Lightcast) — the deployment-not-capability move that also let Massenkoff &
+  McCrory see a hiring-flow signal — whereas the sources reading *against* AI use *exposure-only* constructs. So the
+  attribution answer is **method-relative**: exposure-only → "broad cooling, not AI"; adoption-conditioned → "AI
+  reallocation." Both can be honestly true; the disagreement *is* the finding. The within-firm task-reorganisation mechanism
+  also **coheres with, rather than breaks, the macro-null** (reallocation under a calm surface is exactly where the
+  decoupling always said the action would be). *Limits (state honestly):* interpretive causation, not clean identification;
+  natural-rate estimate explicitly uncertain; adoption a postings proxy; US-only; read-from-landing-page; and a reallocation
+  story is compatible with a calm aggregate, so this is **not** a refutation of the null — the aggregate test is the Nov
+  jobs print (due **Dec 4, 2026**). Follow-up: parse the primary / NBER PDF for flow-decline magnitudes, the
+  hirability/separability construction, the natural-rate CI, and the adoption-measure first stage before any citation.
+  VERIFIED 2026-W47 (Fed research landing page; primary PDF pending). https://www.frbsf.org/?p=456937
+- **Burning Glass Institute × RAISE US, "Fewer Rungs, New Bridges" — a US industry-level experience-creep datum with an
+  employment-level augmentation/automation split and a constructive escapability "bridges" map; 🟡, BELOW the anchor bar
+  (added 2026-W48).** The Burning Glass Institute (labour-analytics research org; President Matt Sigelman quoted) with
+  **RAISE US** (an AI-workforce *advocacy* nonprofit — conflict flag); report PDF labelled **November 2026**, released
+  **Nov 23, 2026** (NPR coverage same day: "AI is making it hard for young people to find work, report says"). 🟡 **with
+  caveats — a think-tank + advocacy-partner, descriptive/correlational, non-peer-reviewed labour-analytics report, NOT a
+  measured meaning outcome and NOT a causal result; explicitly NOT a 🟢 anchor** (industry/occupation job-postings +
+  employment data; AI "adoption" inferred at the *industry* level, not measured individual deployment; the primary page's
+  only causal qualifier is "While AI is not the only factor," and secondary coverage notes the trend predates ChatGPT with
+  interest rates + pandemic-hiring unwinding as co-contributors; **read from the RAISE US primary news page + four
+  secondaries (NPR, Community College Daily, Kandiq, Quasa) — full report PDF unparsed, on the backlog**). *Shows:*
+  **~1.5 million fewer white-collar jobs** than the pre-pandemic employment trend implies (white-collar industries ~31.9M
+  jobs as of Aug 2026 per secondary); in the **highest-AI-adoption industries the share of job postings open to beginners
+  has fallen 3–8% below its long-term average**; finance, insurance, information and professional-&-business services are
+  **"laying off workers at roughly normal rates but hiring significantly fewer"** (an *inflow* story — the weakness is in
+  hiring, not separations, **replicating StatCan's W44 Canadian flows finding in US industry data**); among the **most
+  AI-exposed third of occupations, employment grew +1.4M in roles where AI mainly *augments* work and fell −820K in roles
+  where AI is more likely to *automate* tasks** (2023→2025) — the base's clearest **employment-level augmentation/
+  automation split**; **workers without a bachelor's degree hold 80% of jobs in automation-leaning occupations**, and
+  **>4 in 5 career pathways out of no-degree jobs lead into occupations that typically require a degree** (the non-degree
+  cohort "at greatest risk," cohering with the Manning & Aguirre double-jeopardy cohort). *Constructive half ("bridges"):*
+  the report analyses **2,741 established career transitions** and argues **AI could help newcomers close ~31% of the
+  skills gap** to a more advanced role (worked example: bank teller → accounting, ~40% pay increase) — the
+  **design-optimistic mirror of the BPC "Trapped Workers" escapability lens**: the escape routes are mappable and
+  AI-bridgeable, not necessarily closing. *(Secondary-figure discrepancy, logged honestly: an early Community College
+  Daily / Quasa summary reported "98 established moves" and a "35% raise"; the RAISE primary page gives "2,741 …
+  transitions," "~31% of the skills gap," and the "~40%" bank-teller example — primary figures used here; the full PDF is
+  the arbiter.)* *Use:* a **fifth national-scale leg** on the entry-rung weakness (after Stanford/ADP + US Census, BOK,
+  StatCan), useful mainly for **two new angles** — the employment-level aug/auto split (the economic limb of the
+  dual-breakpoint concept at headcount scale) and the constructive escapability map (the new-jobs-precondition made
+  two-sided) — but held 🟡 **below the anchor bar**: a think-tank + advocacy report, descriptive, attribution-hedged,
+  read-from-secondary, full PDF unparsed. Pairs with the StatCan inflow reading and the PwC/Ramp firm-level texture, not
+  with the agency/Fed anchors. *Limits:* descriptive, not causal; industry-level adoption, not deployment; advocacy
+  partner's interest points toward the optimistic "bridges" numbers (the least-scrutinised claim); figure discrepancy
+  pending. Follow-up: parse the full PDF for the aug/auto-split methodology, the 1.5M-gap and bridges constructions, and
+  the exact skills-gap/pay figures before any citation. VERIFIED 2026-W48 (RAISE US primary news page + four secondaries,
+  consistent cores; full report PDF pending).
+  https://www.raiseus.ai/news/new-report-white-collar-industries-are-1-5-million-jobs-short-of-trend ·
+  https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says
+- **OECD, "The Employment Impact of AI" — the largest multi-country *employer + worker* survey yet: AI-driven layoffs
+  remain rare (~1% of adopters), with the career ladder under pressure where AI did cut; 🟡, BELOW the 🟢 bar (added
+  2026-W49).** OECD (Directorate for Employment, Labour and Social Affairs), "The Employment Impact of AI" (2d7de510-en),
+  released **Dec 1, 2026** (date + figures read across the OECD summary pages + four secondaries — the OECD publication
+  page returned **HTTP 403** this session, as the W47 OECD "work organisation" paper did; full report PDF on the backlog).
+  🟡 **with caveats — a large official employer/worker *survey*, correlational self-report, not peer-reviewed, NOT a
+  measured meaning outcome, read-from-secondary; explicitly NOT a 🟢 anchor** (reported base: **8,000+ employers and
+  22,000+ workers across ~13–14 OECD countries**, with comparable data from Japan; a sources discrepancy on the country
+  count, 13 vs 14, logged). *Shows:* **AI-driven layoffs remain limited** — among AI-adopting employers, **11% report
+  reducing headcount** over the past year and **only 9% of those** say AI was a *major* factor (the OECD's own framing:
+  only **~1.7% of AI-adopting firms** report an AI-related reduction that hit early-career staff harder; one secondary
+  rounds this to "AI behind cuts at ~1 in 100 adopting employers"); AI adopters are **~3× more likely to report headcount
+  *growth* (39%) than reduction (11%)**; **where AI did play a role in cuts, 47% of those employers say early-career staff
+  were impacted more than advanced-career, vs 9% the reverse** (the "career ladder under pressure" finding); and the OECD
+  **hedges attribution explicitly** — **AI is one of several forces**, and **youth unemployment has been worsening for at
+  least a decade** in some countries. *Use:* lands on **two** threads. **(1) Macro-null / "Was it ever AI?":** the
+  **demand/employer-side confirmation** of the aggregate reading — the largest cross-national employer survey yet, saying
+  AI layoffs are ~1-in-100 and that adopters are mostly *growing* — an employer-expectations leg alongside Yotzov
+  ("nine-in-ten executives see no impact") and the **honest-hedge roster** (StatCan "cooling, not AI shock"; BOK
+  "amplifier, not culprit"; OpenAI/Upwork "ChatGPT use alone does not explain these changes"): an *official* body hedging
+  its own attribution. **(2) Experience-creep:** the early-career-harder-hit cut (47% vs 9%) is a **sixth cross-national
+  leg** on the entry-rung thread (after Stanford/ADP + US Census, BOK, StatCan, Burning Glass), in **employer-survey
+  form** — consistent in direction with the whole cluster, arriving with the OECD's own "predates AI / one of several
+  forces" hedge, i.e. *phenomenon-corroborated, attribution-contested*, the cluster's established shape. *Limits (state
+  honestly):* 🟡 not 🟢 — employer self-report (the mirror of the Challenger self-attribution problem the project holds
+  below the bar, though here the direction is *conservative*: most firms decline to credit AI); correlational, not causal;
+  read-from-secondary with the primary 403'd; *stated* headcount effects, not a measured meaning/wellbeing outcome;
+  country-count discrepancy pending. Follow-up: parse the full PDF for the exact country count, the early-career
+  methodology, and any **job-quality / autonomy / intensity** findings (which would matter more to the meaning axis than
+  the headcount headline). VERIFIED 2026-W49 (OECD summary pages + four secondaries, consistent cores; full report PDF
+  pending; primary publication page 403'd).
+  https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html
+- **Ramani & Zhang, "Adversarial Hiring" — a *non-automation* AI mechanism for the entry-level slowdown (AI degrades the
+  hiring market's application signal); 🟡, BELOW the anchor bar; a W50-window item caught in the W52 sweep (added
+  2026-W52).** Arjun Ramani & Whitney Zhang (economics PhD students, MIT), working paper titled (per Fast Company)
+  **"Adversarial Hiring,"** surfaced ~**Dec 9, 2026** (Futurism Dec 9; Fast Company Dec 11) — a **W50-window** item the W50
+  Monday sweep missed, caught in the W52 broader sweep. 🟡 **with prominent caveats — a non-peer-reviewed preprint by two
+  PhD students (not an institution/agency), built on a survey of hiring processes at ~**10,000 companies** (said to
+  represent ~**12% of US employment**) measuring self-reported changes to the *hiring process*; read from four secondaries
+  (Futurism, Fast Company, Yahoo/Futurism syndication, IBTimes), primary PDF unparsed; explicitly NOT a 🟢 anchor.**
+  *Shows (as reported):* the proliferation of AI in the **job-application process** — mass AI-written applications —
+  **degrades the information an application conveys** to employers, so firms face more and less-distinguishable candidates,
+  hire fewer through open online channels, and shift toward referrals/networks; the authors estimate this channel explains
+  **~one-fifth of the slowdown in entry-level hiring since 2023** and frame it as **reduced labour-market dynamism**. *(One
+  secondary adds: successful hires from purely online applications fell ~**72%** (2023) → ~**59%** (2026) on Glassdoor data
+  — held loosely pending the primary.)* *Use:* a **new candidate mechanism** on the experience-creep / attribution cluster,
+  and the base's **first in which AI harms hiring *without doing the job*** — a *third lane* in the "Was it ever AI?" debate
+  beside "AI automates junior tasks" (Stanford/ADP, US Census, BOK) and "cyclical cooling, not AI" (StatCan, NY Fed
+  postings). It cuts both ways honestly: it **strengthens** "AI is implicated in the entry-level signal" while
+  **complicating** "AI is automating junior roles," because a **matching-market friction** is a different mechanism — and a
+  different remedy (hiring-signal design, not task reallocation) — from task automation; it would also help reconcile the
+  W42 absolute-vs-relative junior puzzle (part of the measured decline as a hiring-channel artifact rather than a demand
+  effect). *Limits (load-bearing):* non-peer-reviewed working paper; two-PhD-student authorship; the ~1/5 is a survey-based
+  *decomposition estimate*, not a clean causal identification; self-report of hiring-process change; read-from-secondary
+  with the primary unparsed; prior-dated (W50), caught late. → **folded as a 🟡 below-anchor-bar note** (a mechanism to
+  track, same tier as Burning Glass / PwC), explicitly **not** a 🟢 anchor. Counter-signal to hold alongside it: the
+  **Strada Institute employer survey** (Dec 17, 2026; GlobeNewswire) finds **60%+** of moderate/heavy-AI-using employers
+  report *increased* entry-level hiring — the recurring firm-level valence split (cf. Ramp/Revelio), itself a self-report
+  survey held below the bar. Follow-up: find and parse the MIT primary PDF for the decomposition method, survey frame, ~1/5
+  CI, and Glassdoor series before any citation. VERIFIED 2026-W52 (four secondaries, consistent core; primary PDF pending).
+  https://www.futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring ·
+  https://www.fastcompany.com/91655518/real-reason-companies-hiring-fewer-young-people
 - **NY Fed — "Remote work, not AI, sidelined recent college graduates"** (Natalia Emanuel [NY
   Fed], Emma Harrington [UVA], Amanda Pallais [Harvard]; *Liberty Street Economics*, 1 Jun 2026).
   Federal employment data + an occupational remotability index, plus a single Fortune-500 tech-
@@ -365,6 +496,56 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   human-facing side" reading **holds** (verified from primary, not the headline). VERIFIED
   2026-06 (primary report). → augmentation-vs-automation watchlist; the dual (economic+
   psychological) breakpoint.
+- **Anthropic Economic Index — "Undercurrents" report (Dec 15, 2026; the first new AEI since June's "Cadences," and
+  the first to pivot from usage composition to a *macro* productivity/employment/wage read; added 2026-W51).** Anthropic
+  (Societal Impacts / Economic Research), "Undercurrents," released **Dec 15, 2026** (read across four secondaries —
+  unite.ai, welcome.ai, fourweekmba, letsdatascience — consistent on the core figures; the primary report page was not
+  directly retrievable this session, serving the Feb-2025 launch post instead — **full primary read on the backlog**). 🟢
+  **with a prominent provider caveat** for the usage/self-estimate data (the AEI's usual tier — Claude-usage data, not
+  whole-economy), **🟡 for the macro productivity/unemployment/wage analysis** (provider-authored; a correlational
+  cross-industry comparison the authors themselves call **"suggestive rather than a clean causal measurement"**;
+  read-from-secondary). *Shows:* **(productivity)** AI estimated to have added **~0.3–1 percentage point a year to US
+  labour-productivity growth since 2025** (63 industries through Q2-2026), the gap widening in 2025 — **but** technology and
+  finance were already pulling ahead *before* ChatGPT, so part predates AI, and "the productivity gains cannot yet be
+  attributed to AI alone." **(unemployment/wages)** **No statistically significant divergence** in relative unemployment or
+  real-wage trends between more- and less-AI-exposed workers; real hourly pay grew nearly in lockstep since 2012 and
+  **stagnated for *both* groups from 2025**; exposed-industry headcount has declined since 2023 but with no significant
+  *relative* break. **(labour share)** Began falling again in 2025 (stable 2023–24); the **most-exposed quarter of
+  industries accounts for ~90% of the decline since early 2022** (slide began pre-ChatGPT); employees were **less likely
+  than business owners** to expect AI to benefit their pay. **(junior)** Flags **pressure on junior/entry-level employment
+  in exposed occupations** and notes it can coexist with a flat aggregate because **22–24-year-old grads are only ~2% of
+  the labour force** (one secondary adds US four-year computing-major enrolment **down ~20% since 2024**). **(self-estimate)**
+  Surveyed workers now estimate AI could do **44% of their tasks autonomously, up from 36% in April 2026.** *(Reported by a
+  subset of secondaries, held loosely pending the primary: a shift to **monthly** data releases ~45 days after month-end via
+  Hugging Face with Chat/Cowork/1P-API/Claude-Code datasets and a fresh non-comparable baseline; and **income explaining
+  ~85% of cross-country usage-index variation in Oct-2026, up from 66% in Oct-2024** — a widening global usage divide. Two
+  secondaries give internally-inconsistent productivity-gap figures — 6pp vs 13pp vs "20% since 2022" — **unverified,
+  dropped pending the primary.**)* *Use:* lands on **three** threads. **(1) Macro-null:** the clearest **provider-side**
+  confirmation yet — productivity up with *no* unemployment/wage divergence — joining the honest-hedge roster (a conflicted
+  party reading *against* the AI-displacement story on its own data; cf. the SI Workforce Hub the next day, below).
+  **(2) Economic–meaning decoupling:** productivity up / pay flat for both groups / labour share falling is the decoupling
+  in one sentence — the gains appearing in firms' *output*, not workers' *pay* — the rent-capture limb (Jiang's "extended
+  workday"; IMF "wages without headcount"), now with a provider macro estimate behind it. **(3) Experience creep:** the
+  **aggregate-vs-cohort reconciliation** the base needed — the aggregate-employment null and the measured young-cohort harm
+  (Stanford/ADP, US Census, BOK, StatCan, Burning Glass, OECD) are *not* in tension, because the affected cohort is ~2% of
+  the labour force, so junior harm hides inside a flat aggregate. *Limits (load-bearing):* provider-authored (Anthropic on
+  its own economic footprint); macro claims correlational and author-flagged suggestive-not-causal; part of the productivity
+  gap predates ChatGPT; Claude usage ≠ total AI; the 44% task figure is a *self-estimate/expectation*, not a measured
+  outcome; read-from-secondary with the primary unretrieved and the secondaries internally inconsistent on the productivity
+  magnitude. Follow-up: parse the primary PDF for the productivity-gap magnitude (resolve 6/13/20), the junior
+  specification, the labour-share decomposition, the monthly cadence, and the income-usage figure before any citation.
+  VERIFIED 2026-W51 (four secondaries, consistent cores; primary report page pending).
+  https://www.anthropic.com/research/the-anthropic-economic-index
+  *(Related, below the bar — not folded: the **"SI Workforce Hub"** (Dec 16, 2026), a Department of Labor + White House
+  AI-jobs tracker built with 40+ AI-vendor partners (Anthropic, Google, Microsoft, Nvidia, OpenAI, Walmart), concluding AI
+  is **"transforming jobs instead of eliminating them"** — Microsoft data showing **no statistical link between an
+  occupation's AI exposure and its employment level**, ~**3.7M openings since 2023 tied to AI *infrastructure*** (data-
+  centre/chip-fab construction, i.e. not re-employed white-collar workers — the Goldman caveat intact), record business-
+  startup applications, higher-paying AI-skill postings; preliminary. A **new ongoing attribution instrument** worth
+  tracking (cf. California's CAIT, W27) but **below the anchor bar** — government+AI-vendor partnered (the parties most
+  incentivised to assert "AI isn't destroying jobs"), preliminary, read from one AP-sourced secondary. Logged as W51
+  attribution texture, not an anchor.
+  https://spectrumlocalnews.com/us/snplus/politics/2026/12/16/trump-administration-ai-jobs-tracker)*
 - **IMF Staff Discussion Note SDN/2026/001, "Bridging Skill Gaps … New Jobs Creation in the AI
   Age"** (Goraya, Mendes Tavares et al., IMF, 9 Jan 2026; Lightcast job-postings). *Shows:*
   new-skill postings carry a 2–3.4% wage premium and +1.3pp local employment — **but
@@ -511,6 +692,40 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   *where* the hiring landed (broad services + health care; high-exposure sectors flat), not an all-clear. Texture, not a
   pillar; the strongest clean "calm/firming surface, high-exposure sectors flat beneath" print since W36. VERIFIED
   2026-W45 (BLS primary archive). https://www.bls.gov/news.release/archives/empsit_11062026.htm)*
+  *(BLS **November 2026**, added W49 — the pre-committed aggregate test flagged in W47/W48, read directly from the BLS
+  primary archive release empsit_12042026; it returned **weak and revision-reinforced**, but the cooling is broad/cyclical,
+  NOT AI-shaped:* **−6,000 payrolls** — an outright monthly decline and a large miss (~**+86–90K** consensus; Dow Jones
+  +86K, LSEG +90K) — with **September revised down +60K → +3,000** and **October +165K → +144,000** (combined **−78K**), so
+  the prior two months are materially weaker than reported; **U 4.0%** (down from 4.1%; 4.5% a year earlier) **but with
+  participation 61.8% and emp-pop 59.3% little changed** — the rate fall reflects a soft labour-force reading, not
+  re-employment (the "good number" is the weak kind of good); **AHE $38.10, +0.2% m/m / +3.0% y/y** (wage growth still
+  cooling). **Composition (load-bearing):** the monthly losses are **consumer-facing / cyclical** — **leisure & hospitality
+  −31K**, **transportation & warehousing −13K** (couriers & messengers **−22K**, after +18K in October), **government −12K**
+  (federal −7K, state −2K, local −3K), **retail −6K** — while the tracked **high-AI-exposure white-collar sectors held or
+  grew**: **information +1,000** (flat/slightly positive, reversing the Aug/Sep declines), **professional & business
+  services +17K** (temp help +11K), **financial activities −5K** ("changed little," a slow bleed — down **129K since its
+  May-2025 peak** — but *not* accelerating), with **health care +17K** (a deceleration from the ~30K prior-12-month average)
+  and **manufacturing +13K**. **No AI mention in the release.** *Use:* the **fifth** distinct macro test in the tracking
+  window (calm-bad W32 → reversed; strong W36; weak W40; strong W45; now **weak-and-revision-reinforced W49**). It does two
+  things: **(1)** it **returns the null's gloss to "cooling"** — and unlike W40 (September, later softened on the W45
+  revision) this one is revision-*reinforced* (September walked down to +3K; October to +144K), so the late-2026 US labour
+  market has **genuinely decelerated**, which the project should state plainly; **(2)** but by the composition-over-headline
+  discipline the null lives on, **the cooling is not AI-attributable** — the bite is in leisure/transport/government/retail
+  (consumer-cyclical; couriers reversing an October bump; government reflecting fiscal drag), while the AI-exposed
+  white-collar core (information +1K, prof/biz +17K) was among the month's *better* performers and financial only continued
+  its slow multi-year drift. The genuine AI-adjacent signal stays the **slow burn** (financial −129K since May-2025;
+  information's longer-run decline — one secondary computes information −3.8% y/y vs total +0.5%, *unverified against the
+  primary, held loosely*), not the headline. So the macro-null does not break; it holds in its **cooling** form — *a cooling
+  aggregate whose cooling is not AI-attributable (this month), which is exactly where the meaning question stays live.*
+  **Load-bearing caveat:** one preliminary print (its own two revisions pending — the W45 September walk-back is the
+  standing reminder not to over-read even a revision-reinforced one); a *weak* aggregate is precisely where an AI-driven
+  hiring freeze would be indistinguishable from a macro-driven one, so "not AI-shaped" is a statement about *where the
+  losses landed* (consumer/cyclical, not the exposed white-collar core), not an all-clear; the information −3.8% y/y figure
+  is a secondary computation, not from the primary tables. **Cadence:** first of the December cluster W48 flagged — the
+  **Fed's final 2026 decision (Dec 9, W50)** follows, with market pricing (Fox/CME FedWatch) heavily on a **25bp hike** to
+  4.00–4.25% despite the weak print (an inflation-over-labour, stagflation-adjacent posture — logged as context, not
+  resolved; the decision is next week). VERIFIED 2026-W49 (BLS primary archive).
+  https://www.bls.gov/news.release/archives/empsit_12042026.htm)*
   *Dallas Fed TBOS:* 66% of TX firms use AI; 10% already cut
   headcount need, 30% expect to. *NACEWEB:* entry-level AI-skill demand ~tripled in two survey
   quarters; **40% of early-career workers report changing career plans because of AI.** *Use:*
@@ -696,13 +911,13 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   stakes argument stands (persistence, structural risk, funding cuts), but no longer as an unbroken
   upward trend. VERIFIED 2026-06 (NCHS provenance via TFAH).
   https://www.tfah.org/report-details/pain-in-the-nation-2026-report/
-- **Involuntary job loss causally accelerates cognitive decline.** Kouchekinia, Neumark & Bruckner,
+- **Lower area-level employment predicts faster cognitive decline (Bartik IV, not individual job loss).** Kouchekinia, Neumark & Bruckner,
   NBER WP 35117 (Apr 2026, rev. May). Bartik-IV using local labour-demand shocks; HRS. *Shows:*
-  job loss from negative demand shocks **causally** accelerates cognitive decline — ~**2 extra
-  years** of normal ageing — concentrated in **men 51–64**, via the *employment* channel (not income
+  lower *area-level* employment (Bartik IV, not individual job loss) predicts faster cognitive decline —
+  a 10-pp employment drop ≈ −0.19 SD — larger in **men 51–64**, no clear effect at 65+, via the *employment* channel (not income
   alone). *Limits:* Bartik-IV validity debated; older sample; data pre-genAI, so the AI-displacement
-  link is an *inference*; the 2-year figure is from secondary coverage. *Use:* a **third stakes
-  dimension** beside deaths-of-despair and Emile's purpose→mortality — displacement may carry
+  link is an *inference*; the earlier "~2 extra years" figure is not in the abstract or NBER Digest and was removed (2026-11). *Use:* a **third stakes
+  dimension** beside deaths-of-despair and O'Súilleabháin et al.'s purpose→mortality — displacement may carry
   *neurological* cost, and the affected demographic overlaps mid-career workers in the declining
   high-exposure white-collar sectors. Weakens "just find meaning elsewhere." VERIFIED 2026-06.
   https://www.nber.org/papers/w35117
@@ -766,7 +981,7 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
 - **Q3 status (updated 2026-W38 — now five methods):** with Aalto (quasi-experiment), Folk & Dunn (prospective
   panel), Li et al. (RCT), **Zhang et al. (survey + coded transcripts)**, and now **Vaillancourt/Bonnesen et al.
   (JAMA Pediatrics, ~40k adolescents, cross-sectional)** all converging — plus the
-  empathy-preference result and Emile/OECD mortality — the relatedness sub-question stands at **"consistent
+  empathy-preference result and O'Súilleabháin et al./OECD mortality — the relatedness sub-question stands at **"consistent
   five-method evidence: AI cannot supply relatedness, and deployed as a loneliness fix it likely worsens the
   deficit."** Zhang et al. adds that the harm is **conditional** — concentrated in the already-isolated who use
   the bot for companionship, absent for productivity/curiosity users — which reconciles this cluster with any
@@ -800,7 +1015,7 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   descriptive trends; cross-national comparability caveats; the mortality figure is a global
   estimate under varying assumptions. *Use:* demographic precision the canon lacks — the socially
   most-at-risk group (young men) is the same group taking the early entry-level hit ("double
-  exposure"); pairs with Emile's mortality mediation. VERIFIED 2026-06.
+  exposure"); pairs with O'Súilleabháin et al.'s mortality mediation. VERIFIED 2026-06.
   https://www.oecd.org/en/publications/social-connections-and-loneliness-in-oecd-countries_6df2d6a0-en.html
 - **Subjective loneliness — not objective isolation — predicts cognitive impairment and shorter
   life.** Yoneda et al. (24-author international team, UC Davis-led); *Journal of Personality and
@@ -972,7 +1187,7 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   computerizability result in the same paper — the headline-vs-primary gap the project exists to
   catch. Revisit if the authors' promised causal (DiD) follow-up appears. VERIFIED 2026-W31 (primary
   PDF). https://doi.org/10.21033/wp-2026-12
-- **Ranjit et al., "Are We Automating the Joy Out of Work?"** — arXiv:2603.14963; *CHI 2026*.
+- **Ranjit et al., "Are We Automating the Joy Out of Work?"** — arXiv:2603.14963 (preprint; CHI 2026 venue not confirmed on the arXiv page, corrected 2026-11).
   Survey of workers/developers rating 171 representative tasks, then LM-scaled to 10,131 O*NET
   computer-assisted tasks. *Shows:* tasks workers associate with **agency and happiness are
   disproportionately AI-exposed** relative to tasks they rate routine/low-meaning; plus a
@@ -985,8 +1200,8 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   (Jun 2025). German SOEP, two decades, DiD/event-study; observational; data ends ~2020 (pre-
   generative-AI). *Shows:* **no average harm** from AI occupational exposure to mental health/
   subjective wellbeing (slight health gains via reduced physical job intensity) — **but** among
-  workers who *actually report using AI tools*, "indications of declining life and job
-  satisfaction." *Limits:* occupational exposure ≠ individual use; self-report subsample smaller/
+  occupations where more workers *report using AI tools* (an occupation-level measure, in a
+  robustness check), small declines in life and job satisfaction (~0.05 SD; corrected 2026-11). *Limits:* occupational exposure ≠ individual use; self-report subsample smaller/
   selected; German co-determination may buffer harms. *Use:* the **reconciliation** anchor — the
   population-average null and Lee et al.'s task-level mechanism operate at different levels; the
   actual-user nuance bridges them and warns the null may not survive deeper AI penetration.
@@ -1043,11 +1258,37 @@ Format per entry: **Claim** — source(s) — what it does/doesn't show — how 
   cost likely concentrates here**. Neither a full 🟢 anchor yet; both flagged for peer review / outcome
   data. VERIFIED 2026-06 (preprints/secondary). https://arxiv.org/abs/2606.21880 ·
   https://www.nber.org/papers/w34705
+  - **Freelance-channel complication added 2026-W46 — "rebundling, not replacement" (OpenAI × Upwork).** OpenAI
+    *Work at the Frontier* series, joint with Upwork, **"The Rebundling of Freelance Work in the AI Age," released
+    Nov 10, 2026.** 🟡 **with caveats — provider-authored (OpenAI analysing its own tool's market footprint, the
+    same structural conflict flagged on the Anthropic Economic Index), descriptive/correlational (authors state it
+    "cannot establish that AI caused these shifts"), Upwork-postings data only (online-freelance, not salaried),
+    read-from-secondary** (five independent outlets — Unite.AI, AIWeekly, Superpowerdaily, MLQ.ai, Beri.net — with
+    consistent figures; primary PDF pending). *Shows:* AI-related **fixed-price** postings carry budgets **~52.4%
+    higher** than comparable non-AI postings while the adjusted **hourly-rate gap is only ~1.5%** (scope grows, the
+    per-hour skill price barely moves); AI-related **hourly** contracts log **~41% more hours** in their first 90
+    days; task briefs became **~45% more diverse** (effective task clusters 14.6→21.2) — clients *bundling* AI work
+    with production/integration skills rather than buying single tasks; of **63 matched categories, 43** saw
+    ChatGPT-common activities *lose* share on Upwork, with **content-writing falling fastest**. OpenAI's own
+    conclusion: **"ChatGPT use alone does not explain these changes in freelance demand"** / "does not point to a
+    simple substitution story." *Use:* a **complication, not a confirmation**, of the Siddiq & Zhang commoditization
+    reading on the *same* Upwork market — the human-capital premium erodes at the *hourly* level (flat +1.5%) even as
+    the market *grows the projects* (budgets/hours/bundling up), so "commoditised per hour, re-valued by
+    scope/orchestration" and the SDT-competence arc shifting from "master a skill" to "orchestrate AI + production +
+    integration" (the project's inference, not the report's claim). Also a methodology datum: **a conflicted provider
+    refusing the substitution story about its own tool** — the self-hedging-conflicted-source move (cf. BOK
+    "amplifier, not culprit"; StatCan "a general cooling rather than an AI shock"), here from the party most
+    incentivised to claim AI *is* transforming the market. *Limits:* provider conflict; descriptive/no causation;
+    online-freelance only; read-from-secondary; independent research finds real losses in *some* exposed freelance
+    niches, so "not a simple substitution story" describes the *aggregate platform pattern*, not an all-clear.
+    Follow-up: parse the primary PDF for the content-writing decline magnitude and the hourly-vs-fixed decomposition.
+    VERIFIED 2026-W46 (five secondary outlets, consistent figures; primary PDF pending).
+    https://openai.com/index/ai-effect-on-freelance-work/
 
 ## Purpose as a measurable health (mortality) variable — the 🟢 floor under "meaning matters"
 
-- **Emile, "Loneliness predicts mortality risk via the erosion of purpose in life"** — *Social
-  Science & Medicine* 368 (23 Jan 2026). Prospective, Health and Retirement Study, N=8,351 US
+- **O'Súilleabháin PS, Kirwan EM, … McKenna G, "Loneliness predicts mortality risk via the erosion of purpose in life"** — *Social
+  Science & Medicine* 393:119008 (Mar 2026; doi:10.1016/j.socscimed.2026.119008, PubMed 41619331; author and volume corrected 2026-11). Prospective, Health and Retirement Study, N=8,351 US
   adults, 11-yr follow-up. *Shows:* purpose in life statistically explains **~88%** of the
   loneliness→premature-mortality association; the mediation runs primarily through *changes* in
   purpose over time (not baseline alone); robust to adjustment for depression, social isolation,

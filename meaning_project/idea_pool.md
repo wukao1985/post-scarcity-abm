@@ -42,7 +42,7 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
 
 ## Tier 2 — added 2026-W22
 
-- 💡 🟢 **"Purpose is a vital sign."** The Emile (2026, HRS) mortality-mediation finding makes the
+- 💡 🟢 **"Purpose is a vital sign."** The O'Súilleabháin et al. (2026, HRS) mortality-mediation finding makes the
   case that framing meaning-loss as a soft cultural issue is miscalibrated: purpose erosion is
   measurable and, at population scale, lethal — it mediates ~88% of the loneliness→mortality link.
   Reframes the whole project's stakes from "nice to have" to "health variable." Caveat the
@@ -69,7 +69,7 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   the author's brand; pairs with the three-layer framework piece.*
 - 💡 🟢/🔴 **"The relatedness trap."** AI companions, sold as a loneliness cure, may worsen it by
   raising the perceived cost of human-relationship effort (Aalto/CHI crowd-out + empathy-preference
-  + Emile/OECD mortality). Design reversal: companions as *bridges* to human connection, not
+  + O'Súilleabháin et al./OECD mortality). Design reversal: companions as *bridges* to human connection, not
   endpoints. A rare piece with both a strong 🟢 spine and a concrete 🔴 design lever.
   **Sharpened 2026-W34 (Zhang et al., *Nature Human Behaviour*):** the harm is **conditional, not
   universal** — it concentrates in users with **small offline networks** who come **for companionship**
@@ -568,6 +568,155 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   jobs report assigns no cause; and the honest W40 corollary now cuts in mirror image — a firming market can mask an AI
   hiring freeze just as a cooling one can, so "not AI-shaped" describes where the hiring landed, not an all-clear.)*
 
+## W46 note (2026-W46 — a quiet in-niche week; one in-window labour-periphery catch, no new standalone idea)
+- W46 (Nov 9–15) returned to the quiet-in-niche pattern after the substantive W44 (Jacobs + StatCan) and W45 (October
+  jobs report): **no new measured meaning outcome, no new on-axis UBI/purpose result, no new AI-companion study dated to
+  the window, no macro print** (November Employment Situation due early December). No new standalone idea rose (logged
+  honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45). The week's one in-window item — **OpenAI × Upwork, "The
+  Rebundling of Freelance Work in the AI Age"** (Nov 10; AI-related freelance **budgets +52%, hours +41%, task mix +45%
+  more diverse, but hourly rate +1.5%**; **43/63 categories** shed ChatGPT-common activities, content-writing fastest;
+  the provider's own line: *"ChatGPT use alone does not explain these changes"*) — **sharpens one existing idea and one
+  methodology angle** rather than seeding a new one. (1) **"Commoditized competence"** (W26) gains a freelance-channel
+  *complication*: on the *same* Upwork market where Siddiq & Zhang found the human-capital premium eroding, the per-hour
+  skill price is now essentially flat (+1.5%) *even as* the market grows the projects (bigger budgets/hours/bundling) —
+  so the honest form is **"commoditised per hour, re-valued by scope/orchestration"** (value migrates to assembling
+  bundled, multi-skill, AI-involved projects, not to selling a discrete craft by the hour), with content-writing the
+  clean routine-text decline. (2) **"Was it ever AI?"** (W23) gains a worked example in an unusual direction — *a
+  conflicted provider (OpenAI) published data on its own tool's labour footprint and explicitly declined the substitution
+  story*, the self-hedging-conflicted-source move from the party most incentivised to claim the opposite (cf. BOK
+  "amplifier"; StatCan "cooling, not AI shock"; Forrester "financially-driven layoffs confused with AI-driven"). Both
+  updated above / in evidence_base and concepts; an example, not an argument, so neither is promoted. *(Honesty notes:
+  OpenAI/Upwork is **provider-authored, descriptive/correlational, online-freelance-only, read-from-secondary** — a
+  labour-composition datum, not a measured meaning outcome. Below-bar/off-axis this week: the AI100 "AI Goes Mainstream"
+  field-overview report, the OECD Digital Economy Outlook 2026, vendor reports (Littler/ZipRecruiter/Cognizant/SHRM), and
+  an obscure Apr-2026 Zenodo "purpose" paper. One backlog item became retrievable: the Jacobs "What is Work For?" full
+  text (v2, Nov 8) is now on arXiv HTML.)*
+
+## W47 note (2026-W47 — the attribution needle moved *toward* AI; one existing idea sharpened into its crux, no new standalone idea)
+- W47 (Nov 16–22) was **not quiet on the labour/attribution thread** but stayed quiet on the measured-meaning core. Two
+  in-window primary items, both labour-side: **(1) Ahn & Carollo (Federal Reserve), "Artificial Intelligence and Labor
+  Market Reallocation"** (posted Nov 17; NBER conference version Jul 16) — the **first institutional source in the base to
+  read *toward* an AI-specific effect**: adoption-and-exposure-high workers show larger post-LLM declines in
+  job-finding/job-switching, within-job churn up, AI's wage/hours lift faded, job-finding dispersion up "largely driven by
+  AI," **natural rate +~0.2pp** (uncertain), mechanism = **within-firm task reorganisation** (reallocation, not collapse).
+  **(2) OECD, "AI and work organisation"** — a rare *job-quality* datum (AI-exposed occupations saw *less* monotony growth;
+  education credited over AI), held 🟡 (primary 403'd, date unconfirmed, read-from-secondary). No new standalone idea rose
+  (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46). The week **sharpens one existing idea into its
+  sharpest, most falsifiable form:** **"Was it ever AI? The confounded canary"** (W23) should now be built around a single
+  crux — **the attribution answer is method-relative: exposure-only designs find "cooling, not AI" (StatCan W44, NY Fed
+  postings); adoption-conditioned designs find "AI reallocation" (Ahn & Carollo; Massenkoff & McCrory).** The essay's spine
+  is no longer "AI vs confounder" but **"which ruler — what AI *could* do (exposure) or what firms *actually run*
+  (adoption)? — and why the choice decides the headline."** That reframing is the strongest version of the project's
+  attribution discipline yet, and the clean, teachable move (the same study, run on both rulers, would report the gap —
+  the decisive datum, still missing). Updated above / in evidence_base and concepts; **no promotion** — the
+  exposure-vs-adoption split needs the Ahn & Carollo and comparator primary PDFs read before it anchors a published
+  argument. *(Honesty notes: Ahn & Carollo is interpretive-causal, natural-rate-uncertain, adoption-proxy, US-only,
+  read-from-landing-page — reallocation that *fits* the macro-null, not a refutation of it; the Dec-4 November jobs print
+  is the next aggregate test. The OECD paper is read-from-secondary with the primary inaccessible. Below-bar/outside-window
+  this week: the RAISE/Burning Glass entry-level report (Nov 23, W48), Challenger's AI-cited-layoffs tally, ZipRecruiter,
+  Korn Ferry "Meaning Advantage," Robert Walters, Imperial College Gen-Z usage.)*
+
+## W48 note (2026-W48 — the pre-flagged entry-rung report landed; no new standalone idea, two existing ideas sharpened)
+- W48 (Nov 23–29) was **not quiet on the experience-creep thread** — the one item W47 pre-flagged landed — but stayed quiet
+  on the measured-meaning core (no new UBI/purpose, companion, Economic Index, or macro print; November jobs due Dec 4). No
+  new standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47). The one in-window item —
+  **Burning Glass Institute × RAISE US, "Fewer Rungs, New Bridges"** (Nov 23: ~**1.5M** fewer white-collar jobs vs
+  pre-pandemic trend; beginner-open postings **−3–8%** where AI adoption is highest; an *inflow* weakness (normal layoffs,
+  depressed hiring, replicating StatCan); an **employment-level augmentation/automation split +1.4M aug / −820K auto**;
+  non-degree workers holding **80%** of automation-leaning jobs; a constructive **"bridges"** map of **2,741** transitions
+  where AI closes **~31%** of the skills gap) — **sharpens two existing ideas** rather than seeding one. (1) **"The edges
+  fray first"** (W29) gains a **fifth national-scale leg** (US industry data; the inflow framing replicating StatCan W44;
+  the non-degree distributional cut cohering with the double-jeopardy cohort). (2) **"Are the exits closing too?"** (W30,
+  the BPC Trapped-Workers lens feeding the new-jobs-precondition piece) gains its **constructive mirror**: a report that
+  *maps* 2,741 escape bridges and argues AI can help close ~31% of the skills gap, i.e. the design-optimistic answer to
+  BPC's "are the routes closing?" — which makes that piece two-sided (trapped *vs* bridgeable) and supplies a concrete 🔴
+  design lever (reskilling bridges), held with the honest note that **>4 in 5 pathways out of no-degree jobs require a
+  degree**, so the bridges are steepest for exactly the cohort least able to climb them. Both updated above / in
+  evidence_base and concepts; an example, not an argument, so neither is promoted. *(Honesty notes: "Fewer Rungs, New
+  Bridges" is **a think-tank + advocacy-partner report** (Burning Glass credible, RAISE US an AI-workforce *advocacy*
+  nonprofit), **descriptive/correlational, attribution-hedged** (body: AI "not the only factor," trend predates ChatGPT),
+  **read-from-secondary/news-page with the full PDF unparsed** — a labour-composition datum, held 🟡 **below the anchor
+  bar**, not a measured meaning outcome; the optimistic "bridges" numbers are the advocacy partner's least-scrutinised
+  claim, and a secondary-figure discrepancy (2,741 vs 98 transitions; 31%/40% vs 35%) awaits the full PDF. Below-bar/
+  off-axis this week: an OECD AI-workforce supply/demand working paper (~Nov 16/25, off the meaning axis) and the standing
+  Korn Ferry/ZipRecruiter vendor material.)*
+
+## W49 note (2026-W49 — the aggregate test landed; no new standalone idea, two existing ideas sharpened)
+- W49 (Nov 30–Dec 6) was **substantive on the labour/attribution core** — both the items W47/W48 pre-flagged landed within
+  three days — but stayed quiet on the measured-meaning core (no new UBI/purpose, companion, or Economic Index). No new
+  standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48). The two in-window items
+  — **(1) the BLS November jobs print** (Dec 4: **−6K payrolls**, a big miss; September/October **revised down 78K**; U
+  4.0% only because participation was little changed; losses **consumer/cyclical** — leisure −31K, transport/couriers
+  −13K/−22K, government −12K, retail −6K — while the **AI-exposed white-collar core held or grew** (information +1K, prof/
+  biz +17K, financial −5K slow-bleed); no AI mention) and **(2) the OECD "The Employment Impact of AI"** (Dec 1: 8,000+
+  employers / 22,000+ workers, ~13–14 countries; **AI-driven layoffs ~1-in-100 adopters**, adopters 3× more likely to be
+  *growing* headcount, but **early-career hit harder where AI did cut**, 47% vs 9%; OECD hedging attribution) —
+  **sharpen two existing ideas** rather than seeding one. (1) **"Was it ever AI? The confounded canary"** (W23) gains its
+  cleanest *aggregate* worked example yet: a genuinely cooling, revision-reinforced print whose weakness is demonstrably
+  consumer/cyclical — *not* in the AI-exposed sectors — paired in the same week with the largest employer survey (OECD)
+  finding AI layoffs are rare. The essay's spine ("the cooling is real; the AI attribution is not") now has a macro datum
+  and a demand-side survey landing together; it also gains the **Fed hike-into-weakness (Dec 9) posture** as a clean
+  "the market read this cooling as inflation-driven, not AI-driven" aside. (2) **"The edges fray first"** (W29) gains a
+  **sixth cross-national leg** (OECD early-career-harder-hit, employer-survey form, with the OECD's own "predates AI / one
+  of several forces" hedge). Both updated above / in evidence_base and concepts; a monthly print and an employer survey are
+  texture, not arguments, so neither idea is promoted. *(Honesty notes: the November print is a preliminary BLS estimate
+  (two revisions pending), read from the primary archive; "not AI-shaped" is a statement about where the losses landed,
+  not an all-clear (a weak aggregate hides an AI freeze). The OECD report is a large official **employer self-report
+  survey**, correlational, read-from-secondary with the publication page 403'd — held 🟡 below the 🟢 bar, not a measured
+  meaning outcome. Below-bar/forecast this week: the **WEF Future of Jobs 2027** forecast (31M losses by 2032, net +89M —
+  an exec-survey projection, useful only as another belief-vs-outcome entry), **Challenger's November AI-attributed-layoffs
+  tally** (20,992; self-attributed, below bar), the **SCSP task-force report** (policy group), and a Dec-7 tech-worker
+  survey (out of window).)*
+
+## W51 note (2026-W51 — a substantive labour/attribution week, quiet on meaning; no new standalone idea, three existing ideas sharpened)
+- W51 (Dec 14–20) was **substantive on the macro-null / attribution / decoupling core** but quiet on the measured-meaning
+  core (no new UBI/purpose, companion, or measured meaning outcome; the December jobs print is due early January). No new
+  standalone idea rose (logged honestly, per W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48/W49/W50). The two in-window
+  items — **(1) the Anthropic Economic Index "Undercurrents"** (Dec 15; the first new AEI since June "Cadences"):
+  productivity +~0.3–1pp/yr since 2025 (suggestive-not-causal, part predates ChatGPT), **no unemployment/wage divergence by
+  AI exposure**, **labour share falling again** in 2025 (firms capturing the gains), junior pressure maskable by the
+  ~2%-of-labour-force cohort share, task-automation self-estimate 44% (up from 36% in April); and **(2) the "SI Workforce
+  Hub"** (Dec 16; DoL + White House + 40 AI-vendor partners): "transforming not eliminating," Microsoft data no
+  exposure/employment link, ~3.7M AI-*infrastructure* openings since 2023 — **sharpen three existing ideas** rather than
+  seeding one. (1) **"Still waters, rapid currents"** (W26) / the decoupling pieces gain their cleanest one-line peg yet —
+  *"productivity up, pay flat"* (output/productivity rising while wages stay flat and the labour share falls, the gains
+  captured by firms not workers). (2) **"Was it ever AI? The confounded canary"** (W23) gains a sharp methodology add —
+  *the two biggest "AI isn't destroying jobs" statements of the week both came from the parties most incentivised to say it
+  (an AI vendor on its own footprint; the administration jointly with the AI labs), and the measured record agrees — the
+  conflicted-source self-hedge at provider-and-government scale, alongside BOK/StatCan/OpenAI–Upwork/Fed.* (3) **"The edges
+  fray first"** (W29) gains a reconciliation line — *the aggregate-employment null and the measured entry-rung signal
+  coexist because the affected cohort is only ~2% of the labour force* (Anthropic's own framing), resolving the apparent
+  tension rather than choosing between them. All three updated above / in evidence_base and concepts; a provider macro
+  report and a government tracker are texture, not arguments, so neither idea is promoted. *(Honesty notes: Anthropic
+  "Undercurrents" is **provider-authored**, its macro claims **correlational and author-flagged suggestive-not-causal**,
+  read from four secondaries with the primary unretrieved and internally inconsistent on the productivity magnitude — held
+  AEI-tier 🟢-with-caveat on usage data, 🟡 on the macro claims. The SI Workforce Hub is **government+AI-vendor-partnered,
+  preliminary, read from one secondary** — below the bar, a new instrument to watch, not an anchor. The 44% task figure is a
+  worker self-estimate (belief), not a measured outcome. The November CPI (Dec 10) and Fed hike (Dec 9) are W50-window
+  macro-cadence items already logged.)*
+
+## W52 note (2026-W52 — a quiet Christmas week; no new standalone idea, one existing idea gains a "third lane")
+- W52 (Dec 21–27) was **genuinely quiet** — Christmas week, with **no new in-niche primary research dated to the window**;
+  the only in-window material was year-in-review commentary (NPR/Planet Money Dec 22, Fast Company Dec 24, Guardian, MIT
+  Sloan), below the bar. No new standalone idea rose (logged honestly, per
+  W28/W30/W31/W32/W35/W36/W37/W41/W42/W45/W46/W47/W48/W49/W50/W51). The week's one genuine payoff was a **catch** — a
+  prior-dated (W50) item the earlier sweep missed — and it **sharpens one existing idea**: **"Was it ever AI? The confounded
+  canary"** (W23) gains a **third lane**. The attribution debate has run as a two-way contest — *AI automates junior tasks*
+  (Stanford/ADP, US Census, BOK) vs *cyclical cooling, not AI* (StatCan, NY Fed postings). **Ramani & Zhang, "Adversarial
+  Hiring"** (MIT, ~Dec 9) proposes a third: **AI is causally implicated but not by doing the work** — mass AI-written
+  applications *degrade the hiring market's information signal*, so a measured entry-level decline can be partly a
+  **matching-market artifact** (they estimate ~1/5 of the entry-level slowdown since 2023). That is a genuinely new,
+  teachable distinction for the methodology piece: *which of three mechanisms — automation, cyclicality, or hiring-signal
+  friction — is doing the work, and why the answer changes the remedy.* A **second, lighter note** for the methodology
+  pieces: the 2026 **year-in-review genre** independently converged on the project's own **macro-null / reorganisation**
+  framing ("AI changed work in 2026, it didn't eliminate it") — a worked example that the careful read became the consensus
+  read, held explicitly as *cultural consensus, not evidence*. Both updated above / in evidence_base and concepts; a
+  below-bar preprint catch and a genre observation are texture, not an argument, so neither is promoted. *(Honesty notes:
+  "Adversarial Hiring" is a **non-peer-reviewed two-PhD-student preprint**, survey-based, read-from-secondary, prior-dated —
+  held 🟡 below the anchor bar, the ~1/5 and Glassdoor figures loose pending the primary. The counter-catch — **Strada**
+  employer survey (Dec 17): 60%+ of AI-heavy employers report *more* entry-level hiring — is a self-report survey below the
+  bar, logged only as the recurring firm-level valence split.)*
+
 ## Parking lot (raw sparks)
 - "AI in the paycheck, not the headcount" (2026-W35 watch): a recurring reading that AI's near-term bite
   falls on *wages and hours* more than *employment counts* — Apollo/Slok (AI-exposed wage growth ~6.7pp
@@ -588,6 +737,16 @@ Status: 💡 raw · 🌱 developing · ✍️ drafting · ✅ published
   If drafted, its cleanest use is a **methodology** cut: "the labour-share record low is real and alarming —
   and attributing it to AI is a textbook over-attribution error." Still needs a peer-reviewed / non-bank causal
   wage result before it becomes an *evidence* piece rather than a *how-not-to-misread-data* piece.
+  **W50 update — a worker-side self-report instance, below the bar.** The **TechEquity × "What We Will" survey**
+  (Dec 7, 2026; 373 US tech workers; advocacy-run, small, non-representative) reports **59% heavier workload** and
+  **71% shorter project timelines** under AI — a fresh worker-side instance of the intensification / "extended workday"
+  reading (the job survives but the work is degraded: more load, compressed time). It also opens a **worker-side leg of
+  the belief-vs-outcome gap** (76% job-security fear, 48% "training my replacement," 47% of the unemployed blaming AI for
+  their layoff) in the same quarter the measured record says AI layoffs are ~1-in-100 (OECD, W49) — pairing with ITDF
+  (public, W43) and WEF 2027 (forecast, W49). *Still parked, not promoted:* a single advocacy self-report survey does not
+  clear the bar this thread waits on — a peer-reviewed / non-conflicted source that *measures* work intensity (hours,
+  pace, autonomy), not self-reported stress. The felt threat is nonetheless a real psychological variable worth citing as
+  such, carefully separated from measured displacement.
 - "The invisible tax" (Passi: asymptomatic harm / intuition rust — AI's costs to identity and
   competence trail its benefits, so they're under-reported and under-regulated).
 - "The double exposure" (OECD: young men take both the first employment hit and the steepest
