@@ -25,10 +25,14 @@ def circled(n):
         return unichr(0x2460 + n - 1) if sys.version_info[0] == 2 else chr(0x2460 + n - 1)
     if 21 <= n <= 35:
         return chr(0x3251 + n - 21)
+    if 36 <= n <= 50:
+        # 2027-01-02：立第 36 类时扩到这一段。㉟ 是 U+325F，紧接着的
+        # U+3260 起是带圈谚文，不是数字；带圈 36–50 在 U+32B1–U+32BF。
+        return chr(0x32B1 + n - 36)
     raise ValueError(n)
 
 
-NUM = {circled(n): n for n in range(1, 36)}
+NUM = {circled(n): n for n in range(1, 51)}
 
 HEAD_NUM = re.compile(u'([一二三四五六七八九十]+)类错误')
 
@@ -39,8 +43,10 @@ def cn_to_int(mm):
     12-10 第五十八轮改写。原先的写法是「若含十则 10 加十后一字」，
     只对得了十一到十九：把标题改成「二十三类错误」时它算出 13，
     而这个数正是用来和清单条数对账的，所以它算错了暂没人知道。
-    现在认到三十五，和 NUM 表的上限一致；超出范围或解不出来返回 None，
+    原先认到三十五，和 NUM 表的上限一致；超出范围或解不出来返回 None，
     由调用处当成「对不上」报出来，而不是静静跳过。审计第 107 条。
+    2027-01-02 立第 36 类，上限跟着 NUM 一起抬到五十：解析本来就算得对
+    （三十六 = 3×10+6），卡住它的只是最后那行的上界。审计第 182 条。
     """
     if mm is None:
         return None
@@ -55,7 +61,7 @@ def cn_to_int(mm):
     if tail and tail not in d:
         return None
     n = (d[head] if head else 1) * 10 + (d[tail] if tail else 0)
-    return n if 1 <= n <= 35 else None
+    return n if 1 <= n <= 50 else None
 
 LIST_HEAD = re.compile(u'^## .*类错误', re.M)
 DEFLINE = re.compile(r'^(\S) \*\*', re.M)
