@@ -2,8 +2,8 @@
 
 > 议程 §2 新增的 B 线文献。只收读过原页面（摘要或正文）的条目；每条写设计、样本、数字、局限。
 > **12-09 第三十九轮，这句承诺要说准：收的时候确实读过原页面，但"摘要还是正文"只有一部分条目写明了。**
-> 读深现状（量具 `tools/check_B_depth.py` 可复算）：条目 48 条，其中 37 条写了读到哪一层，11 条没写；
-> 没写的那些里，0 条已被某份指南引用（读深在那边写着，以指南那条为准），11 条项目里查不到。
+> 读深现状（量具 `tools/check_B_depth.py` 可复算）：条目 48 条，其中 39 条写了读到哪一层，9 条没写；
+> 没写的那些里，0 条已被某份指南引用（读深在那边写着，以指南那条为准），9 条项目里查不到。
 > （2027-01-02：Satake 和 Buck 两条读了 PMC 全文，所以写了读深 31→33、没写 17→15。两条的正文都给出了
 > 摘要没写的事，已写进条目：Satake 那 17 项里只有 1 项用的是大语言模型、抑郁效应的绝对量没到最小可察觉
 > 变化；Buck 的摘要把一个零结果算进了 "OR 1.70 to 2.56" 那个区间，样本数也该是 846 而不是 1,003。
@@ -550,7 +550,22 @@ Contractor & Reyes 用的是一个普通的、已登录的 ChatGPT。**所以这
 - 🟡 叙述综述 · **Jo 2026**, *J Yeungnam Med Sci*。精神科视角：AI 焦虑不是独立诊断，而是放大既有脆弱性的应激反应；
   分五个域（胜任与适应、失业与角色丧失、失控与不信任、身份与人机边界、存在性/灾难性焦虑）。PMID 42571958，
   [doi:10.12701/jyms.2026.43.54](https://doi.org/10.12701/jyms.2026.43.54)
-- ⚪ 不入库：Lindo 2026 尼日利亚门诊 28 例审计（PMID 42525691），样本太小、无对照，只记为"临床上开始出现"的信号。
+- ⚪ 不入库：**Lindo 2026**, *Online J Public Health Inform* 18:e84661。尼日利亚伊巴丹一家兼做精神科的
+  基层诊所，2025 年 4–8 月连续就诊的 28 例焦虑／抑郁／压力患者的回顾性审计。PMID 42525691，
+  [doi:10.2196/84661](https://doi.org/10.2196/84661)，PMC13418793，**读完了正文**（2027-01-02 核；
+  上一版连 DOI 和 PMC 编号都没记，这次补上）。不入库的判断不变，读完正文后理由更具体：
+  （1）**那个"25%"的分母是 12 不是 28**：三例报告在令其难受的聊天机器人互动之后自杀意念加重，
+  是 12 名有 AI 相关应激源的患者里的三例，95% CI 8.9%–53.2%——区间宽到几乎不含信息。
+  （2）**用的不是经过验证的量表**：问题是由 AIAS 改编后并入常规临床问诊的，作者写明这些工具
+  "were used as clinical tools, not research instruments"。
+  （3）**未经伦理委员会审查**：按尼日利亚 National Code of Health Research Ethics，
+  评价既有诊疗的临床审计可豁免完整审查。
+  （4）**正文里的人数对不上**：一处写 "Of 38 mental health presentations, 28 completed screening"，
+  另一处写 "Of 38 eligible patients, 7 declined... yielding a final sample of 28"——38 减 7 是 31，不是 28。
+  （5）作者自述的限度齐全：单中心、自报归因 "lacks psychometric rigor"、
+  "causal inference is not possible"、可能有选择偏倚；该诊所的精神科是兼职坐诊、接诊量本来就低。
+  所以这条只能当**"临床上开始出现"的信号**，不作任何比例、因果或风险大小的出处。作者自己要的也是
+  "rigorous prospective investigation with validated instruments and larger samples"。
 
 ## Q17 比较与自我价值：AI 成为基准后，自我评价会不会下移？
 
@@ -582,9 +597,24 @@ Contractor & Reyes 用的是一个普通的、已登录的 ChatGPT。**所以这
   拿自己能力和 AI 比 → 被取代焦虑上升（→ 职业价值感下降），**同时** → AI 学习动机上升（→ 职业价值感上升）；
   把 AI 看成"阻碍"的人焦虑路径更强。访谈显示取决于具体任务和评价标准。PMID 42783561，
   [doi:10.3390/jintelligence14090201](https://doi.org/10.3390/jintelligence14090201)
-- 🟢 被试内小实验 · **Ho et al. 2026**, *Behav Sci* 16(2):278（新加坡）。52 人，连续 5 天和 AI 朋友式聊天 vs 写日记：
-  AI 聊天后感知到的共情和"活物感"上升；**写日记后的自尊高于 AI 聊天后**。样本小、探索性。PMID 41750087，
-  [doi:10.3390/bs16020278](https://doi.org/10.3390/bs16020278)
+- 🟢 被试内小实验 · **Ho et al. 2026**, *Behav Sci* 16(2):278（新加坡）。52 人，随机分配顺序、做过配平的
+  被试内设计：把 ChatGPT 当朋友聊 5 天，对比在 Word 里写日记 5 天，中间空 2 天，全程两周。
+  感知到的共情和"活物感"在 AI 那一段**比写日记那一段高**；整体态度和拟人化两项无差别。
+  PMID 41750087，[doi:10.3390/bs16020278](https://doi.org/10.3390/bs16020278)，PMC12937711，
+  **读完了正文**（2027-01-02 核）。
+  🔴 **上一版有两处要改，一处是方向，一处是分量。**
+  （1）**"上升"这个词不能用：这项研究根本没有基线。** 问卷只在每一段 5 天结束后各发一次，作者写明
+  "Participants' baseline measurements were also not collected"，并说这限制了因果推断，只能做两段之间的
+  相对比较。所以能说的是"AI 那一段比写日记那一段高"，不能说"聊完之后上升了"。
+  （2）**"写日记后的自尊高于 AI 聊天后"被加了粗，可它是探索性结局里的一个，作者明确要求先复制再引申。**
+  原话是 "given that self-esteem was an exploratory outcome for our study, future research should endeavor
+  to first replicate this finding before drawing firmer conclusions or extending its implications"。
+  🟡 **多重比较这一关要自己补。** 这项研究一次测了十几个结局——态度、信任、共情、拟人化、活物感、
+  讨喜度、感知智能、感知安全、依赖，外加探索性的压力、正负情绪、社会联结、孤独、生活满意度、睡眠质量、
+  状态焦虑、自尊、感知社会支持——**全文没有出现任何多重比较校正**（Bonferroni 一类的词一次都没有）。
+  所以在这么多结局里挑出自尊那一个当结论，风险是明摆着的。
+  另：52 人是剔除后的数（6 人中途自行退出），作者自称 "modest despite adequate power for medium
+  within-subject effects"；作者还点了社会期许偏差，说在当前对 AI 的污名下，受试可能不愿承认自己依赖 AI。
 - 🟡 叙述综述 · **Krasselt 2026**, *Clin Exp Rheumatol*：多科室医生队列显示 AI 相关"自尊威胁"是工作不安全感的核心驱动。
   综述，原始数据未读。PMID 42544611，[doi:10.55563/clinexprheumatol/mej4yn](https://doi.org/10.55563/clinexprheumatol/mej4yn)
 
