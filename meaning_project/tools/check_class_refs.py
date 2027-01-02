@@ -66,6 +66,13 @@ def cn_to_int(mm):
 LIST_HEAD = re.compile(u'^## .*类错误', re.M)
 DEFLINE = re.compile(r'^(\S) \*\*', re.M)
 REF = re.compile(u'第[ 　]?(.)[ 　]?类')
+# 2027-01-02：本审计从 ㉙ 起改用了不带「第」的写法——清单第 191 到 202 条的
+# 结尾都是「（……审计第 153 条，㉙ 类。）」，正文里也写「新开的 ㉙ 类」「㉞ 这一轮
+# 拿到了它的第二个实例」。REF 只认「第 X 类」，所以 ㉙ 到 ㉟ 在它眼里一次都没被引过，
+# 而空缺检查只查引用过的最大号以下，max(used) 一直是 28，这一段就一直看不见。
+# BARE 补上这种写法；它按构造只吃圈号，所以不会多报「不是圈号」那一类错。
+# 改之前把它会新命中的 40 处逐条看过，全是真引用。审计第 183 条。
+BARE = re.compile(u'(?<!第)(?<!第 )([\u2460-\u2473\u3251-\u325f\u32b1-\u32bf])[ 　]?类')
 CODE = re.compile(r'`[^`\n]*`')  # 代码跨内是在说这个字本身，不是引类号
 
 
@@ -108,6 +115,8 @@ def main():
     for p in md_files():
         t = open(p, encoding='utf-8').read()
         t = CODE.sub('', t)
+        for mm in BARE.finditer(t):
+            used.add(NUM[mm.group(1)])
         for mm in REF.finditer(t):
             c = mm.group(1)
             if c in NUM:

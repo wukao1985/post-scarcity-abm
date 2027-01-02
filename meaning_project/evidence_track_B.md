@@ -611,7 +611,7 @@ Contractor & Reyes 用的是一个普通的、已登录的 ChatGPT。**所以这
   比较与职业价值感之间还有一条显著的正向直接关联。PMID 42783561，
   [doi:10.3390/jintelligence14090201](https://doi.org/10.3390/jintelligence14090201)，PMC13608180，
   **读完了正文**（2027-01-02 核；全文 11 万余字，按设计、结果、限度三节定向查读，未通读）。
-  🔴 **上一版用"上升""下降"写这条横截面，犯的是清单第 216 条那一条。** 作者把设计写成 "cross-sectional, simultaneous
+  🔴 **上一版用"上升""下降"写这条横截面，是 ㊱ 类（清单第 216 条）。** 作者把设计写成 "cross-sectional, simultaneous
   self-report"，限度一节写明 "The observed paths therefore represent associations rather than established
   temporal or causal processes"，假设句一律用 "positively associated with"。访谈那一半作者也写明
   "does not establish these patterns as causal mechanisms"。所以这条只能写成相关，不能写成过程。
